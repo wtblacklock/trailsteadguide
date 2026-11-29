@@ -1297,6 +1297,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'STORAGE', productId: 'drytote-desiccant-packs' },
     { slot: 'STORAGE', productId: 'nikwax-tent-gear-solarproof' },
   ],
+  'how-to-wash-a-sleeping-bag': [
+    { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
+    { slot: 'SLEEP_BAG', productId: 'coleman-kids-45' },
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'STORAGE', productId: 'iris-weatherpro-44qt-bins' },
+  ],
   'how-to-prevent-tent-condensation': [
     { slot: 'TENT', productId: 'coleman-sundome-4p' },
     { slot: 'TENT', productId: 'kelty-wireless-6' },

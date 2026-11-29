@@ -502,7 +502,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Store Camping Gear Off-Season',
     metaDescription:
       'How to store camping gear over winter: drying the tent, storing sleeping bags uncompressed, pulling batteries before they corrode, and propane rules.',
-    relatedGuides: ['how-to-break-camp', 'fall-camping-for-beginners', 'family-camping-gear-list'],
+    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list'],
+  },
+  {
+    slug: 'how-to-wash-a-sleeping-bag',
+    category: 'basics',
+    title: 'How to Wash a Sleeping Bag Before Winter Storage',
+    description:
+      'One gentle wash before storage: the right washer, a mild technical cleaner, a long low-heat dry, and how to handle kid-sized spills.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Wash a Sleeping Bag',
+    metaDescription:
+      'How to wash a sleeping bag at home: the right washer, a gentle cleaner, a low-heat dry, and when kid-sized spills mean it is time to wash before storage.',
+    relatedGuides: ['how-to-store-camping-gear', 'are-sleeping-bag-liners-worth-it', 'sleeping-bag-temperature-ratings-explained'],
   },
   {
     slug: 'best-tent-for-rainy-camping',
