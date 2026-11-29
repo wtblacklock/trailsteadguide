@@ -149,7 +149,8 @@ export default function Page() {
           oversized breathable sack most bags ship with and most people throw away. Wash them first
           only if they need it: body oils compress insulation too, but every wash also costs a
           little loft, so once a season at most, on a gentle cycle, with a technical wash rather
-          than detergent.
+          than detergent. The full method is in{' '}
+          <Link href="/guides/how-to-wash-a-sleeping-bag">how to wash a sleeping bag</Link>.
         </p>
         <p>
           Self-inflating pads store best unrolled with the valve open, which lets the foam stay
