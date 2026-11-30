@@ -160,7 +160,17 @@ constants
   cost." `lib/seo.ts` already has `productGraph()` — wire it up.
 - **Effort:** S
 - **Expected lift:** high (paid SKUs deserve product schema)
-- **Status:** queued
+- **Status:** shipped (2026-11-30) - found already implemented. `lib/seo.ts`
+  has a dedicated `tripPackProductGraph()` (not the generic `productGraph()`
+  this item originally pointed at, which is for Amazon-affiliate gear and
+  wouldn't fit a seller-is-us digital product) that emits Product +
+  AggregateOffer with both pricing tiers, availability, digital shipping
+  details, and a merchant return policy. It's wired into
+  `app/trip-pack/[planSlug]/page.tsx` via `<JsonLd data={productSchema} />`
+  and covered by `lib/__tests__/seo-product-fields.test.ts`. Landed
+  2026-10-26 bundled inside an unrelated content PR (#156), which is why
+  this status line went stale. This status line was the only thing fixed
+  this run; no new code was written.
 
 #### B2. Add Person schema for an author byline
 - **Why:** All Article schemas use `author: Organization` today. E-E-A-T
