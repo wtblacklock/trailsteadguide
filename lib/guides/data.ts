@@ -593,7 +593,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Put Out a Campfire Completely',
     metaDescription:
       'How to put out a campfire the right way: drown, stir, and feel, how much water it takes, why dirt and snow fall short, and how to give kids a real job.',
-    relatedGuides: ['how-to-start-a-campfire', 'how-to-break-camp', 'camping-during-a-burn-ban'],
+    relatedGuides: ['how-to-start-a-campfire', 'propane-fire-pit-vs-wood-campfire-camping', 'camping-during-a-burn-ban'],
   },
   {
     slug: 'teaching-kids-to-whittle',
@@ -613,7 +613,7 @@ export const GUIDES: Guide[] = [
     description: 'What Stage 1 and Stage 2 fire restrictions allow, cooking on a stove, propane fire pits, and no-campfire evenings with kids.',
     eyebrow: 'Fire restrictions',
     metaTitle: 'Camping During a Burn Ban: A Family Guide',
-    relatedGuides: ['how-to-start-a-campfire', 'camping-after-dark-with-kids', 'fall-camping-for-beginners'],
+    relatedGuides: ['how-to-start-a-campfire', 'propane-fire-pit-vs-wood-campfire-camping', 'camping-after-dark-with-kids'],
   },
   // --- Location: where to camp with family ---
   {
@@ -1224,5 +1224,16 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in South Carolina for beginners: why fall and winter are the best season, beach and mountain state parks, Congaree, bugs, gators, and what to pack.',
     relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-north-carolina-for-beginners', 'camping-in-florida-for-beginners'],
+  },
+  {
+    slug: 'propane-fire-pit-vs-wood-campfire-camping',
+    category: 'basics',
+    title: 'Propane Fire Pit vs Wood Campfire for Family Camping',
+    description: 'Heat, smoke, cost, fire rules, and kid safety side by side, plus when to bring a wood fire, a propane fire pit, or both.',
+    eyebrow: 'Gear decision',
+    metaTitle: 'Propane Fire Pit vs Wood Campfire',
+    metaDescription:
+      'Propane fire pit vs wood campfire for family camping: heat, smoke, cost, fire rules, and kid safety, plus when to bring each one or both.',
+    relatedGuides: ['camping-during-a-burn-ban', 'how-to-start-a-campfire', 'how-to-put-out-a-campfire'],
   },
 ]

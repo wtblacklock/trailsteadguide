@@ -190,7 +190,9 @@ export default function Page() {
           shutoff-valve exemption that covers stoves, which is why they have become a favorite for
           fall camping. A well-reviewed option is the{' '}
           <AmazonLink productId="outland-firebowl-893" pageSlug="camping-during-a-burn-ban" />,
-          which runs on a standard 20-pound tank and packs into its own carry kit.
+          which runs on a standard 20-pound tank and packs into its own carry kit. For a fuller
+          comparison, see{' '}
+          <Link href="/guides/propane-fire-pit-vs-wood-campfire-camping">propane fire pit vs wood campfire</Link>.
         </p>
         <p>
           The catch: some agencies specifically list portable propane campfires as prohibited,
