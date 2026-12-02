@@ -824,7 +824,18 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'first-day-hikes-with-kids'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping'],
+  },
+  {
+    slug: 'winter-camping-activities-for-kids',
+    category: 'scenario',
+    title: 'Winter Camping Activities for Kids',
+    description: 'Short, safe things to do in the snow and the long dark: snow walks, sledding rules, tracking games, and how to keep little hands warm.',
+    eyebrow: 'Winter fun',
+    metaTitle: 'Winter Camping Activities for Kids',
+    metaDescription:
+      'Winter camping activities for kids: snow walks, safe sledding, tracking games, and evening ideas for long dark nights, plus how to keep little hands warm.',
+    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids'],
   },
   {
     slug: 'warm-winter-camping-destinations',

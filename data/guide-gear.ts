@@ -839,6 +839,16 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'KID_GEAR', productId: 'glow-stick-necklaces-bulk' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'winter-camping-activities-for-kids': [
+    { slot: 'KID_GEAR', productId: 'wildbreakers-kids-mittens' },
+    { slot: 'KID_GEAR', productId: 'vicherub-kids-thermal-set' },
+    { slot: 'KID_GEAR', productId: 'field-guide-animal-tracks' },
+    { slot: 'KID_GEAR', productId: 'family-trivia-cards' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'thanksgiving-camping-with-kids': [
     { slot: 'COOKWARE', productId: 'lodge-dutch-oven' },
     { slot: 'COOKWARE', productId: 'temppro-instant-read-thermometer' },
