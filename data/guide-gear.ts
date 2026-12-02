@@ -722,6 +722,16 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'KID_GEAR', productId: 'family-trivia-cards' },
     { slot: 'POWER', productId: 'anker-zolo-power-bank' },
   ],
+  'camping-in-the-snow-with-kids': [
+    { slot: 'TENT', productId: 'geertop-4p-4-season' },
+    { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
+    { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'KID_GEAR', productId: 'wildbreakers-kids-mittens' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'SAFETY', productId: 'kidde-portable-co-alarm' },
+  ],
   'camping-in-40-degree-weather': [
     { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
     { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },

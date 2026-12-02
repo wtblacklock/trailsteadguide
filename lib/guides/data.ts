@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -859,7 +859,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in 30 and 40 Degree Weather',
     metaDescription:
       'Camping in 40 degree weather or a night in the 30s: the sleeping bag and pad you need, what to wear to bed, and when a cold snap means it is time to leave.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids'],
   },
   {
     slug: 'gifts-for-campers',
@@ -1235,5 +1235,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in South Carolina for beginners: why fall and winter are the best season, beach and mountain state parks, Congaree, bugs, gators, and what to pack.',
     relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-north-carolina-for-beginners', 'camping-in-florida-for-beginners'],
+  },
+  {
+    slug: 'camping-in-the-snow-with-kids',
+    category: 'seasonal',
+    title: 'Camping in the Snow With Kids',
+    description: 'Pitching on a packed platform, anchoring in snow, keeping kids dry while they play, and when to move to a cabin or go home.',
+    eyebrow: 'Snow camping',
+    shortLabel: 'Snow camping',
+    metaTitle: 'Camping in the Snow With Kids',
+    metaDescription:
+      'Camping in the snow with kids: pitching on a packed platform, snow anchors, keeping kids dry while they play, and when to move to a cabin or go home.',
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids'],
   },
 ]
