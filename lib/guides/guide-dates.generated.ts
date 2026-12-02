@@ -125,4 +125,5 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'how-to-keep-water-from-freezing-camping': { datePublished: '2026-11-21', dateModified: '2026-11-21' },
   'nighttime-bathroom-trips-camping-with-kids': { datePublished: '2026-11-22', dateModified: '2026-11-22' },
   'how-to-wash-a-sleeping-bag': { datePublished: '2026-11-29', dateModified: '2026-11-29' },
+  'camping-in-the-snow-with-kids': { datePublished: '2026-12-02', dateModified: '2026-12-02' },
 }

@@ -265,6 +265,9 @@ export default function Page() {
       <p>
         For a first cold-weather trip, the right move is the smallest one - a heated cabin within an hour of home. <Link href="/quiz">Take the 5-second quiz</Link> and we&apos;ll match a starter plan to your dates, party size, and the heat available at the site you&apos;re considering.
       </p>
+      <p>
+        Heading somewhere with real snow on the ground? See <Link href="/guides/camping-in-the-snow-with-kids">camping in the snow with kids</Link> for pitching on a packed platform, snow anchors, and keeping kids dry while they play.
+      </p>
 
       <h2>Frequently asked</h2>
       <h3>Should beginners actually go winter camping?</h3>
