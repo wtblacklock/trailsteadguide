@@ -289,6 +289,18 @@ export default function Page() {
           feel like a party without keeping the loop awake.
         </p>
 
+        <h2>Things to do once you are there</h2>
+        <p>
+          With nine hours of daylight and a long evening, it helps to arrive with a short list of
+          ideas. Snow walks, animal tracking, and safe sledding fill the middle of the day, and
+          stargazing and games fill the night. The full list, with the safety rules for sledding and
+          frozen water, is in{' '}
+          <Link href="/guides/winter-camping-activities-for-kids">
+            winter camping activities for kids
+          </Link>
+          .
+        </p>
+
         <h2>Have a bail-out plan</h2>
         <p>
           Winter storms move faster than holiday plans. Check the forecast every day of the trip,
