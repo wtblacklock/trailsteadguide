@@ -1043,6 +1043,11 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
   'poison-ivy-oak-and-sumac-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'mosquito-safety-at-camp-with-kids': [
+    { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
+    { slot: 'HEADLAMP', productId: 'black-diamond-spot-400' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'sleeping-pad-r-value-explained': [
     { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
     { slot: 'SLEEP_SURFACE', productId: 'rab-ionosphere-5-5' },
