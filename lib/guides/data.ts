@@ -103,7 +103,7 @@ export const GUIDES: Guide[] = [
     title: 'Rainy Camping Trips',
     description: 'Tarp setup, condensation, dry-camp recovery, and the call on whether to bail.',
     eyebrow: 'Rain',
-    relatedGuides: ['how-to-prevent-tent-condensation', 'how-to-dry-wet-gear-camping', 'camping-when-the-weather-turns'],
+    relatedGuides: ['how-to-prevent-tent-condensation', 'how-to-dry-wet-gear-camping', 'camping-when-the-weather-turns', 'how-to-start-a-fire-with-wet-wood'],
   },
   {
     slug: 'camping-with-dogs-first-time',
@@ -582,7 +582,7 @@ export const GUIDES: Guide[] = [
     title: 'How to Start a Campfire',
     description: 'Checking before you build, gathering materials, picking a structure, and lighting it - plus wet-weather backups.',
     eyebrow: 'How-to',
-    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle'],
+    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle', 'how-to-start-a-fire-with-wet-wood'],
   },
   {
     slug: 'how-to-put-out-a-campfire',
@@ -1247,5 +1247,16 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in the snow with kids: pitching on a packed platform, snow anchors, keeping kids dry while they play, and when to move to a cabin or go home.',
     relatedGuides: ['winter-camping-for-beginners', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids'],
+  },
+  {
+    slug: 'how-to-start-a-fire-with-wet-wood',
+    category: 'basics',
+    title: 'How to Start a Fire With Wet Wood',
+    description: 'Tinder to bring from home, splitting wet wood to its dry core, building off the wet ground, feeding it slowly, and drying the next load.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Start a Fire With Wet Wood',
+    metaDescription:
+      'How to start a campfire with wet wood: find the dry fuel, split to the dry core, build a big kindling base off the wet ground, and dry the next load.',
+    relatedGuides: ['how-to-start-a-campfire', 'rainy-camping-trips', 'campfire-recipes-for-kids'],
   },
 ]
