@@ -1577,4 +1577,10 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
   ],
+  'how-to-start-a-fire-with-wet-wood': [
+    { slot: 'SAFETY', productId: 'uco-stormproof-matches' },
+    { slot: 'KID_GEAR', productId: 'opinel-no7-folding-knife' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
+  ],
 }
