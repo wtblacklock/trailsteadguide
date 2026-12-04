@@ -1583,4 +1583,10 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
     { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
   ],
+  'national-forest-christmas-tree-permit': [
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'SAFETY', productId: 'paracord-550-50ft' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
 }
