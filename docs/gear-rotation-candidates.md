@@ -4,13 +4,23 @@ Products spotted during the weekly gear-rotation pass that look worth a slot but
 were not wired in yet. Each entry says what still needs to happen before it can
 ship. Trim this file as items are actioned or go stale.
 
-Last reviewed: 2026-12-02
+Last reviewed: 2026-12-04
 
 ## Resolved since last review
 
+- Four of the eleven products flagged not-buyable on 2026-12-02 came back clean
+  this run: `drytote-desiccant-packs`, `first-alert-ez-fire-spray`,
+  `sawyer-squeeze-water-filter`, `sabre-frontiersman-max-bear-spray`. All four now
+  show a real Add to Cart button. No action needed - likely temporary stock gaps,
+  as the 2026-12-02 note guessed.
+- `kelty-cosmic-20-down` no longer shows up in the validator's not-buyable list.
+  Not a restock - it carries `deprecated: true` in the registry (replaced by
+  `teton-celsius-xxl-0` back on 2026-10-30) and the validator skips deprecated
+  entries, so this is just the script correctly ignoring a listing nobody links to
+  anymore.
 - Both dead products carried in this file since 2026-11-06/09 were replaced by
-  human-driven PRs before this week's run: `reliance-aqua-tainer-7gal-2pack` got a
-  new ASIN in #202, `heavy-duty-aluminum-foil` in #198. No action needed.
+  human-driven PRs before the 2026-12-02 run: `reliance-aqua-tainer-7gal-2pack` got
+  a new ASIN in #202, `heavy-duty-aluminum-foil` in #198. No action needed.
 - The stale #189 ("2026-11-13 audit blocked") was closed - the full network block
   it described (egress proxy rejecting amazon.com entirely) is fixed. Direct
   requests to `www.amazon.com` now succeed.
@@ -26,6 +36,15 @@ robot-checked on ~90-95% of them, worse after an earlier burst. This is Amazon's
 bot defense, not a dead listing - a `[503]` or `unverified` result from either
 script is not evidence anything is broken. Only a confirmed `not-buyable` (no buy
 box) or a genuine 404 is actionable, and neither script found any this week.
+
+Update 2026-12-04: the bulk validator run itself was clean again (0 unverified,
+same as 2026-12-02), so the not-buyable table above is solid. The block is
+specifically on *sourcing new candidates* afterward - both an Amazon search-results
+page and direct lookups of specific candidate-ASIN product pages (an attempt to
+verify a guessed ASIN before ever writing it into the registry, not to invent one)
+got "Access restricted" / robot-check / `503` on every try this run, same as every
+week since 2026-11-13. Bulk re-verification of already-known ASINs keeps working;
+discovering replacement ASINs from this container does not.
 
 Separately, `check-affiliate-images.mjs` fails 4 images every run, all on the
 legacy `images-na.ssl-images-amazon.com` domain: the egress proxy itself rejects
@@ -60,31 +79,48 @@ a 404, so there is no evidence any of them are dead - just unconfirmed. Next
 reviewer: try these 20 again, ideally from a normal browser session
 (`--browser-audit` snippet) rather than this container.
 
-## Needs a replacement (validator, 2026-12-02)
+## Needs a replacement (validator, 2026-12-04)
 
-`node scripts/validate-affiliate-links.mjs --quiet` ran clean of robot checks this
-week (131 OK, 11 not buyable, 0 broken, 0 unverified), so these are real product-page
-results, not bot-wall noise. No replacement was sourced: amazon.com shows the in-app
-browser an "Access restricted, unauthorized AI agent" page (not clicked through), so
-neither search nor the browser buy-box audit could run. A human with a normal browser
-should swap these for in-stock listings (or another size/color variant):
+`node scripts/validate-affiliate-links.mjs --quiet` ran clean of robot checks again
+this week (134 OK, 8 not buyable, 0 broken, 0 unverified) - a full-registry run, not
+a slice, same as 2026-12-02. These are real product-page results:
 
 | ASIN | Registry id | Result |
 | --- | --- | --- |
-| B09HN1YW6V | `coleman-triton-2-burner` | No featured offers available |
-| B0009PUR5E | `coleman-1-burner`, `fwc-stove-coleman-1burner` | Currently unavailable |
-| B09MWHG3ZT | `graco-pack-n-play-on-the-go` | Currently unavailable |
-| B098ZB33DP | `drytote-desiccant-packs` | Currently unavailable |
-| B001229JCU | `first-alert-ez-fire-spray` | Currently unavailable |
-| B000KBH20U | `esbit-fire-cubes` | Currently unavailable |
-| B00B1OSU4W | `sawyer-squeeze-water-filter` | Currently unavailable |
-| B0CQMVHGK8 | `sabre-frontiersman-max-bear-spray` | Currently unavailable |
-| B0G98MMGL9 | `kelty-space-cadet-40` | Currently unavailable |
-| B0CSPKCJZK | `kelty-cosmic-20-down` | Currently unavailable |
-| B01GTP417C | `eno-doublenest-hammock` | Currently unavailable |
+| B09HN1YW6V | `coleman-triton-2-burner` | No featured offers available (2nd week running) |
+| B0009PUR5E | `coleman-1-burner`, `fwc-stove-coleman-1burner`\* | Currently unavailable (2nd week running) |
+| B00VFGKUIK | `core-6p-instant-cabin` (both the ASIN and its `amzn.to/4hYGaE3` link) | Currently unavailable (**new this week**) |
+| B09MWHG3ZT | `graco-pack-n-play-on-the-go` | Currently unavailable (2nd week running) |
+| B000KBH20U | `esbit-fire-cubes` | Currently unavailable (2nd week running) |
+| B0G98MMGL9 | `kelty-space-cadet-40` | Currently unavailable (2nd week running) |
+| B01GTP417C | `eno-doublenest-hammock` | Currently unavailable (2nd week running) |
 
-Several are big-name staples (Sawyer Squeeze, ENO DoubleNest, Coleman 1-burner), so
-some may be temporary stock gaps. Re-check before swapping.
+\* `fwc-stove-coleman-1burner` is already `deprecated: true` (same ASIN as
+`coleman-1-burner`); only the active `coleman-1-burner` entry needs a human to act
+on it.
+
+**Flagging this one loudly:** the registry has exactly two `STOVE`-slot products -
+`coleman-triton-2-burner` and `coleman-1-burner` - and both are now dead at the same
+time. Counting `data/guide-gear.ts`: 57 of 122 guides reference one or both
+(34 only the Triton, 5 only the 1-burner, 18 both), so a working stove
+recommendation has quietly dropped off every one of those 57 gear shelves, plus
+`/compare/best-beginner-stove`, with no live fallback product in the registry to
+swap to automatically. This needs a human's attention this week, not just a
+routine rotation note.
+
+`core-6p-instant-cabin` is also higher-stakes than a typical single-guide swap: it's
+wired into all four base templates (`backyard-test`, `easy-family-basecamp`,
+`first-night-camp`, `first-weekend-camp`) via `templateSlugs`, and it's itself a
+prior replacement (its own description says it replaced "the discontinued Fanttik
+Zeta C6 Pro") - so this would be its second death.
+
+No replacement was sourced for any of these this run. Both the Amazon search page
+and direct lookups of specific candidate-ASIN pages (to avoid guessing - a real fetch
+would have confirmed or rejected each candidate before anything was written into the
+registry) returned "Access restricted" / robot-check / `503` from this container on
+every attempt after the clean validator pass, the same persistent limitation noted
+in this file since 2026-11-13. A human with a normal browser should source
+replacements for the stove category first, then `core-6p-instant-cabin`.
 
 ## Needs a human decision
 
@@ -109,6 +145,15 @@ so it is left as-is.
 - Reusable ice packs for `how-to-pack-a-cooler`. Its shelf is three coolers and
   nothing else, while the copy leans on block ice. A long-lasting, well-reviewed
   cooler ice pack set would round it out. Not sourced this week, same reason as above.
+
+- `poison-ivy-oak-and-sumac-in-kids` has the thinnest gear shelf in the registry -
+  one generic first-aid-kit entry (`thriad-first-aid-430`) - while its own body copy
+  explicitly names "Calamine lotion or hydrocortisone cream" as the first treatment
+  and nothing in the registry covers either. A real, well-reviewed calamine lotion
+  or hydrocortisone anti-itch cream would directly match the guide's own advice.
+  Not sourced this week - same Amazon-search block as above, and this run's limited
+  working fetches went to the higher-impact stove/tent findings instead. Good
+  candidate for next week once search access is working again.
 
 ## Video candidates skipped
 
