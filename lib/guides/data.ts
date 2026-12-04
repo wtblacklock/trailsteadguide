@@ -635,7 +635,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Dispersed Camping on BLM & NF Land',
     metaDescription:
       'Dispersed camping on BLM and National Forest land: where it’s legal, the rules that matter, fire restrictions, and when it’s the wrong call for a beginner.',
-    relatedGuides: ['family-camping-on-a-budget', 'camping-for-beginners', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-on-a-budget', 'national-forest-christmas-tree-permit', 'how-to-plan-a-camping-trip'],
   },
   {
     slug: 'recreation-gov-reservation-strategy',
@@ -735,7 +735,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping During Hunting Season',
     metaDescription:
       'Camping during hunting season with kids: check which seasons are open, which public land allows hunting, and the blaze orange rules that keep you visible.',
-    relatedGuides: ['fall-camping-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land', 'camping-after-dark-with-kids'],
+    relatedGuides: ['fall-camping-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land', 'national-forest-christmas-tree-permit'],
   },
   {
     slug: 'how-to-keep-kids-warm-camping',
@@ -1258,5 +1258,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to start a campfire with wet wood: find the dry fuel, split to the dry core, build a big kindling base off the wet ground, and dry the next load.',
     relatedGuides: ['how-to-start-a-campfire', 'rainy-camping-trips', 'campfire-recipes-for-kids'],
+  },
+  {
+    slug: 'national-forest-christmas-tree-permit',
+    category: 'seasonal',
+    title: 'Cutting a Christmas Tree on National Forest Land With Kids',
+    description: 'How national forest Christmas tree permits work, the cutting rules, winter road and hunting season safety, and what to bring for a family outing.',
+    eyebrow: 'Holiday outing',
+    shortLabel: 'Christmas tree',
+    metaTitle: 'National Forest Christmas Tree Permits',
+    metaDescription:
+      'How to get a national forest Christmas tree permit, the cutting rules that come with it, winter road safety, and what to bring for a family tree outing.',
+    relatedGuides: ['dispersed-camping-on-blm-and-national-forest-land', 'camping-during-hunting-season', 'winter-break-camping-with-kids'],
   },
 ]
