@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -392,7 +392,7 @@ export const GUIDES: Guide[] = [
     title: 'How to Choose a Family Campsite',
     description: 'What site features actually matter with kids - shade, bathroom distance, and how to read a campground map.',
     eyebrow: 'Planning',
-    relatedGuides: ['family-camping-for-beginners', 'best-state-parks-for-families', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-for-beginners', 'best-state-parks-for-families', 'how-to-plan-a-camping-trip', 'how-to-choose-a-winter-campsite'],
   },
   {
     slug: 'family-camping-on-a-budget',
@@ -1131,7 +1131,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Stake a Tent in Frozen Ground',
     metaDescription:
       'How to stake a tent in frozen ground or snow: steel stakes and pilot holes, deadman anchors, rocks and trees, and getting stakes out the next morning.',
-    relatedGuides: ['camping-in-high-wind', 'winter-camping-for-beginners', 'how-to-set-up-a-tent'],
+    relatedGuides: ['camping-in-high-wind', 'winter-camping-for-beginners', 'how-to-set-up-a-tent', 'how-to-choose-a-winter-campsite'],
   },
   {
     slug: 'how-to-keep-batteries-warm-camping',
@@ -1155,7 +1155,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Keep Water From Freezing While Camping',
     metaDescription:
       'How to keep bottles, jugs, and filters from freezing on a cold camping trip: where to store water overnight, why upside down works, and how to thaw a jug.',
-    relatedGuides: ['winter-camping-for-beginners', 'camp-stove-fuel-in-cold-weather', 'how-to-keep-batteries-warm-camping'],
+    relatedGuides: ['winter-camping-for-beginners', 'camp-stove-fuel-in-cold-weather', 'how-to-keep-batteries-warm-camping', 'how-to-choose-a-winter-campsite'],
+  },
+  {
+    slug: 'how-to-choose-a-winter-campsite',
+    category: 'seasonal',
+    title: 'How to Choose a Winter Campsite',
+    shortLabel: 'Winter site',
+    description: 'Sun and wind, where cold air pools, dead branches and snow load, and how to pack a flat tent pad in the snow.',
+    eyebrow: 'Cold-weather how-to',
+    metaTitle: 'How to Choose a Winter Campsite',
+    metaDescription:
+      'How to pick a winter campsite with kids: sun and wind, cold air pooling, dead branches, snow load, and how to pack down a flat tent pad in the snow.',
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-choose-a-family-campsite', 'how-to-stake-a-tent-in-frozen-ground', 'how-to-keep-water-from-freezing-camping'],
   },
   {
     slug: 'nighttime-bathroom-trips-camping-with-kids',

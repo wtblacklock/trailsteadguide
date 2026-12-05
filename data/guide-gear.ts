@@ -1288,6 +1288,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'fwc-lantern-consciot' },
     { slot: 'KID_GEAR', productId: 'glow-stick-necklaces-bulk' },
   ],
+  'how-to-choose-a-winter-campsite': [
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'RAIN_GEAR', productId: 'eurmax-galvanized-tent-stakes' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+  ],
   'how-to-keep-water-from-freezing-camping': [
     { slot: 'COOKWARE', productId: 'reliance-aqua-tainer-7gal-2pack' },
     { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },

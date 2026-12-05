@@ -268,6 +268,9 @@ export default function Page() {
       <p>
         Heading somewhere with real snow on the ground? See <Link href="/guides/camping-in-the-snow-with-kids">camping in the snow with kids</Link> for pitching on a packed platform, snow anchors, and keeping kids dry while they play.
       </p>
+      <p>
+        Not sure where in the campground to pitch? Our guide to <Link href="/guides/how-to-choose-a-winter-campsite">how to choose a winter campsite</Link> covers sun, wind, and where the cold air settles.
+      </p>
 
       <h2>Frequently asked</h2>
       <h3>Should beginners actually go winter camping?</h3>
