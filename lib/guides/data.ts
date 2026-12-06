@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -746,7 +746,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Keep Kids Warm Camping on Cold Nights',
     metaDescription:
       'How to keep kids warm camping: the ground-up sleep system, what to wear to bed, mistakes that make kids cold, and how to warm a shivering child at 2 a.m.',
-    relatedGuides: ['best-camping-sleeping-bag-for-kids', 'how-to-dress-kids-for-cold-weather-camping', 'tent-heater-safety'],
+    relatedGuides: ['best-camping-sleeping-bag-for-kids', 'how-to-dress-kids-for-cold-weather-camping', 'tent-heater-safety', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'how-to-dress-kids-for-cold-weather-camping',
@@ -965,7 +965,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Sleeping Pad R-Value Explained',
     metaDescription:
       'Sleeping pad R-value explained for family campers: what the number measures, what R-value you need by season, why pads stack, and the air mattress trap.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'best-camping-sleeping-bag-for-kids', 'sleeping-bag-temperature-ratings-explained'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'best-camping-sleeping-bag-for-kids', 'sleeping-bag-temperature-ratings-explained', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'sleeping-bag-temperature-ratings-explained',
@@ -1168,6 +1168,18 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to pick a winter campsite with kids: sun and wind, cold air pooling, dead branches, snow load, and how to pack down a flat tent pad in the snow.',
     relatedGuides: ['winter-camping-for-beginners', 'how-to-choose-a-family-campsite', 'how-to-stake-a-tent-in-frozen-ground', 'how-to-keep-water-from-freezing-camping'],
+  },
+  {
+    slug: 'how-to-stay-warm-in-a-tent-at-night',
+    category: 'seasonal',
+    title: 'How to Stay Warm in a Tent at Night',
+    shortLabel: 'Sleep warm',
+    description: 'The pad-first sleeping system, a hot bottle, dry layers, and the bedtime routine that keeps a family warm on a cold night in the tent.',
+    eyebrow: 'Cold nights',
+    metaTitle: 'How to Stay Warm in a Tent at Night',
+    metaDescription:
+      'How to stay warm in a tent at night: the pad-first sleeping system, a hot bottle, dry layers, the bedtime routine, and the mistakes that cause cold nights.',
+    relatedGuides: ['winter-camping-for-beginners', 'sleeping-pad-r-value-explained', 'how-to-keep-kids-warm-camping', 'how-to-prevent-tent-condensation'],
   },
   {
     slug: 'nighttime-bathroom-trips-camping-with-kids',

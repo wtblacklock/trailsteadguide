@@ -1300,6 +1300,15 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'sawyer-squeeze-water-filter' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
   ],
+  'how-to-stay-warm-in-a-tent-at-night': [
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'big-agnes-divide' },
+    { slot: 'SLEEP_SURFACE', productId: 'rab-ionosphere-5-5' },
+    { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
+    { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+  ],
   'how-to-dry-wet-gear-camping': [
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
     { slot: 'RAIN_GEAR', productId: 'rainleaf-microfiber-towel' },
