@@ -830,7 +830,7 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description:
       'Pre-seasoned, made in the USA, and the default answer whenever cast iron comes up - outlasts every nonstick pan and gets better with use.',
     amazonAsin: 'B00006JSUA',
-    imageUrl: 'https://images-na.ssl-images-amazon.com/images/P/B00006JSUA.01.L.jpg',
+    imageUrl: 'https://m.media-amazon.com/images/I/71iH2iNxTZL._AC_SL1500_.jpg',
     category: 'comfort',
     templateSlugs: [],
     priceRange: '~$20',
@@ -967,7 +967,7 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description:
       'The usual first recommendation before buying a telescope - enough magnification to resolve Jupiter’s moons and Saturn’s shape on a clear night.',
     amazonAsin: 'B004KM82IQ',
-    imageUrl: 'https://images-na.ssl-images-amazon.com/images/P/B004KM82IQ.01.L.jpg',
+    imageUrl: 'https://m.media-amazon.com/images/I/51f8ff8QGaL._AC_SL1000_.jpg',
     category: 'comfort',
     templateSlugs: [],
     priceRange: '~$70',
@@ -1699,7 +1699,7 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description:
       'A reusable suction pump for snake, bee, wasp, and mosquito bites and stings - no blades, one-handed to use. Not a substitute for emergency care on a venomous bite; get to help first.',
     amazonAsin: 'B000AU9PEC',
-    imageUrl: 'https://images-na.ssl-images-amazon.com/images/P/B000AU9PEC.01.L.jpg',
+    imageUrl: 'https://m.media-amazon.com/images/I/71rVFxyO5ML._AC_SL1500_.jpg',
     category: 'essential',
     templateSlugs: [],
     priceRange: '~$15',
@@ -1888,7 +1888,7 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description:
       'Best-selling family dome tent. 9×7 ft floor, weatherproof, quick to pitch, fits a queen air bed. The safe first-trip tent.',
     amazonAsin: 'B0D7QN9S9Q',
-    imageUrl: 'https://images-na.ssl-images-amazon.com/images/P/B0D7QN9S9Q.01.L.jpg',
+    imageUrl: 'https://m.media-amazon.com/images/I/61NpbEE8qLL._AC_SL1500_.jpg',
     category: 'essential',
     templateSlugs: [],
     priceRange: '~$116',
