@@ -4,7 +4,7 @@ Products spotted during the weekly gear-rotation pass that look worth a slot but
 were not wired in yet. Each entry says what still needs to happen before it can
 ship. Trim this file as items are actioned or go stale.
 
-Last reviewed: 2026-12-02
+Last reviewed: 2026-12-07
 
 ## Resolved since last review
 
@@ -60,31 +60,26 @@ a 404, so there is no evidence any of them are dead - just unconfirmed. Next
 reviewer: try these 20 again, ideally from a normal browser session
 (`--browser-audit` snippet) rather than this container.
 
-## Needs a replacement (validator, 2026-12-02)
+## Needs a replacement (validator, 2026-12-07)
 
-`node scripts/validate-affiliate-links.mjs --quiet` ran clean of robot checks this
-week (131 OK, 11 not buyable, 0 broken, 0 unverified), so these are real product-page
-results, not bot-wall noise. No replacement was sourced: amazon.com shows the in-app
-browser an "Access restricted, unauthorized AI agent" page (not clicked through), so
-neither search nor the browser buy-box audit could run. A human with a normal browser
-should swap these for in-stock listings (or another size/color variant):
+`node scripts/validate-affiliate-links.mjs --quiet` ran clean of robot checks
+(136 OK, 6 not buyable, 0 broken, 0 unverified). The browser buy-box audit could
+not run: the in-app browser refuses amazon.com, so no replacement was sourced or
+added. A human with a normal browser should swap these for in-stock listings:
 
 | ASIN | Registry id | Result |
 | --- | --- | --- |
 | B09HN1YW6V | `coleman-triton-2-burner` | No featured offers available |
-| B0009PUR5E | `coleman-1-burner`, `fwc-stove-coleman-1burner` | Currently unavailable |
-| B09MWHG3ZT | `graco-pack-n-play-on-the-go` | Currently unavailable |
-| B098ZB33DP | `drytote-desiccant-packs` | Currently unavailable |
-| B001229JCU | `first-alert-ez-fire-spray` | Currently unavailable |
+| B0009PUR5E | `coleman-1-burner` | Currently unavailable |
 | B000KBH20U | `esbit-fire-cubes` | Currently unavailable |
-| B00B1OSU4W | `sawyer-squeeze-water-filter` | Currently unavailable |
-| B0CQMVHGK8 | `sabre-frontiersman-max-bear-spray` | Currently unavailable |
-| B0G98MMGL9 | `kelty-space-cadet-40` | Currently unavailable |
-| B0CSPKCJZK | `kelty-cosmic-20-down` | Currently unavailable |
+| B001F5H4I0 | `monofilament-fishing-line-8lb` | Currently unavailable |
+| B0CHKGXSQ6 | `fwc-trash-can-wakeman` | Currently unavailable |
 | B01GTP417C | `eno-doublenest-hammock` | Currently unavailable |
 
-Several are big-name staples (Sawyer Squeeze, ENO DoubleNest, Coleman 1-burner), so
-some may be temporary stock gaps. Re-check before swapping.
+The 2026-12-02 entries for `graco-pack-n-play-on-the-go`, `drytote-desiccant-packs`,
+`first-alert-ez-fire-spray`, `sawyer-squeeze-water-filter`,
+`sabre-frontiersman-max-bear-spray`, `kelty-space-cadet-40` and
+`kelty-cosmic-20-down` were not flagged this run (restocked or deprecated).
 
 ## Needs a human decision
 
