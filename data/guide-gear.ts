@@ -1327,6 +1327,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'KID_GEAR', productId: 'pull-through-knife-sharpener' },
     { slot: 'KID_GEAR', productId: 'mineral-oil-food-safe' },
   ],
+  'how-to-waterproof-a-tent': [
+    { slot: 'STORAGE', productId: 'nikwax-tent-gear-solarproof' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'RAIN_GEAR', productId: 'rainleaf-microfiber-towel' },
+    { slot: 'STORAGE', productId: 'drytote-desiccant-packs' },
+  ],
   'how-to-store-camping-gear': [
     { slot: 'STORAGE', productId: 'iris-weatherpro-44qt-bins' },
     { slot: 'STORAGE', productId: 'drytote-desiccant-packs' },
