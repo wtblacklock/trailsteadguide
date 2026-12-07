@@ -166,9 +166,9 @@ export default function Page() {
           BLM manages public land in Western states (Arizona, Nevada, Utah, Colorado, New Mexico, California, Oregon, Washington, Idaho, Montana, Wyoming). Much of this land allows free dispersed camping under the same rules as National Forest camping. The BLM website and the onX Offroad app show land boundaries.
         </p>
 
-        <h3>America the Beautiful Annual Pass: $80</h3>
+        <h3>America the Beautiful Annual Pass: $80 for U.S. residents</h3>
         <p>
-          The federal America the Beautiful pass ($80/year) covers entrance fees at all National Parks, National Forests, BLM land, and Fish and Wildlife sites for the year. If your family will visit any federally managed camping area, it pays for itself on the first trip (Grand Canyon entrance fee alone is $35 per vehicle). Buy it at any National Park entrance station or at store.usgs.gov.
+          The federal America the Beautiful pass ($80/year for U.S. residents, $250 for nonresidents since January 2026) covers entrance fees at all National Parks, National Forests, BLM land, and Fish and Wildlife sites for the year. If your family will visit any federally managed camping area, it pays for itself on the first trip (Grand Canyon entrance fee alone is $35 per vehicle). Buy it at any National Park entrance station or at store.usgs.gov.
         </p>
 
         <h3>KOA and private campgrounds: more expensive, more amenities</h3>

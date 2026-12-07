@@ -60,7 +60,7 @@ export default function Page() {
           },
           {
             q: 'How early do I need to book Rocky Mountain National Park?',
-            a: 'Six months for the popular weekend dates. RMNP campgrounds (Moraine Park, Glacier Basin, Aspenglen, Timber Creek) reserve through recreation.gov, and summer weekends fill within hours of the window opening. Mid-week dates and the late-September shoulder are dramatically easier. Colorado state parks (Cheyenne Mountain, Eleven Mile, State Forest, Steamboat Lake) are also competitive but a notch below RMNP.',
+            a: 'Six months for the popular weekend dates. RMNP campgrounds (Moraine Park, Glacier Basin, Aspenglen, Timber Creek) reserve through recreation.gov, and summer weekends fill within hours of the window opening. Mid-week dates and the late-September shoulder are dramatically easier. Note that a campsite reservation is not park entry: RMNP has run a timed-entry permit system every summer since 2020, booked separately on recreation.gov, covering May 22 through mid-October in 2026, so check nps.gov/romo for the current season before you go. Colorado state parks (Cheyenne Mountain, Eleven Mile, State Forest, Steamboat Lake) are also competitive but a notch below RMNP.',
           },
           {
             q: 'Are there bears? Do I need a bear canister?',
@@ -92,7 +92,7 @@ export default function Page() {
     >
       <QuickAnswer
         tldr="Plan around afternoon thunderstorms, cold mountain nights even in July, and altitude. Start at a Front Range state park."
-        summary="High-elevation Colorado camping runs mid-June through mid-September; Front Range and lower-elevation parks stretch May-October. Even in July, nights at 9,000+ ft drop into the 30s - bring a 20°F sleeping bag and an R-4 sleeping pad. Summer afternoon thunderstorms build between 1pm and 4pm almost daily; pitch the tent before lunch and turn around hikes by noon to be below treeline before lightning fires up. Altitude is real at 8,000-10,000 ft: drink more water than feels reasonable, skip alcohol the first night, and start lower if you can. Black bears are habituated to mountain campgrounds - use the bear box or lock everything scented in a hard-sided car. For a first trip, pick a Front Range state park (Cheyenne Mountain, Chatfield, Cherry Creek, Eleven Mile) below 8,000 ft and save Rocky Mountain National Park for trip three - RMNP weekends fill within hours of the 6-month booking window opening."
+        summary="High-elevation Colorado camping runs mid-June through mid-September; Front Range and lower-elevation parks stretch May-October. Even in July, nights at 9,000+ ft drop into the 30s - bring a 20°F sleeping bag and an R-4 sleeping pad. Summer afternoon thunderstorms build between 1pm and 4pm almost daily; pitch the tent before lunch and turn around hikes by noon to be below treeline before lightning fires up. Altitude is real at 8,000-10,000 ft: drink more water than feels reasonable, skip alcohol the first night, and start lower if you can. Black bears are habituated to mountain campgrounds - use the bear box or lock everything scented in a hard-sided car. For a first trip, pick a Front Range state park (Cheyenne Mountain, Chatfield, Cherry Creek, Eleven Mile) below 8,000 ft and save Rocky Mountain National Park for trip three - RMNP weekends fill within hours of the 6-month booking window opening, and a campsite there is not park entry, because RMNP has run a separate timed-entry permit system every summer since 2020."
       />
       <h2>What camping in Colorado is actually like</h2>
       <ul>
@@ -175,7 +175,7 @@ export default function Page() {
 
       <h3>National parks and federal lands</h3>
       <p>
-        Rocky Mountain National Park, Mesa Verde, Great Sand Dunes, and Black Canyon of the Gunnison reserve through <a href="https://www.recreation.gov/" rel="noopener" target="_blank">recreation.gov</a>. RMNP is the headliner - and the hardest reservation in the state. Moraine Park and Aspenglen on the east side fill within minutes of opening; Timber Creek on the west side (Grand Lake entrance) is slightly easier and the better choice if you&apos;re coming from I-70 anyway. Great Sand Dunes&apos; Piñon Flats is one of the most underrated beginner trips in the state - flat sites, the highest dunes in North America at the back door, and a fraction of RMNP&apos;s reservation pressure.
+        Rocky Mountain National Park, Mesa Verde, Great Sand Dunes, and Black Canyon of the Gunnison reserve through <a href="https://www.recreation.gov/" rel="noopener" target="_blank">recreation.gov</a>. RMNP is the headliner - and the hardest reservation in the state. One thing a campsite reservation does not include is park entry: RMNP has run a timed-entry permit system every summer since 2020, booked separately on recreation.gov, and in 2026 it covered May 22 through mid-October. Check <a href="https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm" rel="noopener" target="_blank">nps.gov/romo</a> for the current season&apos;s dates and permit types before you drive up. Moraine Park and Aspenglen on the east side fill within minutes of opening; Timber Creek on the west side (Grand Lake entrance) is slightly easier and the better choice if you&apos;re coming from I-70 anyway. Great Sand Dunes&apos; Piñon Flats is one of the most underrated beginner trips in the state - flat sites, the highest dunes in North America at the back door, and a fraction of RMNP&apos;s reservation pressure.
       </p>
 
       <h3>National forest campgrounds</h3>
@@ -293,7 +293,7 @@ export default function Page() {
       </p>
       <h3>How early do I need to book Rocky Mountain National Park?</h3>
       <p>
-        Six months for popular weekends - the morning the recreation.gov window opens at 8am Mountain. Mid-week and late September are easier. State and national-forest alternatives are far less competitive.
+        Six months for popular weekends - the morning the recreation.gov window opens at 8am Mountain. Mid-week and late September are easier. State and national-forest alternatives are far less competitive. Your campsite is not park entry: RMNP has run a timed-entry permit system every summer since 2020, booked separately on recreation.gov, so check nps.gov/romo for the current season&apos;s dates.
       </p>
       <h3>Are there bears? Do I need a bear canister?</h3>
       <p>
