@@ -493,6 +493,17 @@ export const GUIDES: Guide[] = [
     relatedGuides: ['rainy-camping-trips', 'fall-camping-for-beginners', 'how-to-set-up-a-tent'],
   },
   {
+    slug: 'how-to-waterproof-a-tent',
+    category: 'basics',
+    title: 'How to Waterproof a Tent',
+    description: 'Hose-test the fly, wash it by hand, seal leaking seams, and re-apply the water-repellent finish, plus the signs that the tent is past saving.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Waterproof a Tent',
+    metaDescription:
+      'How to waterproof a tent at home: test the fly, clean it, seal the seams, re-apply the water-repellent coating, and know when the tent is past saving.',
+    relatedGuides: ['how-to-store-camping-gear', 'how-to-prevent-tent-condensation', 'rainy-camping-trips', 'best-tent-for-rainy-camping'],
+  },
+  {
     slug: 'how-to-store-camping-gear',
     category: 'basics',
     title: 'How to Store Camping Gear for the Off-Season',
@@ -502,7 +513,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Store Camping Gear Off-Season',
     metaDescription:
       'How to store camping gear over winter: drying the tent, storing sleeping bags uncompressed, pulling batteries before they corrode, and propane rules.',
-    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list'],
+    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list', 'how-to-waterproof-a-tent'],
   },
   {
     slug: 'how-to-wash-a-sleeping-bag',
@@ -1234,7 +1245,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Dry Wet Gear While Camping',
     metaDescription:
       'How to dry wet clothes, boots, sleeping bags, and a tent at camp in cold, damp weather, what never to do by the fire, and how many kid spares to pack.',
-    relatedGuides: ['rainy-camping-trips', 'how-to-prevent-tent-condensation', 'hypothermia-and-frostbite-in-kids'],
+    relatedGuides: ['rainy-camping-trips', 'how-to-prevent-tent-condensation', 'hypothermia-and-frostbite-in-kids', 'how-to-waterproof-a-tent'],
   },
   {
     slug: 'camping-gifts-for-teens',
