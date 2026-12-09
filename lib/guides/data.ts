@@ -646,7 +646,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Dispersed Camping on BLM & NF Land',
     metaDescription:
       'Dispersed camping on BLM and National Forest land: where it’s legal, the rules that matter, fire restrictions, and when it’s the wrong call for a beginner.',
-    relatedGuides: ['family-camping-on-a-budget', 'national-forest-christmas-tree-permit', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-on-a-budget', 'giardia-and-safe-drinking-water-at-camp', 'how-to-plan-a-camping-trip'],
   },
   {
     slug: 'recreation-gov-reservation-strategy',
@@ -780,6 +780,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Hypothermia and frostbite in kids at camp: the early warning signs, what to do in the first 30 minutes, what not to do, and when to call 911 or head home.',
     relatedGuides: ['how-to-dress-kids-for-cold-weather-camping', 'how-to-keep-kids-warm-camping', 'camping-first-aid-kit-for-families'],
+  },
+  {
+    slug: 'giardia-and-safe-drinking-water-at-camp',
+    category: 'scenario',
+    title: 'Giardia and Safe Drinking Water at Camp',
+    description: 'Which taps at camp are already safe, why clear stream water can still carry Giardia, and the three ways to treat it before a kid drinks it.',
+    eyebrow: 'Drinking water safety',
+    metaTitle: 'Safe Drinking Water at Camp',
+    metaDescription:
+      'Safe drinking water at camp: which taps are potable, why clear stream water can still carry Giardia, and three ways to treat it before a kid drinks it.',
+    relatedGuides: ['water-safety-at-camp-with-kids', 'camping-first-aid-kit-for-families', 'dispersed-camping-on-blm-and-national-forest-land'],
   },
   {
     slug: 'ticks-and-lyme-disease-in-kids',
@@ -965,7 +976,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Family Camping First Aid Kit Checklist',
     metaDescription:
       'What goes in a family camping first aid kit: the base kit, kid-specific add-ons, fall extras, treating common camp injuries, and when to seek urgent care.',
-    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'camping-with-kids-first-time'],
+    relatedGuides: ['family-camping-gear-list', 'giardia-and-safe-drinking-water-at-camp', 'camping-with-kids-first-time'],
   },
   {
     slug: 'sleeping-pad-r-value-explained',
@@ -1212,7 +1223,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Water Safety at Camp With Kids',
     metaDescription:
       'Water safety at camp with kids: why open water is riskier than a pool, life jacket rules, the water watcher habit, and what to do in an emergency.',
-    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'fishing-with-kids-at-camp'],
+    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'giardia-and-safe-drinking-water-at-camp'],
   },
   {
     slug: 'are-sleeping-bag-liners-worth-it',

@@ -1045,6 +1045,11 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'primacare-mylar-emergency-blankets' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'giardia-and-safe-drinking-water-at-camp': [
+    { slot: 'SAFETY', productId: 'sawyer-squeeze-water-filter' },
+    { slot: 'SAFETY', productId: 'reliance-aqua-tainer-7gal-2pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'ticks-and-lyme-disease-in-kids': [
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tick-twister-remover' },
