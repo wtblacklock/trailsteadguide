@@ -1309,6 +1309,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
     { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
   ],
+  'how-to-keep-feet-warm-camping': [
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'big-agnes-divide' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'TENT', productId: 'kelty-wireless-6' },
+  ],
   'how-to-dry-wet-gear-camping': [
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
     { slot: 'RAIN_GEAR', productId: 'rainleaf-microfiber-towel' },

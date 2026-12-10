@@ -768,7 +768,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Dress Kids for Cold Camping',
     metaDescription:
       'How to dress kids for cold-weather camping: the three-layer system, why cotton fails, how many changes to pack, and when to add or shed a layer at camp.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'hypothermia-and-frostbite-in-kids', 'camping-in-40-degree-weather'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'hypothermia-and-frostbite-in-kids', 'camping-in-40-degree-weather', 'how-to-keep-feet-warm-camping'],
   },
   {
     slug: 'hypothermia-and-frostbite-in-kids',
@@ -1190,7 +1190,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Stay Warm in a Tent at Night',
     metaDescription:
       'How to stay warm in a tent at night: the pad-first sleeping system, a hot bottle, dry layers, the bedtime routine, and the mistakes that cause cold nights.',
-    relatedGuides: ['winter-camping-for-beginners', 'sleeping-pad-r-value-explained', 'how-to-keep-kids-warm-camping', 'how-to-prevent-tent-condensation'],
+    relatedGuides: ['winter-camping-for-beginners', 'sleeping-pad-r-value-explained', 'how-to-keep-kids-warm-camping', 'how-to-prevent-tent-condensation', 'how-to-keep-feet-warm-camping'],
+  },
+  {
+    slug: 'how-to-keep-feet-warm-camping',
+    category: 'seasonal',
+    title: 'How to Keep Feet Warm Camping',
+    shortLabel: 'Warm feet',
+    description: 'Dry wool socks, loose boots, a sleep-only pair, a hot bottle, and the habits that stop cold feet for adults and kids at a winter campsite.',
+    eyebrow: 'Cold feet',
+    metaTitle: 'How to Keep Feet Warm Camping',
+    metaDescription:
+      'How to keep feet warm camping: dry wool socks, loose boots, a sleep-only pair, a hot bottle, and evening habits that stop cold feet for adults and kids.',
+    relatedGuides: ['how-to-stay-warm-in-a-tent-at-night', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'sleeping-pad-r-value-explained'],
   },
   {
     slug: 'nighttime-bathroom-trips-camping-with-kids',
