@@ -1,6 +1,6 @@
 # Content Gap Analysis — Trailstead Guide
 
-A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-11-02 against `main` at `9568b15` (previous baseline: 2026-10-12).
+A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-11-30 against `main` at `25f1e5f` (previous baseline: 2026-11-02).
 
 ---
 
@@ -9,20 +9,20 @@ A backlog-shaped audit of the current content surface, what's missing, and what'
 | Area | Count | Status |
 |---|---|---|
 | Plans | 4 | Foundation set — all introductory (backyard / first night / first weekend / family basecamp). No intermediate or activity-specific. Unchanged since the last baseline. |
-| Guides - total | 98 | Up from 82 on 2026-10-12. Sixteen more guides landed in 29 commits, matching the previous record cycle. Two clusters dominate: a six-guide commercial set (five gift guides plus Black Friday, all filed seasonal) and a cold-and-dark family set (dressing kids for cold, winter break, winter camping with dogs, state park cabins, car sleeping). No new location guides this cycle, so location is the only category that did not move. |
-| Guides - Basics | 33 | Up from 29. `how-to-wash-dishes-camping`, `teaching-kids-to-whittle`, `fishing-with-kids-at-camp` and `hiking-with-kids-from-camp` added. Still the densest category, and the last two are at-camp activity guides rather than basics in the usual sense. |
-| Guides - Scenario | 32 | Up from 26. `how-to-dress-kids-for-cold-weather-camping`, `winter-break-camping-with-kids`, `winter-camping-with-dogs`, `state-park-cabin-camping-with-kids`, `how-to-sleep-in-your-car-camping` and `tent-camping-at-an-electric-site` added. Broader life-situation scenarios (group, mobility, allergy, pregnancy) are still absent after four baselines: every addition this cycle was a family or weather scenario. |
-| Guides - Seasonal | 13 | Up from 7, the fastest-growing category two baselines running. But all six additions are commercial: `best-camping-gifts-for-families`, `camping-gifts-for-kids`, `camping-stocking-stuffers`, `gifts-for-new-campers`, `camping-gifts-under-50` and `black-friday-camping-gear`. Seasonal is now 13 guides of which **7 are gift or deal pages** and only 6 are about camping in a season. The taxonomy problem flagged on 2026-10-12 has inverted rather than resolved. |
-| Guides - Location | 20 | Unchanged, and the only static category this cycle. 8 US regions + best-state-parks roundup + 11 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, plus the Ozarks as a cross-state region). WA, OR and TN remain the named second-wave gaps. |
-| Skills | 68 / 12 categories | Unchanged for a third baseline. Foundational + intermediate layer solid; Leave No Trace and Camp Hygiene (backlog #10, #11) still absent. |
-| Activities | 37 / 8 categories | Activity content unchanged, but 4 age/weather landing pages (kids, teenagers, toddlers, rainy-day) now ship as browse surfaces. Water-based category still missing. |
-| Comparison pages | 18 | Up from 17. `3-season-vs-4-season-tent` added, which pairs with the cold-weather guide cluster. Tent / cooler / stove / sleeping-system type compares all shipped. |
+| Guides - total | 119 | Up from 98 on 2026-11-02. Twenty-one more guides in 40 commits, a new record cycle. The dominant new cluster is health and safety: five of the 21 are kid health guides (hypothermia and frostbite, ticks and Lyme, poison ivy, water safety, nighttime bathroom trips). The rest split between gear-care basics (washing a sleeping bag, drying wet gear, liners, temperature ratings) and cold-weather tactics (frozen ground stakes, keeping water and batteries from freezing). |
+| Guides - Basics | 41 | Up from 33, and still the densest category. Eight added, almost all gear-care and technique micro-topics: `are-sleeping-bag-liners-worth-it`, `how-to-dry-wet-gear-camping`, `how-to-pitch-a-tent-on-uneven-ground`, `how-to-put-out-a-campfire`, `how-to-set-up-a-camping-tarp`, `how-to-stake-a-tent-in-frozen-ground`, `how-to-wash-a-sleeping-bag`, `sleeping-bag-temperature-ratings-explained`. The uneven-ground guide closes a named gap in this section. |
+| Guides - Scenario | 39 | Up from 32. Seven added, five of them kid health and safety: `hypothermia-and-frostbite-in-kids`, `ticks-and-lyme-disease-in-kids`, `poison-ivy-oak-and-sumac-in-kids`, `water-safety-at-camp-with-kids`, `nighttime-bathroom-trips-camping-with-kids`, plus `how-to-get-kids-to-sleep-camping` and `camping-with-another-family`. Broader life-situation scenarios (group, mobility, allergy, pregnancy) are still absent after five baselines: every addition this cycle was a family scenario. |
+| Guides - Seasonal | 18 | Up from 13. Five added, and for the first time the mix is mostly genuine: `first-day-hikes-with-kids`, `how-to-keep-batteries-warm-camping`, `how-to-keep-water-from-freezing-camping` and `warm-winter-camping-destinations` are season content; only `camping-gifts-for-teens` is commercial. Seasonal is now 18 guides of which **8 are gift or deal pages** and 10 are about camping in a season. The absolute commercial count still rose, but the ratio improved from 7/13 to 8/18 - the first movement in the right direction since the problem was named on 2026-10-12. |
+| Guides - Location | 21 | Up from 20, the slowest-growing category for a second cycle. `camping-in-south-carolina-for-beginners` is the only addition: 8 US regions + best-state-parks roundup + 12 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, SC, plus the Ozarks as a cross-state region). WA, OR and TN remain the named second-wave gaps and have now gone three cycles without a destination. |
+| Skills | 68 / 12 categories | Unchanged for a **fourth** baseline. Foundational + intermediate layer solid; Leave No Trace and Camp Hygiene (backlog #10, #11) still absent. The only category list that has not moved at all since the first snapshot. |
+| Activities | 37 / 8 categories | Unchanged for a second baseline, including the 4 age/weather landing pages (kids, teenagers, toddlers, rainy-day). Water-based category still missing. |
+| Comparison pages | 20 | Up from 18. `cast-iron-skillet-vs-dutch-oven` and `foam-vs-inflatable-sleeping-pad` added. The sleeping-pad compare pairs with the new temperature-rating and liner basics; the format question (bag vs quilt vs blanket) is still the open sleeping-system gap. Tent / cooler / stove / sleeping-system type compares all shipped. |
 | Research | 2 | Up from 1, plus a `/research` index. Regrets + pack-analysis pieces live. |
 | Gear bundles | 4 | Unchanged. One per plan. No budget-tier, kid-only, or season-specific bundles. |
-| Affiliate catalog | 145 products | Up from 133. Breadth is emphatically no longer the constraint; the bundle surface is. **145 products against 4 bundles**, the widest that gap has ever been. Backlog #12 is now the highest-leverage unshipped gear item. |
+| Affiliate catalog | 147 products | Up from 145. Breadth is emphatically no longer the constraint; the bundle surface is. **147 products against 4 bundles**, the widest that gap has ever been. Backlog #12 is now the highest-leverage unshipped gear item. New this baseline: the 2026-11-30 audit was the first able to reach amazon.com, and found **10 of 142 live affiliate products are not buyable** ("Currently unavailable"), so the catalogue also has a maintenance surface it has never had a measurement for. |
 | Trip Packs (paid) | 4 | One per plan — unchanged. |
-| Printables (free, email-gated) | 19 | Up from 17. Fishing quick reference and the Camping With Dogs Field Card added. Strong analog asset library. |
-| Glossary | 66 terms | Up from 61. DEET, Permethrin, Chiggers, potable water and giardia added, all from the guide cycle that referenced them. Shipped at `/glossary`. |
+| Printables (free, email-gated) | 19 | Unchanged at 19 for the first time in four baselines, while 21 guides shipped. Strong analog asset library, but it stopped tracking the catalogue this cycle. |
+| Glossary | 69 terms | Up from 66. Three terms added from the guide cycle that referenced them. Shipped at `/glossary`. |
 | About / trust | 1 bio | Founder story, FAQ. No testimonials wall, press, or logo strip. |
 | Quiz | 6 questions | Question coverage is sufficient for current personalization output. |
 | Tools | 2 | trip-planner + checklist-generator. `/research`, `/compare` and `/glossary` have shipped; a human-readable HTML sitemap is still missing. |
@@ -51,7 +51,7 @@ Missing (5–8 high-intent titles):
 - ~~**What NOT to bring camping**~~ - **SHIPPED** 2026-10-06 as `what-not-to-bring-camping`.
 - **How to read a campsite map (state/national park reservation maps)** — beginner blocker, currently uncovered.
 - **Camping on a budget** (separate from the family-budget guide) — single + couple version with annual cost breakdown.
-- **Tent setup intermediate: pitching in wind/slope/uneven ground** — graduation step from beginner pitch.
+- ~~**Tent setup intermediate: pitching in wind/slope/uneven ground**~~ - **SHIPPED** 2026-11-30 cycle as `how-to-pitch-a-tent-on-uneven-ground`, with `how-to-stake-a-tent-in-frozen-ground` and `how-to-set-up-a-camping-tarp` alongside it.
 
 ### Guides - Scenario (32)
 Family-specific scenarios are well-covered. Broader life-situation scenarios are missing.
@@ -90,7 +90,7 @@ Missing (5–8 titles):
 - **Second wave: WA, OR, TN** - the highest-volume states left, already linked by the region guides without a destination. Tracked as a Tier-2 gap in section 3.
 - **Camping in Canada (Ontario / BC) for first-timers** - international starter; high search from US visitors. Still the only unshipped item here, and deferred in Tier 3.
 
-### Skills (68 / 12 categories, unchanged for three baselines)
+### Skills (68 / 12 categories, unchanged for four baselines)
 Foundational + intermediate layer is solid. Several whole categories are missing rather than thin.
 
 Missing categories (highest impact):
@@ -217,7 +217,7 @@ Sized as **S** (≤ a day), **M** (2–4 days), **L** (a week+). Lift = expected
 9. ~~**Guide cluster: 4 missing high-intent state guides (NY, MI, PA, GA)**~~ — **SHIPPED**, and over-delivered: WI, WY, MT, UT and AZ shipped alongside them, taking the location cluster from 9 to 18.
 10. **Skill category: Leave No Trace (5–7 skills)** — M / medium lift. AI-citation; pairs with planned methodology block.
 11. **Skill category: Camp Hygiene (4–6 skills)** — S / medium lift. Searchable, scattered topics now.
-12. **Gear: Under-$200 budget bundle + Under-$500 mid bundle** — S each / medium-high lift. Captures "cheap camping gear" intent and gives quiz comfort-tier outputs distinct destinations. **Now the highest-leverage unshipped gear item:** the registry reached 145 products on 2026-11-02 against the same 4 bundles it has had since the first baseline.
+12. **Gear: Under-$200 budget bundle + Under-$500 mid bundle** — S each / medium-high lift. Captures "cheap camping gear" intent and gives quiz comfort-tier outputs distinct destinations. **Now the highest-leverage unshipped gear item:** the registry reached 147 products on 2026-11-30 against the same 4 bundles it has had since the first baseline, and the first successful affiliate sweep (2026-11-30) found 10 of those products unbuyable, so the catalogue needs a curation surface as well as a browse surface.
 13. **Guide: "Camping etiquette" + "How to read a campsite map"** — S each / medium lift. Tactical micro-guides; both are easy AI-citation passages.
 14. **Research piece #3: "Campsite booking timing (Recreation.gov data)"** — M / high lift. Citable stats; supports the new reservation-strategy guide.
 15. **Activities: water-games category (5 activities)** — S–M / medium lift. The age-bucketed browse half of this item **SHIPPED** (kids / teenagers / toddlers / rainy-day landing pages); the water-games content did not. Activity count is still 37 across 8 categories.
@@ -241,7 +241,7 @@ These come from the current catalogue rather than the original May snapshot.
 - **Canonical reservation-systems reference (one table, one source of truth)** — **S effort, high lift.** The 18 location guides plus `recreation-gov-reservation-strategy` now each assert their own booking window, release time, and reservation URL independently. The 2026-09-03 audit found three mutually inconsistent statements of the *same* Recreation.gov release time across three guides. A single sourced table (state, system, URL, window, release time) is both a citable asset and the structural fix that stops the drift. Everything else on this list is optional; this one is maintenance debt that compounds every time a state guide ships.
 - **Seasonal is recovering, but the routing rule is still arbitrary** — **S effort, editorial.** Seasonal sat at 4 guides from May through three baselines and is now **7**, the first movement in four baselines, because `camping-during-hunting-season`, `camping-in-40-degree-weather` and `gifts-for-campers` were filed there on purpose. That resolves the "revive or retire" question in favour of revive. What is left is consistency: in the *same* cycle, `fall-foliage-camping-with-kids` and `thanksgiving-camping-with-kids` shipped as `scenario`, so a gift guide now sits in seasonal while a holiday-weekend guide does not. The remaining work is a one-line written rule for what belongs in seasonal, plus a recategorisation pass over the six holiday and season guides still filed elsewhere (Halloween, Labor Day, Columbus Day, Thanksgiving, fall foliage, off-season gear storage), which would take the category from 7 to 13 with no new writing.
 - **Second wave of state guides: WA, OR, TN** — **M effort each, high lift.** North Carolina **SHIPPED** in the 2026-10-12 cycle as `camping-in-north-carolina-for-beginners`. The region guides still link `parks.wa.gov`, `stateparks.oregon.gov` and `tnstateparks.com` without a dedicated destination. These are the highest-volume states left after the eleven that shipped, and the guide template is well established. Ship them *after* the canonical reservation table, so they consume it rather than adding three more copies of the same facts.
-- **Location index / state picker** — **S effort, medium lift.** 20 location guides have no browse surface between the guides hub and the individual article. A simple state-and-region picker would convert the cluster's internal-link value.
+- **Location index / state picker** — **S effort, medium lift.** 21 location guides have no browse surface between the guides hub and the individual article. A simple state-and-region picker would convert the cluster's internal-link value.
 - **Gear bundles have not kept pace with the catalogue** — **S–M effort, medium-high lift.** The affiliate catalogue has tripled (44 to 133 products) while bundles stayed at 4, so most of the catalogue has no bundle surface. The gap has widened at every one of the last four baselines. This strengthens the existing budget-tier bundle items (#12) rather than replacing them.
 
 ### Movement in the 2026-09-07 re-baseline
@@ -411,6 +411,88 @@ that Florida State Parks book "up to 11 months ahead", which is the resident win
 get 10 under HB 109. The site had the correct split written down in two other guides at the time
 the new one shipped with the wrong one. That is the failure mode a shared source of truth fixes
 by construction, and it is the fifth consecutive audit to make the case.
+
+### Movement in the 2026-11-30 re-baseline
+
+Forty commits landed since `9568b15`, taking the catalogue from 98 to **119** guides. It is the
+largest cycle on record, beating the previous record of 16.
+
+**Twenty-one guides shipped and closed one named gap.** That gap is a section-2 micro-topic
+(`how-to-pitch-a-tent-on-uneven-ground`, the "tent setup intermediate" entry under Basics). **No
+Tier 1, Tier 2 or Tier 3 item moved.** This is the third consecutive cycle with that shape, and
+the named gaps are now very old: Leave No Trace (#10) and Camp Hygiene (#11) have been open
+across five baselines and the skills catalogue has not changed at all in that time; the budget
+and mid gear bundles (#12), water-games activities (#15), camping etiquette and
+how-to-read-a-campsite-map (#13) and the testimonials wall (#7) are all exactly where they were
+on 2026-10-12. Content velocity is not the constraint on this site and has not been for three
+months; backlog routing is.
+
+**The seasonal taxonomy problem improved for the first time.** Four of the five new seasonal
+guides are genuine season content rather than gift pages, so the ratio moved from 7-of-13
+commercial to 8-of-18. The structural decision is still outstanding - eight commercial pages
+still have no browse surface of their own, and the holiday-camping guides are still filed as
+scenario - but the category is no longer drifting further in the wrong direction. Downgrade this
+from "clearest structural decision outstanding" to "worth settling before the next gift cycle".
+
+**A new cluster arrived and it is the first one that is health content.** Five of the 21 new
+guides are kid health and safety (`hypothermia-and-frostbite-in-kids`,
+`ticks-and-lyme-disease-in-kids`, `poison-ivy-oak-and-sumac-in-kids`,
+`water-safety-at-camp-with-kids`, `nighttime-bathroom-trips-camping-with-kids`). With
+`camping-first-aid-kit-for-families`, `tent-heater-safety` and `camping-in-a-heatwave` that is
+**eight health and safety guides with no hub and no shared sourcing convention**. This cluster
+differs from the cold-and-dark and commercial clusters in a way that matters: it is advice people
+act on with a child's wellbeing at stake, which raises the cost of an unsourced or stale claim
+well above the cost of a wrong booking window. It needs a browse surface, and more than that it
+needs a stated standard for what a health claim on this site cites. See the new gap item below.
+
+**Location moved by one guide for the second cycle running.** South Carolina shipped; WA, OR and
+TN have now gone three full cycles as the named second-wave gaps while the region guides keep
+linking those agencies without a destination.
+
+**The reservation-fact surface held, and for a defensible reason.** This is the first cycle in
+six where the audit found **no** stale or wrong reservation fact. All fourteen systems
+re-verified clean, cross-guide release times agreed for a seventh consecutive audit, and - the
+part worth copying - the three new guides most exposed to this failure mode all declined to state
+a specific window. `warm-winter-camping-destinations` ships to a national audience and says "look
+up the reservation window for each park on your list" instead of naming one;
+`camping-in-south-carolina-for-beginners` says "check the park's page for the current booking
+window". That is exactly the construction that would have prevented the
+`winter-break-camping-with-kids` defect last cycle, and it appears to have been learned.
+
+It does not retire the canonical-table item, for two reasons. The generic construction costs
+specificity: South Carolina's window is **13 months**, the longest of any state the site covers
+and a genuinely useful fact, and the guide cannot state it because there is nowhere to state it
+once. And the surface still grows every cycle - 21 location guides plus
+`recreation-gov-reservation-strategy`, `best-state-parks-for-families` and `lib/plan-templates.ts`
+now assert these facts independently. A sixth consecutive clean audit would be evidence the
+problem is gone; one is evidence that writing vaguely is a working stopgap. The table is what lets
+the site be specific *and* correct.
+
+### New gaps identified in the 2026-11-30 re-baseline
+
+- **Camp health and safety hub, with a sourcing standard** - **S effort for the hub, M for the
+  standard, high lift.** Eight guides deep (above) with no browse surface, and `relatedGuides` is
+  doing that work by hand. The hub is the easy half. The half that matters is a written rule for
+  health claims: which sources count (CDC, AAP, state health departments), that every claim names
+  one, and that the weekly audit re-verifies them the way it re-verifies reservation windows. The
+  audit currently has no section for health facts at all, so a stale tick-removal or hypothermia
+  claim would not be caught by anything. This is the highest-value new item on this list.
+- **Annual rollover for year-stamped titles** - **XS effort, time-boxed, expires 2027-01-01.**
+  Nine guides carry "2026" in a title or description across **16 surfaces** (`META_TITLE`, `TITLE`,
+  and catalogue `title` / `metaTitle`), including five gift guides, three tent and sleeping-bag
+  roundups and `best-tent-for-hot-weather`. Every one reads as last year's page from January 1,
+  which is precisely when gift traffic ends and "best tent 2027" traffic begins. This is not an
+  audit edit - retitling inside a 41-character budget is an SEO judgment - but it is a dated task
+  with a hard deadline 31 days out, and it recurs every year. The durable fix is a single
+  `CURRENT_YEAR` constant that the titles interpolate, which turns an annual sweep of 16 surfaces
+  into a one-line change.
+- **Affiliate product curation workflow** - **S effort, medium lift, newly measurable.** The
+  2026-11-30 audit was the first in this series able to reach amazon.com, and `validate:affiliate`
+  returned real data for the first time: 132 of 142 products OK, **10 not buyable**, 0 broken. Two
+  of the ten sit in all four plan gear sets. Until now the script could not distinguish a dead
+  listing from a blocked request, so no one knew the number. Now that it is measurable it needs an
+  owner and a cadence, plus a convention for what replaces a retired product. The 10 current ones
+  are listed in `docs/site-audit/2026-11-30.md`.
 
 ---
 

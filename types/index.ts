@@ -135,9 +135,9 @@ export type PlanTemplate = {
   activities: ActivityItem[]
   safetyNotes: string[]
   meals: Meal[]
-  /** Activity highlight reel for this plan (3–5 total); every one of these must also appear in `activitySchedule`, which may include additional day-by-day activities beyond this list. */
+  /** Activity highlight reel for this plan (3 to 5 total); every one of these must also appear in `activitySchedule`, which may include additional day-by-day activities beyond this list. */
   recommendedActivities: string[]
-  /** Skills curated for this plan, with per-plan rationale (3–4 max). */
+  /** Skills curated for this plan, with per-plan rationale (3 to 4 max). */
   recommendedSkills: PlanSkillRef[]
   /** Day-by-day activity schedule. Every slug must resolve to a real activity (see `getActivityBySlug`). */
   activitySchedule: PlanActivitySchedule
@@ -175,7 +175,7 @@ export type AffiliateProduct = {
   category: 'essential' | 'comfort' | 'convenience'
   templateSlugs: PlanSlug[]
   priceRange: string
-  /** Discovery tags — used by guides to find products by topic. */
+  /** Discovery tags - used by guides to find products by topic. */
   tags?: AffiliateProductTag[]
   /**
    * Canonical gear slot from `lib/affiliate/gear-slots.ts`. Set on every
