@@ -1052,6 +1052,7 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
   ],
   'poison-ivy-oak-and-sumac-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+    { slot: 'SAFETY', productId: 'caladryl-calamine-lotion' },
   ],
   'sleeping-pad-r-value-explained': [
     { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
