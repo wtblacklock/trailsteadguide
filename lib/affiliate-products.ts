@@ -326,6 +326,20 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     slot: 'SAFETY',
   },
   {
+    id: 'caladryl-calamine-lotion',
+    name: 'Caladryl Calamine Lotion, 6 fl oz',
+    description:
+      'Calamine lotion for poison ivy, oak, and sumac. Dries oozing rashes and relieves the itch kids cannot stop scratching at camp.',
+    amazonAsin: 'B00KM2P7DQ',
+    affiliateUrl: 'https://www.amazon.com/dp/B00KM2P7DQ?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/81-4jwrCVhL._SL1500_.jpg',
+    category: 'essential',
+    templateSlugs: [],
+    priceRange: '~$7',
+    tags: ['family', 'budget', 'with-kids', 'rain-ready'],
+    slot: 'SAFETY',
+  },
+  {
     id: 'allen-blaze-orange-vest',
     name: 'Allen Deluxe Orange Hunting Vest',
     description:
