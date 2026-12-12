@@ -288,6 +288,10 @@ export default function Page() {
           East Coast. Glow stick necklaces, a hot cocoa toast, and a last log on the fire make it
           feel like a party without keeping the loop awake.
         </p>
+        <p>
+          For a full plan, see our guide to{' '}
+          <Link href="/guides/new-years-eve-camping-with-kids">New Year&apos;s Eve camping with kids</Link>.
+        </p>
 
         <h2>Things to do once you are there</h2>
         <p>
