@@ -835,7 +835,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'new-years-eve-camping-with-kids'],
   },
   {
     slug: 'winter-camping-activities-for-kids',
@@ -1087,7 +1087,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'First Day Hikes With Kids',
     metaDescription:
       'First Day Hikes with kids: how to find a guided New Year\'s Day hike at a state park, what to wear and pack for January cold, and how to pace little legs.',
-    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids'],
+    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids', 'new-years-eve-camping-with-kids'],
   },
   {
     slug: 'hiking-with-kids-from-camp',
@@ -1203,6 +1203,18 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to keep feet warm camping: dry wool socks, loose boots, a sleep-only pair, a hot bottle, and evening habits that stop cold feet for adults and kids.',
     relatedGuides: ['how-to-stay-warm-in-a-tent-at-night', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'sleeping-pad-r-value-explained'],
+  },
+  {
+    slug: 'new-years-eve-camping-with-kids',
+    category: 'seasonal',
+    title: "New Year's Eve Camping With Kids",
+    shortLabel: "New Year's Eve",
+    description: "How to book, warm up, and celebrate New Year's Eve at camp with kids: an early countdown, no fireworks, and a first-day hike.",
+    eyebrow: 'Holiday camping',
+    metaTitle: "New Year's Eve Camping With Kids",
+    metaDescription:
+      "New Year's Eve camping with kids: how to pick a site, run an early countdown, keep kids warm, skip fireworks, and plan a first-day hike.",
+    relatedGuides: ['winter-break-camping-with-kids', 'first-day-hikes-with-kids', 'how-to-stay-warm-in-a-tent-at-night', 'camping-after-dark-with-kids'],
   },
   {
     slug: 'nighttime-bathroom-trips-camping-with-kids',
