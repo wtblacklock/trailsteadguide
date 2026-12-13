@@ -682,6 +682,18 @@ export const GUIDES: Guide[] = [
     relatedGuides: ['labor-day-weekend-camping', 'how-to-keep-kids-warm-camping', 'halloween-camping-with-kids'],
   },
   {
+    slug: 'presidents-day-weekend-camping',
+    category: 'scenario',
+    title: 'Presidents Day Weekend Camping With Kids',
+    shortLabel: 'Presidents Day',
+    description: 'The first long camping weekend of the year: warm regions book early, cold regions are mostly closed, and the forecast low decides the trip.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'Presidents Day Weekend Camping Guide',
+    metaDescription:
+      'Presidents Day weekend camping with kids: why warm-region sites book first, what is closed up north, a cold-weather fallback plan, and what to pack.',
+    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy'],
+  },
+  {
     slug: 'fall-foliage-camping-with-kids',
     category: 'scenario',
     title: 'Fall Foliage Camping With Kids',
@@ -858,7 +870,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Warm Winter Camping Spots for Families',
     metaDescription:
       'Where to tent camp warm this winter with kids: Florida, the Gulf Coast, south Texas, southern Arizona, and the California deserts, plus when to book.',
-    relatedGuides: ['winter-break-camping-with-kids', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
+    relatedGuides: ['winter-break-camping-with-kids', 'presidents-day-weekend-camping', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
   },
   {
     slug: 'camping-in-40-degree-weather',
