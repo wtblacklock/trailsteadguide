@@ -802,7 +802,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Ticks and Lyme Disease at Camp',
     metaDescription:
       'Ticks and Lyme disease at camp: how to keep ticks off your family, do an evening tick check, remove one safely, and spot the early signs of Lyme disease.',
-    relatedGuides: ['camping-first-aid-kit-for-families', 'hiking-with-kids-from-camp', 'camping-in-the-appalachians-for-beginners'],
+    relatedGuides: ['camping-first-aid-kit-for-families', 'bee-and-wasp-stings-in-kids', 'camping-in-the-appalachians-for-beginners'],
   },
   {
     slug: 'poison-ivy-oak-and-sumac-in-kids',
@@ -814,7 +814,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Poison Ivy, Oak, Sumac at Camp',
     metaDescription:
       'Poison ivy, oak, and sumac at camp: how to spot them, wash exposure off fast, treat the rash, and know when it needs a doctor.',
-    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families', 'hiking-with-kids-from-camp'],
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'bee-and-wasp-stings-in-kids', 'hiking-with-kids-from-camp'],
+  },
+  {
+    slug: 'bee-and-wasp-stings-in-kids',
+    category: 'scenario',
+    title: 'Bee and Wasp Stings in Kids at Camp',
+    description:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    eyebrow: 'Sting and allergy safety',
+    metaTitle: 'Bee and Wasp Stings at Camp',
+    metaDescription:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    relatedGuides: ['camping-first-aid-kit-for-families', 'ticks-and-lyme-disease-in-kids', 'poison-ivy-oak-and-sumac-in-kids'],
   },
   {
     slug: 'camping-in-bear-country-with-kids',
@@ -977,7 +989,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Family Camping First Aid Kit Checklist',
     metaDescription:
       'What goes in a family camping first aid kit: the base kit, kid-specific add-ons, fall extras, treating common camp injuries, and when to seek urgent care.',
-    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'camping-with-kids-first-time'],
+    relatedGuides: ['family-camping-gear-list', 'bee-and-wasp-stings-in-kids', 'camping-with-kids-first-time'],
   },
   {
     slug: 'sleeping-pad-r-value-explained',

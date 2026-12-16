@@ -1062,6 +1062,9 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
     { slot: 'SAFETY', productId: 'caladryl-calamine-lotion' },
   ],
+  'bee-and-wasp-stings-in-kids': [
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'sleeping-pad-r-value-explained': [
     { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
     { slot: 'SLEEP_SURFACE', productId: 'rab-ionosphere-5-5' },
