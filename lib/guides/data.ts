@@ -103,7 +103,7 @@ export const GUIDES: Guide[] = [
     title: 'Rainy Camping Trips',
     description: 'Tarp setup, condensation, dry-camp recovery, and the call on whether to bail.',
     eyebrow: 'Rain',
-    relatedGuides: ['how-to-prevent-tent-condensation', 'how-to-dry-wet-gear-camping', 'camping-when-the-weather-turns'],
+    relatedGuides: ['how-to-prevent-tent-condensation', 'how-to-dry-wet-gear-camping', 'camping-when-the-weather-turns', 'how-to-start-a-fire-with-wet-wood'],
   },
   {
     slug: 'camping-with-dogs-first-time',
@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -283,7 +283,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Georgia Camping for Beginners (Heat)',
     metaDescription:
       'Camping in Georgia for beginners: North Georgia mountain parks, Cumberland Island, heat and humidity, bugs, snakes, and the setup that handles it.',
-    relatedGuides: ['camping-in-florida-for-beginners', 'camping-in-a-heatwave', 'summer-camping-for-beginners'],
+    relatedGuides: ['camping-in-florida-for-beginners', 'camping-in-a-heatwave', 'camping-in-south-carolina-for-beginners'],
   },
   {
     slug: 'camping-in-north-carolina-for-beginners',
@@ -295,7 +295,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'North Carolina Camping for Beginners',
     metaDescription:
       'Camping in North Carolina for beginners: Blue Ridge state parks, fall color, cold mountain nights, bears, the Outer Banks, and the setup that handles it.',
-    relatedGuides: ['camping-in-the-appalachians-for-beginners', 'how-to-keep-kids-warm-camping', 'camping-in-bear-country-with-kids'],
+    relatedGuides: ['camping-in-the-appalachians-for-beginners', 'camping-in-south-carolina-for-beginners', 'camping-in-bear-country-with-kids'],
   },
   {
     slug: 'camping-in-wisconsin-for-beginners',
@@ -392,7 +392,7 @@ export const GUIDES: Guide[] = [
     title: 'How to Choose a Family Campsite',
     description: 'What site features actually matter with kids - shade, bathroom distance, and how to read a campground map.',
     eyebrow: 'Planning',
-    relatedGuides: ['family-camping-for-beginners', 'best-state-parks-for-families', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-for-beginners', 'best-state-parks-for-families', 'how-to-plan-a-camping-trip', 'how-to-choose-a-winter-campsite'],
   },
   {
     slug: 'family-camping-on-a-budget',
@@ -493,6 +493,17 @@ export const GUIDES: Guide[] = [
     relatedGuides: ['rainy-camping-trips', 'fall-camping-for-beginners', 'how-to-set-up-a-tent'],
   },
   {
+    slug: 'how-to-waterproof-a-tent',
+    category: 'basics',
+    title: 'How to Waterproof a Tent',
+    description: 'Hose-test the fly, wash it by hand, seal leaking seams, and re-apply the water-repellent finish, plus the signs that the tent is past saving.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Waterproof a Tent',
+    metaDescription:
+      'How to waterproof a tent at home: test the fly, clean it, seal the seams, re-apply the water-repellent coating, and know when the tent is past saving.',
+    relatedGuides: ['how-to-store-camping-gear', 'how-to-prevent-tent-condensation', 'rainy-camping-trips', 'best-tent-for-rainy-camping'],
+  },
+  {
     slug: 'how-to-store-camping-gear',
     category: 'basics',
     title: 'How to Store Camping Gear for the Off-Season',
@@ -502,7 +513,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Store Camping Gear Off-Season',
     metaDescription:
       'How to store camping gear over winter: drying the tent, storing sleeping bags uncompressed, pulling batteries before they corrode, and propane rules.',
-    relatedGuides: ['how-to-break-camp', 'fall-camping-for-beginners', 'family-camping-gear-list'],
+    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list', 'how-to-waterproof-a-tent'],
+  },
+  {
+    slug: 'how-to-wash-a-sleeping-bag',
+    category: 'basics',
+    title: 'How to Wash a Sleeping Bag Before Winter Storage',
+    description:
+      'One gentle wash before storage: the right washer, a mild technical cleaner, a long low-heat dry, and how to handle kid-sized spills.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Wash a Sleeping Bag',
+    metaDescription:
+      'How to wash a sleeping bag at home: the right washer, a gentle cleaner, a low-heat dry, and when kid-sized spills mean it is time to wash before storage.',
+    relatedGuides: ['how-to-store-camping-gear', 'are-sleeping-bag-liners-worth-it', 'sleeping-bag-temperature-ratings-explained'],
   },
   {
     slug: 'best-tent-for-rainy-camping',
@@ -570,7 +593,7 @@ export const GUIDES: Guide[] = [
     title: 'How to Start a Campfire',
     description: 'Checking before you build, gathering materials, picking a structure, and lighting it - plus wet-weather backups.',
     eyebrow: 'How-to',
-    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle'],
+    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle', 'how-to-start-a-fire-with-wet-wood'],
   },
   {
     slug: 'how-to-put-out-a-campfire',
@@ -623,7 +646,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Dispersed Camping on BLM & NF Land',
     metaDescription:
       'Dispersed camping on BLM and National Forest land: where it’s legal, the rules that matter, fire restrictions, and when it’s the wrong call for a beginner.',
-    relatedGuides: ['family-camping-on-a-budget', 'camping-for-beginners', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-on-a-budget', 'giardia-and-safe-drinking-water-at-camp', 'how-to-plan-a-camping-trip'],
   },
   {
     slug: 'recreation-gov-reservation-strategy',
@@ -657,6 +680,30 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Columbus Day (Indigenous Peoples\' Day) weekend camping: foliage crowds, campground closures, what still has openings, and packing for cold nights.',
     relatedGuides: ['labor-day-weekend-camping', 'how-to-keep-kids-warm-camping', 'halloween-camping-with-kids'],
+  },
+  {
+    slug: 'presidents-day-weekend-camping',
+    category: 'scenario',
+    title: 'Presidents Day Weekend Camping With Kids',
+    shortLabel: 'Presidents Day',
+    description: 'The first long camping weekend of the year: warm regions book early, cold regions are mostly closed, and the forecast low decides the trip.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'Presidents Day Weekend Camping Guide',
+    metaDescription:
+      'Presidents Day weekend camping with kids: why warm-region sites book first, what is closed up north, a cold-weather fallback plan, and what to pack.',
+    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy', 'mlk-day-weekend-camping'],
+  },
+  {
+    slug: 'mlk-day-weekend-camping',
+    category: 'scenario',
+    title: 'MLK Day Weekend Camping With Kids',
+    shortLabel: 'MLK Day',
+    description: 'A three-day weekend in the coldest month: what is open, how to pack for a January night, a cabin plan B, and ways to turn the day off into a service project.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'MLK Day Weekend Camping With Kids',
+    metaDescription:
+      'MLK Day weekend camping with kids: what is open in January, the cold-weather setup, a plan B cabin, and ways to turn the day off into a service project.',
+    relatedGuides: ['presidents-day-weekend-camping', 'winter-break-camping-with-kids', 'state-park-cabin-camping-with-kids', 'first-day-hikes-with-kids'],
   },
   {
     slug: 'fall-foliage-camping-with-kids',
@@ -723,7 +770,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping During Hunting Season',
     metaDescription:
       'Camping during hunting season with kids: check which seasons are open, which public land allows hunting, and the blaze orange rules that keep you visible.',
-    relatedGuides: ['fall-camping-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land', 'camping-after-dark-with-kids'],
+    relatedGuides: ['fall-camping-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land', 'national-forest-christmas-tree-permit'],
   },
   {
     slug: 'how-to-keep-kids-warm-camping',
@@ -734,7 +781,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Keep Kids Warm Camping on Cold Nights',
     metaDescription:
       'How to keep kids warm camping: the ground-up sleep system, what to wear to bed, mistakes that make kids cold, and how to warm a shivering child at 2 a.m.',
-    relatedGuides: ['best-camping-sleeping-bag-for-kids', 'how-to-dress-kids-for-cold-weather-camping', 'tent-heater-safety'],
+    relatedGuides: ['best-camping-sleeping-bag-for-kids', 'how-to-dress-kids-for-cold-weather-camping', 'tent-heater-safety', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'how-to-dress-kids-for-cold-weather-camping',
@@ -745,7 +792,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Dress Kids for Cold Camping',
     metaDescription:
       'How to dress kids for cold-weather camping: the three-layer system, why cotton fails, how many changes to pack, and when to add or shed a layer at camp.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'hypothermia-and-frostbite-in-kids', 'camping-in-40-degree-weather'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'hypothermia-and-frostbite-in-kids', 'camping-in-40-degree-weather', 'how-to-keep-feet-warm-camping'],
   },
   {
     slug: 'hypothermia-and-frostbite-in-kids',
@@ -759,6 +806,17 @@ export const GUIDES: Guide[] = [
     relatedGuides: ['how-to-dress-kids-for-cold-weather-camping', 'how-to-keep-kids-warm-camping', 'camping-first-aid-kit-for-families'],
   },
   {
+    slug: 'giardia-and-safe-drinking-water-at-camp',
+    category: 'scenario',
+    title: 'Giardia and Safe Drinking Water at Camp',
+    description: 'Which taps at camp are already safe, why clear stream water can still carry Giardia, and the three ways to treat it before a kid drinks it.',
+    eyebrow: 'Drinking water safety',
+    metaTitle: 'Safe Drinking Water at Camp',
+    metaDescription:
+      'Safe drinking water at camp: which taps are potable, why clear stream water can still carry Giardia, and three ways to treat it before a kid drinks it.',
+    relatedGuides: ['water-safety-at-camp-with-kids', 'camping-first-aid-kit-for-families', 'dispersed-camping-on-blm-and-national-forest-land'],
+  },
+  {
     slug: 'ticks-and-lyme-disease-in-kids',
     category: 'scenario',
     title: 'Ticks and Lyme Disease in Kids at Camp',
@@ -767,7 +825,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Ticks and Lyme Disease at Camp',
     metaDescription:
       'Ticks and Lyme disease at camp: how to keep ticks off your family, do an evening tick check, remove one safely, and spot the early signs of Lyme disease.',
-    relatedGuides: ['camping-first-aid-kit-for-families', 'snake-safety-at-camp-with-kids', 'hiking-with-kids-from-camp'],
+    relatedGuides: ['camping-first-aid-kit-for-families', 'snake-safety-at-camp-with-kids', 'hiking-with-kids-from-camp', 'bee-and-wasp-stings-in-kids', 'camping-in-the-appalachians-for-beginners'],
   },
   {
     slug: 'poison-ivy-oak-and-sumac-in-kids',
@@ -779,17 +837,25 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Poison Ivy, Oak, Sumac at Camp',
     metaDescription:
       'Poison ivy, oak, and sumac at camp: how to spot them, wash exposure off fast, treat the rash, and know when it needs a doctor.',
-    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'snake-safety-at-camp-with-kids', 'camping-first-aid-kit-for-families'],
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'bee-and-wasp-stings-in-kids', 'hiking-with-kids-from-camp'],
   },
   {
-    slug: 'snake-safety-at-camp-with-kids',
+    slug: 'bee-and-wasp-stings-in-kids',
     category: 'scenario',
-    title: 'Snake Safety at Camp With Kids',
+    title: 'Bee and Wasp Stings in Kids at Camp',
     description:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    eyebrow: 'Sting and allergy safety',
+    metaTitle: 'Bee and Wasp Stings at Camp',
+    metaDescription:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    relatedGuides: ['camping-first-aid-kit-for-families', 'ticks-and-lyme-disease-in-kids', 'poison-ivy-oak-and-sumac-in-kids'],
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'snake-safety-at-camp-with-kids', 'camping-first-aid-kit-for-families'],
+    slug: 'snake-safety-at-camp-with-kids',
+    title: 'Snake Safety at Camp With Kids',
       'Avoid an encounter, know what to do if you see one, and the first aid steps that matter if a bite happens.',
     eyebrow: 'Snake safety',
     metaTitle: 'Snake Safety at Camp With Kids',
-    metaDescription:
       'Snake safety at camp: avoid an encounter, know what to do if you see one, and the first aid steps if a bite happens, from CDC and Mayo Clinic guidance.',
     relatedGuides: ['camping-in-bear-country-with-kids', 'ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families'],
   },
@@ -824,7 +890,18 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'first-day-hikes-with-kids'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'mlk-day-weekend-camping'],
+  },
+  {
+    slug: 'winter-camping-activities-for-kids',
+    category: 'scenario',
+    title: 'Winter Camping Activities for Kids',
+    description: 'Short, safe things to do in the snow and the long dark: snow walks, sledding rules, tracking games, and how to keep little hands warm.',
+    eyebrow: 'Winter fun',
+    metaTitle: 'Winter Camping Activities for Kids',
+    metaDescription:
+      'Winter camping activities for kids: snow walks, safe sledding, tracking games, and evening ideas for long dark nights, plus how to keep little hands warm.',
+    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids'],
   },
   {
     slug: 'warm-winter-camping-destinations',
@@ -836,7 +913,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Warm Winter Camping Spots for Families',
     metaDescription:
       'Where to tent camp warm this winter with kids: Florida, the Gulf Coast, south Texas, southern Arizona, and the California deserts, plus when to book.',
-    relatedGuides: ['winter-break-camping-with-kids', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
+    relatedGuides: ['winter-break-camping-with-kids', 'presidents-day-weekend-camping', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
   },
   {
     slug: 'camping-in-40-degree-weather',
@@ -848,7 +925,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in 30 and 40 Degree Weather',
     metaDescription:
       'Camping in 40 degree weather or a night in the 30s: the sleeping bag and pad you need, what to wear to bed, and when a cold snap means it is time to leave.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids'],
   },
   {
     slug: 'gifts-for-campers',
@@ -943,7 +1020,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Family Camping First Aid Kit Checklist',
     metaDescription:
       'What goes in a family camping first aid kit: the base kit, kid-specific add-ons, fall extras, treating common camp injuries, and when to seek urgent care.',
-    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'camping-with-kids-first-time'],
+    relatedGuides: ['family-camping-gear-list', 'giardia-and-safe-drinking-water-at-camp', 'bee-and-wasp-stings-in-kids', 'camping-with-kids-first-time'],
   },
   {
     slug: 'sleeping-pad-r-value-explained',
@@ -954,7 +1031,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Sleeping Pad R-Value Explained',
     metaDescription:
       'Sleeping pad R-value explained for family campers: what the number measures, what R-value you need by season, why pads stack, and the air mattress trap.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'best-camping-sleeping-bag-for-kids', 'sleeping-bag-temperature-ratings-explained'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'best-camping-sleeping-bag-for-kids', 'sleeping-bag-temperature-ratings-explained', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'sleeping-bag-temperature-ratings-explained',
@@ -1065,7 +1142,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'First Day Hikes With Kids',
     metaDescription:
       'First Day Hikes with kids: how to find a guided New Year\'s Day hike at a state park, what to wear and pack for January cold, and how to pace little legs.',
-    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids'],
+    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'hiking-with-kids-from-camp',
@@ -1120,7 +1197,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Stake a Tent in Frozen Ground',
     metaDescription:
       'How to stake a tent in frozen ground or snow: steel stakes and pilot holes, deadman anchors, rocks and trees, and getting stakes out the next morning.',
-    relatedGuides: ['camping-in-high-wind', 'winter-camping-for-beginners', 'how-to-set-up-a-tent'],
+    relatedGuides: ['camping-in-high-wind', 'winter-camping-for-beginners', 'how-to-set-up-a-tent', 'how-to-choose-a-winter-campsite'],
   },
   {
     slug: 'how-to-keep-batteries-warm-camping',
@@ -1144,7 +1221,43 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Keep Water From Freezing While Camping',
     metaDescription:
       'How to keep bottles, jugs, and filters from freezing on a cold camping trip: where to store water overnight, why upside down works, and how to thaw a jug.',
-    relatedGuides: ['winter-camping-for-beginners', 'camp-stove-fuel-in-cold-weather', 'how-to-keep-batteries-warm-camping'],
+    relatedGuides: ['winter-camping-for-beginners', 'camp-stove-fuel-in-cold-weather', 'how-to-keep-batteries-warm-camping', 'how-to-choose-a-winter-campsite'],
+  },
+  {
+    slug: 'how-to-choose-a-winter-campsite',
+    category: 'seasonal',
+    title: 'How to Choose a Winter Campsite',
+    shortLabel: 'Winter site',
+    description: 'Sun and wind, where cold air pools, dead branches and snow load, and how to pack a flat tent pad in the snow.',
+    eyebrow: 'Cold-weather how-to',
+    metaTitle: 'How to Choose a Winter Campsite',
+    metaDescription:
+      'How to pick a winter campsite with kids: sun and wind, cold air pooling, dead branches, snow load, and how to pack down a flat tent pad in the snow.',
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-choose-a-family-campsite', 'how-to-stake-a-tent-in-frozen-ground', 'how-to-keep-water-from-freezing-camping'],
+  },
+  {
+    slug: 'how-to-stay-warm-in-a-tent-at-night',
+    category: 'seasonal',
+    title: 'How to Stay Warm in a Tent at Night',
+    shortLabel: 'Sleep warm',
+    description: 'The pad-first sleeping system, a hot bottle, dry layers, and the bedtime routine that keeps a family warm on a cold night in the tent.',
+    eyebrow: 'Cold nights',
+    metaTitle: 'How to Stay Warm in a Tent at Night',
+    metaDescription:
+      'How to stay warm in a tent at night: the pad-first sleeping system, a hot bottle, dry layers, the bedtime routine, and the mistakes that cause cold nights.',
+    relatedGuides: ['winter-camping-for-beginners', 'sleeping-pad-r-value-explained', 'how-to-keep-kids-warm-camping', 'how-to-prevent-tent-condensation', 'how-to-keep-feet-warm-camping'],
+  },
+  {
+    slug: 'how-to-keep-feet-warm-camping',
+    category: 'seasonal',
+    title: 'How to Keep Feet Warm Camping',
+    shortLabel: 'Warm feet',
+    description: 'Dry wool socks, loose boots, a sleep-only pair, a hot bottle, and the habits that stop cold feet for adults and kids at a winter campsite.',
+    eyebrow: 'Cold feet',
+    metaTitle: 'How to Keep Feet Warm Camping',
+    metaDescription:
+      'How to keep feet warm camping: dry wool socks, loose boots, a sleep-only pair, a hot bottle, and evening habits that stop cold feet for adults and kids.',
+    relatedGuides: ['how-to-stay-warm-in-a-tent-at-night', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'sleeping-pad-r-value-explained'],
   },
   {
     slug: 'nighttime-bathroom-trips-camping-with-kids',
@@ -1166,7 +1279,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Water Safety at Camp With Kids',
     metaDescription:
       'Water safety at camp with kids: why open water is riskier than a pool, life jacket rules, the water watcher habit, and what to do in an emergency.',
-    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'fishing-with-kids-at-camp'],
+    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'giardia-and-safe-drinking-water-at-camp'],
   },
   {
     slug: 'are-sleeping-bag-liners-worth-it',
@@ -1199,7 +1312,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Dry Wet Gear While Camping',
     metaDescription:
       'How to dry wet clothes, boots, sleeping bags, and a tent at camp in cold, damp weather, what never to do by the fire, and how many kid spares to pack.',
-    relatedGuides: ['rainy-camping-trips', 'how-to-prevent-tent-condensation', 'hypothermia-and-frostbite-in-kids'],
+    relatedGuides: ['rainy-camping-trips', 'how-to-prevent-tent-condensation', 'hypothermia-and-frostbite-in-kids', 'how-to-waterproof-a-tent'],
   },
   {
     slug: 'camping-gifts-for-teens',
@@ -1212,5 +1325,52 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping gifts for teens that give them their own space and their own job at camp: a hammock, a real headlamp, an adult-size bag, a water filter, and more.',
     relatedGuides: ['camping-gifts-for-kids', 'gifts-for-campers', 'camping-gifts-under-50'],
+  },
+  {
+    slug: 'camping-in-south-carolina-for-beginners',
+    category: 'location',
+    title: 'Camping in South Carolina for Beginners',
+    description: 'Beach, swamp, and mountain state parks, a fall and winter season that beats summer, Congaree, and the bugs, ticks, and gators to plan for.',
+    eyebrow: 'South Carolina',
+    shortLabel: 'South Carolina',
+    metaTitle: 'South Carolina Camping for Beginners',
+    metaDescription:
+      'Camping in South Carolina for beginners: why fall and winter are the best season, beach and mountain state parks, Congaree, bugs, gators, and what to pack.',
+    relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-north-carolina-for-beginners', 'camping-in-florida-for-beginners'],
+  },
+  {
+    slug: 'camping-in-the-snow-with-kids',
+    category: 'seasonal',
+    title: 'Camping in the Snow With Kids',
+    description: 'Pitching on a packed platform, anchoring in snow, keeping kids dry while they play, and when to move to a cabin or go home.',
+    eyebrow: 'Snow camping',
+    shortLabel: 'Snow camping',
+    metaTitle: 'Camping in the Snow With Kids',
+    metaDescription:
+      'Camping in the snow with kids: pitching on a packed platform, snow anchors, keeping kids dry while they play, and when to move to a cabin or go home.',
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids'],
+  },
+  {
+    slug: 'how-to-start-a-fire-with-wet-wood',
+    category: 'basics',
+    title: 'How to Start a Fire With Wet Wood',
+    description: 'Tinder to bring from home, splitting wet wood to its dry core, building off the wet ground, feeding it slowly, and drying the next load.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Start a Fire With Wet Wood',
+    metaDescription:
+      'How to start a campfire with wet wood: find the dry fuel, split to the dry core, build a big kindling base off the wet ground, and dry the next load.',
+    relatedGuides: ['how-to-start-a-campfire', 'rainy-camping-trips', 'campfire-recipes-for-kids'],
+  },
+  {
+    slug: 'national-forest-christmas-tree-permit',
+    category: 'seasonal',
+    title: 'Cutting a Christmas Tree on National Forest Land With Kids',
+    description: 'How national forest Christmas tree permits work, the cutting rules, winter road and hunting season safety, and what to bring for a family outing.',
+    eyebrow: 'Holiday outing',
+    shortLabel: 'Christmas tree',
+    metaTitle: 'National Forest Christmas Tree Permits',
+    metaDescription:
+      'How to get a national forest Christmas tree permit, the cutting rules that come with it, winter road safety, and what to bring for a family tree outing.',
+    relatedGuides: ['dispersed-camping-on-blm-and-national-forest-land', 'camping-during-hunting-season', 'winter-break-camping-with-kids'],
   },
 ]
