@@ -133,8 +133,10 @@ export default function Page() {
         </ul>
         <p>
           If the fly has stopped beading water, this is the right week to re-proof it, while the
-          tent is already up and dry. For the full technique on cleaning, seam care, and folding,
-          see <Link href="/skills/shelter/tent-care-and-storage">tent care and storage</Link>.
+          tent is already up and dry. Our step-by-step guide to{' '}
+          <Link href="/guides/how-to-waterproof-a-tent">waterproofing a tent</Link> covers the hose
+          test, seam sealer, and re-proofing spray. For the full technique on cleaning, seam care,
+          and folding, see <Link href="/skills/shelter/tent-care-and-storage">tent care and storage</Link>.
         </p>
 
         <h2>Sleeping bags and pads: uncompressed, or ruined</h2>
@@ -149,7 +151,8 @@ export default function Page() {
           oversized breathable sack most bags ship with and most people throw away. Wash them first
           only if they need it: body oils compress insulation too, but every wash also costs a
           little loft, so once a season at most, on a gentle cycle, with a technical wash rather
-          than detergent.
+          than detergent. The full method is in{' '}
+          <Link href="/guides/how-to-wash-a-sleeping-bag">how to wash a sleeping bag</Link>.
         </p>
         <p>
           Self-inflating pads store best unrolled with the valve open, which lets the foam stay

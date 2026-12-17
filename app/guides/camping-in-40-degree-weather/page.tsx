@@ -120,7 +120,8 @@ export default function Page() {
             <strong>Low in the 20s.</strong> That is winter camping with different rules. If that
             is the forecast for a family trip, read{' '}
             <Link href="/guides/winter-camping-for-beginners">winter camping for beginners</Link>{' '}
-            and seriously consider a cabin.
+            and seriously consider a cabin. If there will be snow on the ground, see{' '}
+            <Link href="/guides/camping-in-the-snow-with-kids">camping in the snow with kids</Link>.
           </li>
         </ul>
 

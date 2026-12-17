@@ -224,6 +224,11 @@ export default function Page() {
           deeper on managing that seasonal turn.
         </p>
 
+        <p>
+          The same system works for adults: see{' '}
+          <Link href="/guides/how-to-stay-warm-in-a-tent-at-night">how to stay warm in a tent at night</Link>.
+        </p>
+
         <h2>When a kid wakes up cold at 2 a.m.</h2>
         <p>Work the sequence in this order rather than reaching straight for more blankets:</p>
         <ol>

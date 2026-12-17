@@ -1,6 +1,6 @@
 # Content Gap Analysis — Trailstead Guide
 
-A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-11-02 against `main` at `9568b15` (previous baseline: 2026-10-12).
+A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-12-14 against `main` at `60a162d` (previous baseline: 2026-11-02).
 
 ---
 
@@ -8,21 +8,21 @@ A backlog-shaped audit of the current content surface, what's missing, and what'
 
 | Area | Count | Status |
 |---|---|---|
-| Plans | 4 | Foundation set — all introductory (backyard / first night / first weekend / family basecamp). No intermediate or activity-specific. Unchanged since the last baseline. |
-| Guides - total | 98 | Up from 82 on 2026-10-12. Sixteen more guides landed in 29 commits, matching the previous record cycle. Two clusters dominate: a six-guide commercial set (five gift guides plus Black Friday, all filed seasonal) and a cold-and-dark family set (dressing kids for cold, winter break, winter camping with dogs, state park cabins, car sleeping). No new location guides this cycle, so location is the only category that did not move. |
-| Guides - Basics | 33 | Up from 29. `how-to-wash-dishes-camping`, `teaching-kids-to-whittle`, `fishing-with-kids-at-camp` and `hiking-with-kids-from-camp` added. Still the densest category, and the last two are at-camp activity guides rather than basics in the usual sense. |
-| Guides - Scenario | 32 | Up from 26. `how-to-dress-kids-for-cold-weather-camping`, `winter-break-camping-with-kids`, `winter-camping-with-dogs`, `state-park-cabin-camping-with-kids`, `how-to-sleep-in-your-car-camping` and `tent-camping-at-an-electric-site` added. Broader life-situation scenarios (group, mobility, allergy, pregnancy) are still absent after four baselines: every addition this cycle was a family or weather scenario. |
-| Guides - Seasonal | 13 | Up from 7, the fastest-growing category two baselines running. But all six additions are commercial: `best-camping-gifts-for-families`, `camping-gifts-for-kids`, `camping-stocking-stuffers`, `gifts-for-new-campers`, `camping-gifts-under-50` and `black-friday-camping-gear`. Seasonal is now 13 guides of which **7 are gift or deal pages** and only 6 are about camping in a season. The taxonomy problem flagged on 2026-10-12 has inverted rather than resolved. |
-| Guides - Location | 20 | Unchanged, and the only static category this cycle. 8 US regions + best-state-parks roundup + 11 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, plus the Ozarks as a cross-state region). WA, OR and TN remain the named second-wave gaps. |
-| Skills | 68 / 12 categories | Unchanged for a third baseline. Foundational + intermediate layer solid; Leave No Trace and Camp Hygiene (backlog #10, #11) still absent. |
-| Activities | 37 / 8 categories | Activity content unchanged, but 4 age/weather landing pages (kids, teenagers, toddlers, rainy-day) now ship as browse surfaces. Water-based category still missing. |
-| Comparison pages | 18 | Up from 17. `3-season-vs-4-season-tent` added, which pairs with the cold-weather guide cluster. Tent / cooler / stove / sleeping-system type compares all shipped. |
-| Research | 2 | Up from 1, plus a `/research` index. Regrets + pack-analysis pieces live. |
-| Gear bundles | 4 | Unchanged. One per plan. No budget-tier, kid-only, or season-specific bundles. |
-| Affiliate catalog | 145 products | Up from 133. Breadth is emphatically no longer the constraint; the bundle surface is. **145 products against 4 bundles**, the widest that gap has ever been. Backlog #12 is now the highest-leverage unshipped gear item. |
+| Plans | 4 | Foundation set, all introductory (backyard / first night / first weekend / family basecamp). No intermediate or activity-specific. Unchanged for three baselines. |
+| Guides - total | 128 | Up from 98 on 2026-11-02. Thirty more guides in six weeks, the largest absolute jump in the series. The cycle is almost entirely one theme: **winter**. Fourteen of the thirty are cold-weather how-tos (feet, water, batteries, tent warmth, winter campsite choice, frozen ground, snow with kids, hypothermia, winter activities, wet-wood fire, drying gear, waterproofing, sleeping-bag washing, liners). The rest are three health-and-safety guides (ticks, poison ivy, water safety), two compares, one state guide (SC), one holiday (Presidents Day), one event (First Day Hikes) and one permit guide (national forest Christmas tree). |
+| Guides - Basics | 43 | Up from 33. Ten added, mostly gear-care and fire micro-topics: `how-to-pitch-a-tent-on-uneven-ground` (closes a named backlog gap), `how-to-put-out-a-campfire`, `how-to-start-a-fire-with-wet-wood`, `how-to-set-up-a-camping-tarp`, `how-to-dry-wet-gear-camping`, `how-to-waterproof-a-tent`, `how-to-wash-a-sleeping-bag`, `how-to-stake-a-tent-in-frozen-ground`, `are-sleeping-bag-liners-worth-it`, `sleeping-bag-temperature-ratings-explained`. Still the densest category. |
+| Guides - Scenario | 41 | Up from 32. Nine added: `hypothermia-and-frostbite-in-kids`, `ticks-and-lyme-disease-in-kids`, `poison-ivy-oak-and-sumac-in-kids`, `water-safety-at-camp-with-kids`, `nighttime-bathroom-trips-camping-with-kids`, `how-to-get-kids-to-sleep-camping`, `winter-camping-activities-for-kids`, `camping-with-another-family`, `presidents-day-weekend-camping`. A coherent new child-health-and-safety cluster of four is the real story here. Broader life-situation scenarios (group of 10+, mobility, allergy, pregnancy, sober) are still absent after five baselines. |
+| Guides - Seasonal | 23 | Up from 13, the fastest-growing category for a third baseline. Ten added, and this time only one is commercial (`camping-gifts-for-teens`). The other nine are genuinely seasonal: `how-to-keep-feet-warm-camping`, `how-to-stay-warm-in-a-tent-at-night`, `how-to-choose-a-winter-campsite`, `how-to-keep-water-from-freezing-camping`, `how-to-keep-batteries-warm-camping`, `camping-in-the-snow-with-kids`, `warm-winter-camping-destinations`, `first-day-hikes-with-kids`, `national-forest-christmas-tree-permit`. The commercial share therefore improved, from 7/13 to 8/23. But the taxonomy problem did not go away, it changed shape: see the cold-weather routing note below. |
+| Guides - Location | 21 | Up from 20. `camping-in-south-carolina-for-beginners` shipped. 8 US regions + best-state-parks roundup + 12 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, SC, plus the Ozarks as a cross-state region; TX, CA, CO and FL also have their own). WA, OR and TN remain the named second-wave gaps for a third baseline. |
+| Skills | 68 / 12 categories | Unchanged for a **fourth** baseline. Foundational and intermediate layers are solid; Leave No Trace and Camp Hygiene (backlog #10, #11) still absent. The skills surface has now been static while the guide catalogue grew from 66 to 128. |
+| Activities | 37 / 8 categories | Unchanged for a second baseline, landing pages included. Water-based category still missing (backlog #15). |
+| Comparison pages | 20 | Up from 18. `foam-vs-inflatable-sleeping-pad` and `cast-iron-skillet-vs-dutch-oven` added. Note that `lantern-vs-headlamp-vs-flashlight` has been live since before the last baseline and was still listed as missing; it is marked shipped below. |
+| Research | 2 | Unchanged for two baselines. Regrets and pack-analysis pieces live, plus the `/research` index. This is the category the backlog calls the biggest growth lever and it has not moved. |
+| Gear bundles | 4 | Unchanged since the first baseline. One per plan. No budget-tier, kid-only, or season-specific bundles. |
+| Affiliate catalog | 148 products | Up from 145. **148 products against 4 bundles, 37 per bundle**, wider than it has ever been and wider every single baseline. Backlog #12 remains the highest-leverage unshipped gear item. |
 | Trip Packs (paid) | 4 | One per plan — unchanged. |
-| Printables (free, email-gated) | 19 | Up from 17. Fishing quick reference and the Camping With Dogs Field Card added. Strong analog asset library. |
-| Glossary | 66 terms | Up from 61. DEET, Permethrin, Chiggers, potable water and giardia added, all from the guide cycle that referenced them. Shipped at `/glossary`. |
+| Printables (free, email-gated) | 19 | Unchanged. Strong analog asset library; nothing added for the winter cluster, which is the largest guide group on the site. |
+| Glossary | 70 terms | Up from 66, again tracking the guide cycle that referenced the new terms. Shipped at `/glossary`. |
 | About / trust | 1 bio | Founder story, FAQ. No testimonials wall, press, or logo strip. |
 | Quiz | 6 questions | Question coverage is sufficient for current personalization output. |
 | Tools | 2 | trip-planner + checklist-generator. `/research`, `/compare` and `/glossary` have shipped; a human-readable HTML sitemap is still missing. |
@@ -40,7 +40,7 @@ Missing:
 - **National-park-specific plan template** (e.g. "Great Smoky Mountains weekend with kids") — captures one of the fattest beginner intent buckets and slots cleanly under the existing location guides.
 - **Cold-weather plan** — paired naturally with `winter-camping-for-beginners` guide; current plans assume 3-season.
 
-### Guides - Basics (33)
+### Guides - Basics (43)
 Coverage is dense. Most gaps are tactical micro-topics, not whole guides.
 
 Missing (5–8 high-intent titles):
@@ -51,9 +51,9 @@ Missing (5–8 high-intent titles):
 - ~~**What NOT to bring camping**~~ - **SHIPPED** 2026-10-06 as `what-not-to-bring-camping`.
 - **How to read a campsite map (state/national park reservation maps)** — beginner blocker, currently uncovered.
 - **Camping on a budget** (separate from the family-budget guide) — single + couple version with annual cost breakdown.
-- **Tent setup intermediate: pitching in wind/slope/uneven ground** — graduation step from beginner pitch.
+- ~~**Tent setup intermediate: pitching in wind/slope/uneven ground**~~ - **SHIPPED** 2026-11-17 as `how-to-pitch-a-tent-on-uneven-ground`. The wind half is also covered by `camping-in-high-wind`.
 
-### Guides - Scenario (32)
+### Guides - Scenario (41)
 Family-specific scenarios are well-covered. Broader life-situation scenarios are missing.
 
 Missing (5–8 titles):
@@ -66,16 +66,16 @@ Missing (5–8 titles):
 - **Last-minute / impromptu camping** — what you can pull off with 24-hour notice.
 - **Gear-failure recovery** — what to do when the tent leaks / stove won't light / cooler fails — this is a research-piece topic too.
 
-### Guides - Seasonal (13)
-Four broad seasons plus hunting season, 40-degree weather and the gift guide. Sub-seasonal scenarios still thin.
+### Guides - Seasonal (23)
+Four broad seasons plus hunting season, 40-degree weather, eight commercial gift and deal pages, and a nine-guide winter how-to set added this cycle. Sub-seasonal scenarios are no longer thin for winter; they are thin for every other season.
 
 Missing (3–5 titles):
-- **Holiday-weekend camping (Memorial / July 4)** — crowd strategy, reservation timing, alternatives. Labor Day, Columbus Day, Halloween and Thanksgiving have all shipped, the last three filed outside seasonal.
+- **Holiday-weekend camping (Memorial Day / July 4)** - crowd strategy, reservation timing, alternatives. Labor Day, Columbus Day, Halloween, Thanksgiving, the Christmas/New Year stretch and now Presidents Day have all shipped, every one of them filed under scenario rather than seasonal. **Memorial Day and July 4 are the only major camping weekends left uncovered**, and they are the two biggest. Memorial Day 2027 falls on May 31 and the 6-month recreation.gov window for it opens around November 30, 2026, which has already passed, so this guide is late for its own booking cycle.
 - **Shoulder-season camping (April / October)** — dedicated guide for unpredictable weather.
 - ~~**Pre-season prep / off-season teardown**~~ - **SHIPPED** as `how-to-store-camping-gear` (filed under basics, not seasonal).
 - **First warm-weekend camping** — for family audience emerging from winter, distinct from "spring camping for beginners."
 
-### Guides — Location (20)
+### Guides - Location (21)
 US regions are 70% covered; specific high-traffic states are missing.
 
 Missing (5–8 titles):
@@ -108,7 +108,7 @@ Missing within existing categories:
 - **Hiking:** river crossing, hiking in heat/cold. Currently 6.
 - **Stargazing:** photography for kids (phone-only), binocular astronomy. Currently 8 (already deep).
 
-### Activities (37 / 8 categories)
+### Activities (37 / 8 categories, unchanged for two baselines)
 Solid breadth. Underserved by *audience segment* and a few specific categories.
 
 Missing categories / segments:
@@ -119,7 +119,7 @@ Missing categories / segments:
 - **Group games for 10+** — modified versions of existing activities for larger parties, paired with the missing "group camping" guide.
 - **Evening rituals / cooldown** — existing wind-down (4) is thin; gratitude rounds, "best part of today," song circles.
 
-### Comparison pages (18)
+### Comparison pages (20)
 Plan-vs-plan: 2. Product compares: 5. Format works; surface area is small.
 
 Missing (highest leverage):
@@ -130,7 +130,7 @@ Missing (highest leverage):
 - **"Trailstead Guide vs winging it"** — narrative compare. Owns brand-search and serves as conversion page.
 - **Plan vs alternative experience: "Easy Family Basecamp vs renting a cabin"** — high-intent, captures users mid-decision.
 - **Plan vs alternative experience: "Backyard Test vs glamping"** — same shape, different segment.
-- **Headlamp vs lantern vs string lights** — short, high-conversion lighting compare.
+- ~~**Headlamp vs lantern vs string lights**~~ - **SHIPPED** as `lantern-vs-headlamp-vs-flashlight`. This was already live at the previous baseline and had not been marked.
 
 ### Research / data pieces (2)
 The biggest growth lever. One piece live (`first-time-camping-regrets`). Format is proven for backlinks and AI citation.
@@ -143,8 +143,8 @@ Missing (4–6 follow-on ideas):
 - **Beginner gear failure rates: which items break first (forum complaint analysis)** — feeds the gear-failure-recovery guide and product compare reasoning.
 - **What kids actually remember about camping (parent survey / reddit thread synthesis)** — soft-emotional piece, high social shares.
 
-### Gear (4 bundles, 145 products)
-Bundles map 1:1 to plans. Missing the budget and life-stage cuts. The ratio is now 33 products per bundle.
+### Gear (4 bundles, 148 products)
+Bundles map 1:1 to plans. Missing the budget and life-stage cuts. The ratio is now 37 products per bundle.
 
 Missing:
 - **Budget tier: under $200 starter kit** — captures "cheap camping gear for beginners."
@@ -191,8 +191,8 @@ Several useful index/glossary pages are missing.
 Missing:
 - **HTML sitemap page (/sitemap or /map)** — user-facing discovery doc for crawlers and humans.
 - ~~**`/research` index**~~ - **SHIPPED** at `/research`.
-- ~~**`/compare` index**~~ - **SHIPPED** at `/compare`, now parenting 17 compare pages.
-- ~~**Glossary / camping terms page**~~ - **SHIPPED** at `/glossary`, 61 terms.
+- ~~**`/compare` index**~~ - **SHIPPED** at `/compare`, now parenting 20 compare pages.
+- ~~**Glossary / camping terms page**~~ - **SHIPPED** at `/glossary`, 70 terms.
 - **"Start Here" page** — distinct from /about and /how-it-works; a curated path for cold visitors. Optional.
 
 ---
@@ -217,15 +217,21 @@ Sized as **S** (≤ a day), **M** (2–4 days), **L** (a week+). Lift = expected
 9. ~~**Guide cluster: 4 missing high-intent state guides (NY, MI, PA, GA)**~~ — **SHIPPED**, and over-delivered: WI, WY, MT, UT and AZ shipped alongside them, taking the location cluster from 9 to 18.
 10. **Skill category: Leave No Trace (5–7 skills)** — M / medium lift. AI-citation; pairs with planned methodology block.
 11. **Skill category: Camp Hygiene (4–6 skills)** — S / medium lift. Searchable, scattered topics now.
-12. **Gear: Under-$200 budget bundle + Under-$500 mid bundle** — S each / medium-high lift. Captures "cheap camping gear" intent and gives quiz comfort-tier outputs distinct destinations. **Now the highest-leverage unshipped gear item:** the registry reached 145 products on 2026-11-02 against the same 4 bundles it has had since the first baseline.
+12. **Gear: Under-$200 budget bundle + Under-$500 mid bundle** - S each / medium-high lift. Captures "cheap camping gear" intent and gives quiz comfort-tier outputs distinct destinations. **Now the highest-leverage unshipped gear item:** the registry reached 148 products on 2026-12-14 against the same 4 bundles it has had since the first baseline, and the ratio has widened at every baseline without exception.
 13. **Guide: "Camping etiquette" + "How to read a campsite map"** — S each / medium lift. Tactical micro-guides; both are easy AI-citation passages.
 14. **Research piece #3: "Campsite booking timing (Recreation.gov data)"** — M / high lift. Citable stats; supports the new reservation-strategy guide.
-15. **Activities: water-games category (5 activities)** — S–M / medium lift. The age-bucketed browse half of this item **SHIPPED** (kids / teenagers / toddlers / rainy-day landing pages); the water-games content did not. Activity count is still 37 across 8 categories.
+15. **Activities: water-games category (5 activities)** - S to M / medium lift. The age-bucketed browse half of this item **SHIPPED** (kids / teenagers / toddlers / rainy-day landing pages); the water-games content did not. Activity count is still 37 across 8 categories, now for a second baseline, and `water-safety-at-camp-with-kids` shipped this cycle with no activity content to link to.
 16. **Plan: 4-night intermediate state-park stay** — L / medium lift. Repeat-customer destination; later in the funnel than the existing four.
+
+17. **Canonical reservation-systems reference table** - S effort, high lift. Sixth consecutive baseline at or near the top. One dated, sourced row per system (federal, plus each state the site covers): window length, release time, resident/non-resident split, portal URL. Guides link to it instead of restating the numbers. The evidence keeps accumulating: Wyoming took five edits for one fact on 2026-11-02, `winter-break-camping-with-kids` shipped with Florida's resident window while two other guides already had the correct 11/10 split, and this cycle `recreation-gov-reservation-strategy` was found contradicting `camping-in-colorado-for-beginners` and `camping-in-the-desert-southwest-for-beginners` about how Rocky Mountain and Zion release sites. Three separate guides, one fact, two of them right and the flagship one wrong. A table is the artifact that would have prevented all three.
+18. **Write the cold-weather routing rule down, and give the winter cluster a hub** - S effort. Winter is now the single largest theme on the site and it is scattered across three categories by no discernible rule. `how-to-keep-feet-warm-camping`, `how-to-stay-warm-in-a-tent-at-night`, `how-to-choose-a-winter-campsite`, `how-to-keep-water-from-freezing-camping` and `how-to-keep-batteries-warm-camping` are **seasonal**; `how-to-stake-a-tent-in-frozen-ground`, `camp-stove-fuel-in-cold-weather` and `cold-weather-camping-meals` are **basics**; `how-to-keep-kids-warm-camping`, `how-to-dress-kids-for-cold-weather-camping` and `hypothermia-and-frostbite-in-kids` are **scenario**. These are the same kind of page. Roughly 25 guides now belong to this cluster with no browse surface between the hub and the article, and `relatedGuides` is doing that work by hand. This supersedes the "kids in adverse conditions hub" recommendation from 2026-11-02, which described the same problem when it was half the size.
+19. **A browse surface for the commercial pages** - S effort. Eight gift and deal guides (`gifts-for-campers`, `best-camping-gifts-for-families`, `camping-gifts-for-kids`, `camping-gifts-for-teens`, `camping-stocking-stuffers`, `gifts-for-new-campers`, `camping-gifts-under-50`, `black-friday-camping-gear`) sit in `seasonal` with no index. The commercial share of seasonal improved this cycle because seasonal grew, not because the pages found a home. Either `/gifts` or an explicit seasonal sub-nav.
+20. **Memorial Day and July 4 weekend guides** - S each / high lift, promoted out of Tier 3. The last two uncovered major camping weekends and the two largest. Six holiday guides have shipped and these were skipped each time.
+21. **A refresh calendar for dated seasonal content** - XS effort, process. Several pages assert a specific year and have now passed their date with no mechanism to catch it: `stargazing-camping-with-kids` is titled and described around "fall 2026" showers and its Orionids and Leonids entries are spent, `black-friday-camping-gear` names November 27 and 30 2026 in the body, and `when-do-campgrounds-close` illustrates its point with Indian Ford's 2026 season in the present tense. None is factually wrong; all three are selling an expired date. The entry-system guides have the same shape with a longer fuse, since Arches, Glacier, Zion and Rocky Mountain are all scoped to "2026" and none of the four has announced 2027 rules yet. A dated-claims manifest plus a test that fails when a named year goes stale would make this mechanical, the way #131 made the metadata budget mechanical.
 
 ### Tier 3 — nice to have, later or never
 
-- New seasonal sub-guides (holiday weekends, shoulder season). Labor Day **SHIPPED** as `labor-day-weekend-camping`, Halloween as `halloween-camping-with-kids`, Columbus Day as `columbus-day-weekend-camping`, Thanksgiving as `thanksgiving-camping-with-kids` and the Christmas/New Year stretch as `winter-break-camping-with-kids` (all five filed under scenario); **Memorial Day, July 4 and a shoulder-season entry remain** - the two summer holidays are now the only uncovered major weekends.
+- New seasonal sub-guides (holiday weekends, shoulder season). Labor Day **SHIPPED** as `labor-day-weekend-camping`, Halloween as `halloween-camping-with-kids`, Columbus Day as `columbus-day-weekend-camping`, Thanksgiving as `thanksgiving-camping-with-kids`, the Christmas/New Year stretch as `winter-break-camping-with-kids` and Presidents Day as `presidents-day-weekend-camping` (all six filed under scenario); **Memorial Day, July 4 and a shoulder-season entry remain**. See the Seasonal section: these are now promoted out of Tier 3 as item 20, because they are the last two uncovered major weekends and the larger two.
 - Cold-weather plan (only after `winter-camping-for-beginners` traffic justifies it).
 - Email drip sequence (defer until traffic data justifies — user flagged as far-out).
 - Quiz dark-comfort question (only if a corresponding plan-output change ships).
