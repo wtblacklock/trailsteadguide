@@ -87,7 +87,7 @@ export const GUIDES: Guide[] = [
     title: 'Summer Camping With Kids',
     description: 'Heat signs kids won’t tell you about, sunscreen logistics, and water play as the daily centerpiece.',
     eyebrow: 'With kids',
-    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'camping-with-kids-first-time'],
+    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'mosquito-safety-at-camp-with-kids'],
   },
   {
     slug: 'first-night-camping-guide',
@@ -825,7 +825,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Ticks and Lyme Disease at Camp',
     metaDescription:
       'Ticks and Lyme disease at camp: how to keep ticks off your family, do an evening tick check, remove one safely, and spot the early signs of Lyme disease.',
-    relatedGuides: ['camping-first-aid-kit-for-families', 'bee-and-wasp-stings-in-kids', 'camping-in-the-appalachians-for-beginners'],
+    relatedGuides: ['camping-first-aid-kit-for-families', 'mosquito-safety-at-camp-with-kids', 'camping-in-the-appalachians-for-beginners', 'bee-and-wasp-stings-in-kids'],
   },
   {
     slug: 'poison-ivy-oak-and-sumac-in-kids',
@@ -850,6 +850,18 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
     relatedGuides: ['camping-first-aid-kit-for-families', 'ticks-and-lyme-disease-in-kids', 'poison-ivy-oak-and-sumac-in-kids'],
+  },
+  {
+    slug: 'mosquito-safety-at-camp-with-kids',
+    category: 'scenario',
+    title: 'Mosquito Safety at Camp With Kids',
+    description:
+      'The right repellent for each kid’s age, what actually keeps mosquitoes off a campsite, and how to treat an itchy bite.',
+    eyebrow: 'Bug safety',
+    metaTitle: 'Mosquito Safety at Camp With Kids',
+    metaDescription:
+      'Mosquito safety at camp: the right repellent for each kid’s age, what keeps mosquitoes off a campsite, and how to treat an itchy bite.',
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families', 'summer-camping-with-kids'],
   },
   {
     slug: 'camping-in-bear-country-with-kids',
@@ -1012,7 +1024,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Family Camping First Aid Kit Checklist',
     metaDescription:
       'What goes in a family camping first aid kit: the base kit, kid-specific add-ons, fall extras, treating common camp injuries, and when to seek urgent care.',
-    relatedGuides: ['family-camping-gear-list', 'giardia-and-safe-drinking-water-at-camp', 'bee-and-wasp-stings-in-kids', 'camping-with-kids-first-time'],
+    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'mosquito-safety-at-camp-with-kids', 'giardia-and-safe-drinking-water-at-camp', 'bee-and-wasp-stings-in-kids', 'camping-with-kids-first-time'],
   },
   {
     slug: 'sleeping-pad-r-value-explained',
