@@ -78,4 +78,5 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'giardia-and-safe-drinking-water-at-camp': ['camp-first-aid-quick-reference'],
   'poison-ivy-oak-and-sumac-in-kids': ['camp-first-aid-quick-reference'],
   'mosquito-safety-at-camp-with-kids': ['camp-first-aid-quick-reference'],
+  'snake-safety-at-camp-with-kids': ['camp-first-aid-quick-reference'],
 }

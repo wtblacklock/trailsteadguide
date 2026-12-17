@@ -311,6 +311,13 @@ export const TERMS: Term[] = [
     linkText: 'Mosquito safety',
   },
   {
+    term: 'Pit viper',
+    definition:
+      'The group of venomous US snakes that includes rattlesnakes, copperheads, and cottonmouths (water moccasins), named for the heat-sensing pit between each eye and nostril. Coral snakes, the other venomous group found in the US, are not pit vipers and look different. Field identification is unreliable either way, so any bite from an unidentified snake needs emergency care.',
+    href: '/guides/snake-safety-at-camp-with-kids',
+    linkText: 'Snake safety at camp',
+  },
+  {
     term: 'Potable',
     definition:
       'Water confirmed safe to drink without filtering or treating, usually from a tested municipal or well supply. A campground spigot marked "potable" can be trusted; an unmarked one should not be.',
