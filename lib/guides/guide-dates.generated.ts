@@ -92,6 +92,7 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'national-forest-christmas-tree-permit': { datePublished: '2026-12-04', dateModified: '2026-12-04' },
   'no-cook-camping-meals-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
   'poison-ivy-oak-and-sumac-in-kids': { datePublished: '2026-11-18', dateModified: '2026-11-18' },
+  'propane-fire-pit-vs-wood-campfire-camping': { datePublished: '2026-11-28', dateModified: '2026-11-28' },
   'rainy-camping-trips': { datePublished: '2026-04-26', dateModified: '2026-10-06' },
   'recreation-gov-reservation-strategy': { datePublished: '2026-05-05', dateModified: '2026-10-06' },
   'setting-up-camp-in-the-dark': { datePublished: '2026-10-05', dateModified: '2026-10-05' },

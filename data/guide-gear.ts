@@ -1657,4 +1657,10 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'paracord-550-50ft' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'propane-fire-pit-vs-wood-campfire-camping': [
+    { slot: 'WINTER_GEAR', productId: 'outland-firebowl-893' },
+    { slot: 'SAFETY', productId: 'uco-stormproof-matches' },
+    { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
+    { slot: 'SAFETY', productId: 'first-alert-ez-fire-spray' },
+  ],
 }
