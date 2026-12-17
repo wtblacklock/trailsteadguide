@@ -680,6 +680,21 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'luminaid-packlite-max' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'presidents-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'mlk-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'columbus-day-weekend-camping': [
     { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
     { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
@@ -1045,6 +1060,11 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'primacare-mylar-emergency-blankets' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'giardia-and-safe-drinking-water-at-camp': [
+    { slot: 'SAFETY', productId: 'sawyer-squeeze-water-filter' },
+    { slot: 'SAFETY', productId: 'reliance-aqua-tainer-7gal-2pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'ticks-and-lyme-disease-in-kids': [
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tick-twister-remover' },
@@ -1053,6 +1073,18 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
   'poison-ivy-oak-and-sumac-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
     { slot: 'SAFETY', productId: 'caladryl-calamine-lotion' },
+  ],
+  'bee-and-wasp-stings-in-kids': [
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'mosquito-safety-at-camp-with-kids': [
+    { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
+    { slot: 'HEADLAMP', productId: 'black-diamond-spot-400' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'snake-safety-at-camp-with-kids': [
+    { slot: 'LIGHTING', productId: 'black-diamond-spot-400' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
   'sleeping-pad-r-value-explained': [
     { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },

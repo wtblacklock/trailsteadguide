@@ -157,10 +157,15 @@ constants
   `Product` + `Offer` (price, currency, availability, seller) makes it
   eligible for rich product results in Google and gives AI assistants a
   structured answer to "how much does Trailstead's first-weekend trip pack
-  cost." `lib/seo.ts` already has `productGraph()` — wire it up.
+  cost." `lib/seo.ts` already has `productGraph()` - wire it up.
 - **Effort:** S
 - **Expected lift:** high (paid SKUs deserve product schema)
-- **Status:** queued
+- **Status:** shipped (2026-12-14) - found already implemented
+  (`tripPackProductGraph()` in `lib/seo.ts`, emitting Product +
+  AggregateOffer with a per-tier Offer, shippingDetails, and
+  merchantReturnPolicy), wired into `app/trip-pack/[planSlug]/page.tsx`
+  via `<JsonLd data={productSchema} />` and covered by
+  `lib/__tests__/seo-product-fields.test.ts`; this status line was stale.
 
 #### B2. Add Person schema for an author byline
 - **Why:** All Article schemas use `author: Organization` today. E-E-A-T

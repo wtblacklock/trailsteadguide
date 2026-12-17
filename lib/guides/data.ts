@@ -87,7 +87,7 @@ export const GUIDES: Guide[] = [
     title: 'Summer Camping With Kids',
     description: 'Heat signs kids won’t tell you about, sunscreen logistics, and water play as the daily centerpiece.',
     eyebrow: 'With kids',
-    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'camping-with-kids-first-time'],
+    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'mosquito-safety-at-camp-with-kids'],
   },
   {
     slug: 'first-night-camping-guide',
@@ -646,7 +646,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Dispersed Camping on BLM & NF Land',
     metaDescription:
       'Dispersed camping on BLM and National Forest land: where it’s legal, the rules that matter, fire restrictions, and when it’s the wrong call for a beginner.',
-    relatedGuides: ['family-camping-on-a-budget', 'national-forest-christmas-tree-permit', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['family-camping-on-a-budget', 'giardia-and-safe-drinking-water-at-camp', 'how-to-plan-a-camping-trip'],
   },
   {
     slug: 'recreation-gov-reservation-strategy',
@@ -680,6 +680,30 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Columbus Day (Indigenous Peoples\' Day) weekend camping: foliage crowds, campground closures, what still has openings, and packing for cold nights.',
     relatedGuides: ['labor-day-weekend-camping', 'how-to-keep-kids-warm-camping', 'halloween-camping-with-kids'],
+  },
+  {
+    slug: 'presidents-day-weekend-camping',
+    category: 'scenario',
+    title: 'Presidents Day Weekend Camping With Kids',
+    shortLabel: 'Presidents Day',
+    description: 'The first long camping weekend of the year: warm regions book early, cold regions are mostly closed, and the forecast low decides the trip.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'Presidents Day Weekend Camping Guide',
+    metaDescription:
+      'Presidents Day weekend camping with kids: why warm-region sites book first, what is closed up north, a cold-weather fallback plan, and what to pack.',
+    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy', 'mlk-day-weekend-camping'],
+  },
+  {
+    slug: 'mlk-day-weekend-camping',
+    category: 'scenario',
+    title: 'MLK Day Weekend Camping With Kids',
+    shortLabel: 'MLK Day',
+    description: 'A three-day weekend in the coldest month: what is open, how to pack for a January night, a cabin plan B, and ways to turn the day off into a service project.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'MLK Day Weekend Camping With Kids',
+    metaDescription:
+      'MLK Day weekend camping with kids: what is open in January, the cold-weather setup, a plan B cabin, and ways to turn the day off into a service project.',
+    relatedGuides: ['presidents-day-weekend-camping', 'winter-break-camping-with-kids', 'state-park-cabin-camping-with-kids', 'first-day-hikes-with-kids'],
   },
   {
     slug: 'fall-foliage-camping-with-kids',
@@ -782,6 +806,17 @@ export const GUIDES: Guide[] = [
     relatedGuides: ['how-to-dress-kids-for-cold-weather-camping', 'how-to-keep-kids-warm-camping', 'camping-first-aid-kit-for-families'],
   },
   {
+    slug: 'giardia-and-safe-drinking-water-at-camp',
+    category: 'scenario',
+    title: 'Giardia and Safe Drinking Water at Camp',
+    description: 'Which taps at camp are already safe, why clear stream water can still carry Giardia, and the three ways to treat it before a kid drinks it.',
+    eyebrow: 'Drinking water safety',
+    metaTitle: 'Safe Drinking Water at Camp',
+    metaDescription:
+      'Safe drinking water at camp: which taps are potable, why clear stream water can still carry Giardia, and three ways to treat it before a kid drinks it.',
+    relatedGuides: ['water-safety-at-camp-with-kids', 'camping-first-aid-kit-for-families', 'dispersed-camping-on-blm-and-national-forest-land'],
+  },
+  {
     slug: 'ticks-and-lyme-disease-in-kids',
     category: 'scenario',
     title: 'Ticks and Lyme Disease in Kids at Camp',
@@ -790,7 +825,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Ticks and Lyme Disease at Camp',
     metaDescription:
       'Ticks and Lyme disease at camp: how to keep ticks off your family, do an evening tick check, remove one safely, and spot the early signs of Lyme disease.',
-    relatedGuides: ['camping-first-aid-kit-for-families', 'hiking-with-kids-from-camp', 'camping-in-the-appalachians-for-beginners'],
+    relatedGuides: ['camping-first-aid-kit-for-families', 'snake-safety-at-camp-with-kids', 'mosquito-safety-at-camp-with-kids', 'bee-and-wasp-stings-in-kids', 'camping-in-the-appalachians-for-beginners'],
   },
   {
     slug: 'poison-ivy-oak-and-sumac-in-kids',
@@ -802,7 +837,43 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Poison Ivy, Oak, Sumac at Camp',
     metaDescription:
       'Poison ivy, oak, and sumac at camp: how to spot them, wash exposure off fast, treat the rash, and know when it needs a doctor.',
-    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families', 'hiking-with-kids-from-camp'],
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'bee-and-wasp-stings-in-kids', 'hiking-with-kids-from-camp'],
+  },
+  {
+    slug: 'bee-and-wasp-stings-in-kids',
+    category: 'scenario',
+    title: 'Bee and Wasp Stings in Kids at Camp',
+    description:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    eyebrow: 'Sting and allergy safety',
+    metaTitle: 'Bee and Wasp Stings at Camp',
+    metaDescription:
+      'Bee and wasp stings at camp: first aid for a normal sting, the signs of a severe allergic reaction, and when to use epinephrine and call 911.',
+    relatedGuides: ['camping-first-aid-kit-for-families', 'ticks-and-lyme-disease-in-kids', 'poison-ivy-oak-and-sumac-in-kids'],
+  },
+  {
+    slug: 'snake-safety-at-camp-with-kids',
+    category: 'scenario',
+    title: 'Snake Safety at Camp With Kids',
+    description:
+      'Avoid an encounter, know what to do if you see one, and the first aid steps that matter if a bite happens.',
+    eyebrow: 'Snake safety',
+    metaTitle: 'Snake Safety at Camp With Kids',
+    metaDescription:
+      'Snake safety at camp: avoid an encounter, know what to do if you see one, and the first aid steps if a bite happens, from CDC and Mayo Clinic guidance.',
+    relatedGuides: ['camping-in-bear-country-with-kids', 'ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families'],
+  },
+  {
+    slug: 'mosquito-safety-at-camp-with-kids',
+    category: 'scenario',
+    title: 'Mosquito Safety at Camp With Kids',
+    description:
+      'The right repellent for each kid’s age, what actually keeps mosquitoes off a campsite, and how to treat an itchy bite.',
+    eyebrow: 'Bug safety',
+    metaTitle: 'Mosquito Safety at Camp With Kids',
+    metaDescription:
+      'Mosquito safety at camp: the right repellent for each kid’s age, what keeps mosquitoes off a campsite, and how to treat an itchy bite.',
+    relatedGuides: ['ticks-and-lyme-disease-in-kids', 'camping-first-aid-kit-for-families', 'summer-camping-with-kids'],
   },
   {
     slug: 'camping-in-bear-country-with-kids',
@@ -813,7 +884,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in Bear Country With Kids',
     metaDescription:
       'Camping in bear country with kids: why fall is peak bear season, what goes in the bear box, three rules kids can remember, and what to do if you see one.',
-    relatedGuides: ['fall-camping-for-beginners', 'camping-in-wyoming-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land'],
+    relatedGuides: ['snake-safety-at-camp-with-kids', 'camping-in-wyoming-for-beginners', 'dispersed-camping-on-blm-and-national-forest-land'],
   },
   {
     slug: 'thanksgiving-camping-with-kids',
@@ -835,7 +906,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'new-years-eve-camping-with-kids'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'new-years-eve-camping-with-kids', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'winter-camping-activities-for-kids',
@@ -858,7 +929,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Warm Winter Camping Spots for Families',
     metaDescription:
       'Where to tent camp warm this winter with kids: Florida, the Gulf Coast, south Texas, southern Arizona, and the California deserts, plus when to book.',
-    relatedGuides: ['winter-break-camping-with-kids', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
+    relatedGuides: ['winter-break-camping-with-kids', 'presidents-day-weekend-camping', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
   },
   {
     slug: 'camping-in-40-degree-weather',
@@ -965,7 +1036,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Family Camping First Aid Kit Checklist',
     metaDescription:
       'What goes in a family camping first aid kit: the base kit, kid-specific add-ons, fall extras, treating common camp injuries, and when to seek urgent care.',
-    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'camping-with-kids-first-time'],
+    relatedGuides: ['family-camping-gear-list', 'first-time-camping-mistakes', 'mosquito-safety-at-camp-with-kids', 'giardia-and-safe-drinking-water-at-camp', 'bee-and-wasp-stings-in-kids', 'camping-with-kids-first-time'],
   },
   {
     slug: 'sleeping-pad-r-value-explained',
@@ -1087,7 +1158,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'First Day Hikes With Kids',
     metaDescription:
       'First Day Hikes with kids: how to find a guided New Year\'s Day hike at a state park, what to wear and pack for January cold, and how to pace little legs.',
-    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids', 'new-years-eve-camping-with-kids'],
+    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids', 'new-years-eve-camping-with-kids', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'hiking-with-kids-from-camp',
@@ -1236,7 +1307,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Water Safety at Camp With Kids',
     metaDescription:
       'Water safety at camp with kids: why open water is riskier than a pool, life jacket rules, the water watcher habit, and what to do in an emergency.',
-    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'fishing-with-kids-at-camp'],
+    relatedGuides: ['summer-camping-with-kids', 'camping-with-toddlers', 'giardia-and-safe-drinking-water-at-camp'],
   },
   {
     slug: 'are-sleeping-bag-liners-worth-it',

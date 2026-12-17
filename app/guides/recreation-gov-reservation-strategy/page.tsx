@@ -46,7 +46,7 @@ export default function Page() {
         data={faqPageGraph([
           {
             q: 'How far in advance can I book on recreation.gov?',
-            a: 'Most National Park campgrounds release sites on a 6-month rolling window - at 7 a.m. Pacific (10 a.m. Eastern) on the day exactly six months before the first night of your stay. Some popular parks (Yosemite, Rocky Mountain, Zion) use a full-month release instead, dropping a calendar month at once. National Forest sites also commonly use a 6-month window. Always check the specific campground page for its release rule.',
+            a: 'Most National Park campgrounds release sites on a 6-month rolling window - at 7 a.m. Pacific (10 a.m. Eastern) on the day exactly six months before the first night of your stay. Yosemite is the real exception: its campgrounds release a full calendar month of inventory at once on the 15th, five months ahead. Rocky Mountain and Zion are often assumed to work the same way and do not - their campgrounds sit on the rolling six-month window, so waiting for a monthly drop there means losing the date. National Forest sites also commonly use a 6-month window. Always check the specific campground page for its release rule.',
           },
           {
             q: 'What time do recreation.gov reservations open?',
@@ -101,7 +101,7 @@ export default function Page() {
         Most federally-managed campgrounds use a <strong>6-month rolling window</strong>. On June 5, you can book the first night of a stay starting December 5 - and only that night. December 6 drops on June 6, December 7 on June 7, and so on. To lock a 3-night stay, you typically book on the morning the first night opens, then immediately add the next nights (which were already released on previous days).
       </p>
       <p>
-        A handful of high-demand parks use a different cadence - the most famous is <strong>Yosemite</strong>, which releases an entire month of inventory at once on the 15th of the month, five months ahead. Rocky Mountain National Park, parts of Zion, and a few others use similar full-month or block releases. The campground page on recreation.gov tells you which rule applies - read it before you set an alarm.
+        A handful of high-demand parks use a different cadence - the most famous is <strong>Yosemite</strong>, which releases an entire month of inventory at once on the 15th of the month, five months ahead. Rocky Mountain National Park and Zion get described this way a lot, but they are not block-release parks: recreation.gov lists Glacier Basin at Rocky Mountain and Watchman at Zion on the ordinary rolling six-month window, with a second tier of Glacier Basin sites held back until two weeks before arrival. The campground page on recreation.gov tells you which rule applies - read it before you set an alarm.
       </p>
       <p>
         Sites that aren’t reservable are tagged <strong>First-Come, First-Served (FCFS)</strong>. These don’t use the booking system at all - you show up, drive the loop, and grab an open site. FCFS is dramatically more available than reservation tier sites, but only if you can arrive on a Thursday or before noon Friday in summer.
@@ -231,7 +231,7 @@ export default function Page() {
       <h2>Frequently asked</h2>
       <h3>How far ahead can I book?</h3>
       <p>
-        Most federal sites: 6 months out via a rolling daily release. Yosemite and a few other top-tier parks: a full month released on the 15th, five months out. State parks: 6-11 months depending on the state.
+        Most federal sites: 6 months out via a rolling daily release. Yosemite: a full month released at once on the 15th, five months out. Rocky Mountain and Zion are rolling-window parks despite their reputation. State parks: 6-11 months depending on the state.
       </p>
       <h3>What time do reservations open?</h3>
       <p>

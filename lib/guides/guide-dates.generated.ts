@@ -8,6 +8,7 @@ export type GuideDates = { datePublished: string; dateModified: string }
 export const GUIDE_DATES: Record<string, GuideDates> = {
   'how-to-waterproof-a-tent': { datePublished: '2026-12-07', dateModified: '2026-12-07' },
   'backyard-camping-with-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
+  'bee-and-wasp-stings-in-kids': { datePublished: '2026-12-16', dateModified: '2026-12-16' },
   'best-camping-gifts-for-families': { datePublished: '2026-10-26', dateModified: '2026-10-30' },
   'best-camping-sleeping-bag-for-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
   'best-family-tent-for-beginners': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
@@ -70,6 +71,7 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'first-night-camping-guide': { datePublished: '2026-04-26', dateModified: '2026-10-05' },
   'first-time-camping-mistakes': { datePublished: '2026-04-24', dateModified: '2026-10-06' },
   'fishing-with-kids-at-camp': { datePublished: '2026-10-28', dateModified: '2026-10-28' },
+  'giardia-and-safe-drinking-water-at-camp': { datePublished: '2026-12-09', dateModified: '2026-12-09' },
   'gifts-for-campers': { datePublished: '2026-10-06', dateModified: '2026-10-26' },
   'gifts-for-new-campers': { datePublished: '2026-10-26', dateModified: '2026-10-26' },
   'halloween-camping-with-kids': { datePublished: '2026-09-03', dateModified: '2026-10-05' },
@@ -94,6 +96,7 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'recreation-gov-reservation-strategy': { datePublished: '2026-05-05', dateModified: '2026-10-06' },
   'setting-up-camp-in-the-dark': { datePublished: '2026-10-05', dateModified: '2026-10-05' },
   'sleeping-pad-r-value-explained': { datePublished: '2026-10-05', dateModified: '2026-10-05' },
+  'snake-safety-at-camp-with-kids': { datePublished: '2026-11-25', dateModified: '2026-11-25' },
   'spring-camping-for-beginners': { datePublished: '2026-04-25', dateModified: '2026-10-06' },
   'stargazing-camping-with-kids': { datePublished: '2026-10-05', dateModified: '2026-10-15' },
   'state-park-cabin-camping-with-kids': { datePublished: '2026-10-28', dateModified: '2026-10-28' },
@@ -133,5 +136,8 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'how-to-choose-a-winter-campsite': { datePublished: '2026-12-05', dateModified: '2026-12-05' },
   'how-to-stay-warm-in-a-tent-at-night': { datePublished: '2026-12-06', dateModified: '2026-12-10' },
   'how-to-keep-feet-warm-camping': { datePublished: '2026-12-10', dateModified: '2026-12-10' },
+  'presidents-day-weekend-camping': { datePublished: '2026-12-13', dateModified: '2026-12-13' },
+  'mlk-day-weekend-camping': { datePublished: '2026-12-17', dateModified: '2026-12-17' },
+  'mosquito-safety-at-camp-with-kids': { datePublished: '2026-12-02', dateModified: '2026-12-02' },
   'new-years-eve-camping-with-kids': { datePublished: '2026-12-12', dateModified: '2026-12-12' },
 }
