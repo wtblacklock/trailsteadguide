@@ -691,7 +691,19 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Presidents Day Weekend Camping Guide',
     metaDescription:
       'Presidents Day weekend camping with kids: why warm-region sites book first, what is closed up north, a cold-weather fallback plan, and what to pack.',
-    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy'],
+    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy', 'mlk-day-weekend-camping'],
+  },
+  {
+    slug: 'mlk-day-weekend-camping',
+    category: 'scenario',
+    title: 'MLK Day Weekend Camping With Kids',
+    shortLabel: 'MLK Day',
+    description: 'A three-day weekend in the coldest month: what is open, how to pack for a January night, a cabin plan B, and ways to turn the day off into a service project.',
+    eyebrow: 'Holiday weekend',
+    metaTitle: 'MLK Day Weekend Camping With Kids',
+    metaDescription:
+      'MLK Day weekend camping with kids: what is open in January, the cold-weather setup, a plan B cabin, and ways to turn the day off into a service project.',
+    relatedGuides: ['presidents-day-weekend-camping', 'winter-break-camping-with-kids', 'state-park-cabin-camping-with-kids', 'first-day-hikes-with-kids'],
   },
   {
     slug: 'fall-foliage-camping-with-kids',
@@ -847,7 +859,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'winter-camping-activities-for-kids',
@@ -1099,7 +1111,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'First Day Hikes With Kids',
     metaDescription:
       'First Day Hikes with kids: how to find a guided New Year\'s Day hike at a state park, what to wear and pack for January cold, and how to pace little legs.',
-    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids'],
+    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-dress-kids-for-cold-weather-camping', 'winter-break-camping-with-kids', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'hiking-with-kids-from-camp',
