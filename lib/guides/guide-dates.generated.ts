@@ -8,6 +8,7 @@ export type GuideDates = { datePublished: string; dateModified: string }
 export const GUIDE_DATES: Record<string, GuideDates> = {
   'how-to-waterproof-a-tent': { datePublished: '2026-12-07', dateModified: '2026-12-07' },
   'backyard-camping-with-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
+  'bee-and-wasp-stings-in-kids': { datePublished: '2026-12-16', dateModified: '2026-12-16' },
   'best-camping-gifts-for-families': { datePublished: '2026-10-26', dateModified: '2026-10-30' },
   'best-camping-sleeping-bag-for-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
   'best-family-tent-for-beginners': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
@@ -132,5 +133,8 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'winter-camping-activities-for-kids': { datePublished: '2026-12-02', dateModified: '2026-12-02' },
   'camping-in-the-snow-with-kids': { datePublished: '2026-12-02', dateModified: '2026-12-02' },
   'how-to-choose-a-winter-campsite': { datePublished: '2026-12-05', dateModified: '2026-12-05' },
-  'how-to-stay-warm-in-a-tent-at-night': { datePublished: '2026-12-06', dateModified: '2026-12-06' },
+  'how-to-stay-warm-in-a-tent-at-night': { datePublished: '2026-12-06', dateModified: '2026-12-10' },
+  'how-to-keep-feet-warm-camping': { datePublished: '2026-12-10', dateModified: '2026-12-10' },
+  'presidents-day-weekend-camping': { datePublished: '2026-12-13', dateModified: '2026-12-13' },
+  'mlk-day-weekend-camping': { datePublished: '2026-12-17', dateModified: '2026-12-17' },
 }

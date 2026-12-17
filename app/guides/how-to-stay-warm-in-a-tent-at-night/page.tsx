@@ -78,7 +78,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'Glowing orange tents pitched in snow under a starry sky and tall evergreens',
         }}
-        dateModified="2026-12-06"
+        dateModified="2026-12-10"
       >
         <QuickAnswer
           tldr="Insulate from the ground first, sleep in dry layers, add a hot bottle at your feet, and go to bed warm and fed. Never run a fuel-burning heater in the tent."
@@ -125,6 +125,8 @@ export default function Page() {
           dry base layer, ideally merino wool or synthetic, never cotton. Add dry wool socks and
           a warm hat, because you lose a lot of warmth through your head and feet. Skip the bulky
           puffy jacket inside the bag: it can compress the bag insulation and cut circulation.
+          Cold toes have their own fixes in{' '}
+          <Link href="/guides/how-to-keep-feet-warm-camping">how to keep feet warm camping</Link>.
           For kids, see{' '}
           <Link href="/guides/how-to-dress-kids-for-cold-weather-camping">how to dress kids for cold-weather camping</Link>.
         </p>

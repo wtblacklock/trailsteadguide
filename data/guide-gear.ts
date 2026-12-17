@@ -680,6 +680,21 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'luminaid-packlite-max' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'presidents-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'mlk-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'columbus-day-weekend-camping': [
     { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
     { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
@@ -1057,6 +1072,10 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
   ],
   'poison-ivy-oak-and-sumac-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+    { slot: 'SAFETY', productId: 'caladryl-calamine-lotion' },
+  ],
+  'bee-and-wasp-stings-in-kids': [
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
   'sleeping-pad-r-value-explained': [
     { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
@@ -1313,6 +1332,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
     { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+  ],
+  'how-to-keep-feet-warm-camping': [
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'big-agnes-divide' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'TENT', productId: 'kelty-wireless-6' },
   ],
   'how-to-dry-wet-gear-camping': [
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
