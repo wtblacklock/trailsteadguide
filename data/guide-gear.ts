@@ -1077,6 +1077,11 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
   'bee-and-wasp-stings-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'mosquito-safety-at-camp-with-kids': [
+    { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
+    { slot: 'HEADLAMP', productId: 'black-diamond-spot-400' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'snake-safety-at-camp-with-kids': [
     { slot: 'LIGHTING', productId: 'black-diamond-spot-400' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },

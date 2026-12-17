@@ -304,6 +304,13 @@ export const TERMS: Term[] = [
       'An insecticide used to treat clothing and gear, not skin, that disables ticks and mosquitoes on contact rather than just repelling them. A factory treatment lasts up to 70 washes; a DIY spray-on treatment lasts about 6.',
   },
   {
+    term: 'Picaridin',
+    definition:
+      'An EPA-registered mosquito and tick repellent applied to skin, similar in effectiveness to DEET but lighter-smelling and less likely to irritate skin or damage gear. The AAP has not set a specific minimum age for it, unlike DEET.',
+    href: '/guides/mosquito-safety-at-camp-with-kids',
+    linkText: 'Mosquito safety',
+  },
+  {
     term: 'Pit viper',
     definition:
       'The group of venomous US snakes that includes rattlesnakes, copperheads, and cottonmouths (water moccasins), named for the heat-sensing pit between each eye and nostril. Coral snakes, the other venomous group found in the US, are not pit vipers and look different. Field identification is unreliable either way, so any bite from an unidentified snake needs emergency care.',
