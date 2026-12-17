@@ -77,7 +77,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'Snow falling on young fir trees at the edge of a forest',
         }}
-        dateModified="2026-11-05"
+        dateModified="2026-12-04"
       >
         <QuickAnswer
           tldr="Buy a permit for your national forest on recreation.gov or at a ranger office, read its map and rules, go early in the day with a saw and warm layers, and tag the tree before you drive away."

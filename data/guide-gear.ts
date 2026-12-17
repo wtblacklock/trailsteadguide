@@ -680,6 +680,21 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'luminaid-packlite-max' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'presidents-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'mlk-day-weekend-camping': [
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'columbus-day-weekend-camping': [
     { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
     { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
@@ -847,6 +862,16 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
     { slot: 'KID_GEAR', productId: 'family-trivia-cards' },
     { slot: 'KID_GEAR', productId: 'glow-stick-necklaces-bulk' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'winter-camping-activities-for-kids': [
+    { slot: 'KID_GEAR', productId: 'wildbreakers-kids-mittens' },
+    { slot: 'KID_GEAR', productId: 'vicherub-kids-thermal-set' },
+    { slot: 'KID_GEAR', productId: 'field-guide-animal-tracks' },
+    { slot: 'KID_GEAR', productId: 'family-trivia-cards' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
   'thanksgiving-camping-with-kids': [
@@ -1035,12 +1060,21 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'primacare-mylar-emergency-blankets' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
+  'giardia-and-safe-drinking-water-at-camp': [
+    { slot: 'SAFETY', productId: 'sawyer-squeeze-water-filter' },
+    { slot: 'SAFETY', productId: 'reliance-aqua-tainer-7gal-2pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
   'ticks-and-lyme-disease-in-kids': [
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tick-twister-remover' },
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
   'poison-ivy-oak-and-sumac-in-kids': [
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+    { slot: 'SAFETY', productId: 'caladryl-calamine-lotion' },
+  ],
+  'bee-and-wasp-stings-in-kids': [
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
   'mosquito-safety-at-camp-with-kids': [
@@ -1283,11 +1317,33 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'fwc-lantern-consciot' },
     { slot: 'KID_GEAR', productId: 'glow-stick-necklaces-bulk' },
   ],
+  'how-to-choose-a-winter-campsite': [
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'RAIN_GEAR', productId: 'eurmax-galvanized-tent-stakes' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+  ],
   'how-to-keep-water-from-freezing-camping': [
     { slot: 'COOKWARE', productId: 'reliance-aqua-tainer-7gal-2pack' },
     { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
     { slot: 'SAFETY', productId: 'sawyer-squeeze-water-filter' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+  ],
+  'how-to-stay-warm-in-a-tent-at-night': [
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'big-agnes-divide' },
+    { slot: 'SLEEP_SURFACE', productId: 'rab-ionosphere-5-5' },
+    { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
+    { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+  ],
+  'how-to-keep-feet-warm-camping': [
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'big-agnes-divide' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'WINTER_GEAR', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'TENT', productId: 'kelty-wireless-6' },
   ],
   'how-to-dry-wet-gear-camping': [
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
@@ -1306,6 +1362,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'KID_GEAR', productId: 'opinel-no7-folding-knife' },
     { slot: 'KID_GEAR', productId: 'pull-through-knife-sharpener' },
     { slot: 'KID_GEAR', productId: 'mineral-oil-food-safe' },
+  ],
+  'how-to-waterproof-a-tent': [
+    { slot: 'STORAGE', productId: 'nikwax-tent-gear-solarproof' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'RAIN_GEAR', productId: 'rainleaf-microfiber-towel' },
+    { slot: 'STORAGE', productId: 'drytote-desiccant-packs' },
   ],
   'how-to-store-camping-gear': [
     { slot: 'STORAGE', productId: 'iris-weatherpro-44qt-bins' },
@@ -1571,5 +1633,17 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'RAIN_GEAR', productId: 'tesorrio-sand-stakes-6pk' },
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
+  ],
+  'how-to-start-a-fire-with-wet-wood': [
+    { slot: 'SAFETY', productId: 'uco-stormproof-matches' },
+    { slot: 'KID_GEAR', productId: 'opinel-no7-folding-knife' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
+  ],
+  'national-forest-christmas-tree-permit': [
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'SAFETY', productId: 'paracord-550-50ft' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
   ],
 }

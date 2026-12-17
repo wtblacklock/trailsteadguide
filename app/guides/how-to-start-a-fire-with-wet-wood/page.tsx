@@ -77,7 +77,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'Split firewood catching flame in a metal campground fire ring',
         }}
-        dateModified="2026-11-04"
+        dateModified="2026-12-03"
       >
         <QuickAnswer
           tldr="Bring dry tinder, split wet wood to its dry core, build a big kindling base off the wet ground, and feed damp fuel slowly once you have coals."
@@ -119,8 +119,7 @@ export default function Page() {
         <ul>
           <li>
             <strong>Fire starter cubes.</strong>{' '}
-            <AmazonLink productId="esbit-fire-cubes" pageSlug="how-to-start-a-fire-with-wet-wood" />{' '}
-            light with one match and burn hot for several minutes, long enough to dry and light
+            Commercial fire starter cubes light with one match and burn hot for several minutes, long enough to dry and light
             damp kindling above them.
           </li>
           <li>

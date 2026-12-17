@@ -98,7 +98,8 @@ export default function Page() {
           holiday weeks, and keep a backup list. If you are planning around the holidays
           specifically, our{' '}
           <Link href="/guides/winter-break-camping-with-kids">winter break camping with kids</Link>{' '}
-          guide covers how to plan a trip around Christmas and New Year&apos;s.
+          guide covers how to plan a trip around Christmas and New Year&apos;s. Planning the long weekend in February instead? See{' '}
+          <Link href="/guides/presidents-day-weekend-camping">Presidents Day weekend camping</Link>.
         </p>
 
         <h2>Florida: the easiest warm winter trip</h2>

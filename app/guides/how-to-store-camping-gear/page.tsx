@@ -133,8 +133,10 @@ export default function Page() {
         </ul>
         <p>
           If the fly has stopped beading water, this is the right week to re-proof it, while the
-          tent is already up and dry. For the full technique on cleaning, seam care, and folding,
-          see <Link href="/skills/shelter/tent-care-and-storage">tent care and storage</Link>.
+          tent is already up and dry. Our step-by-step guide to{' '}
+          <Link href="/guides/how-to-waterproof-a-tent">waterproofing a tent</Link> covers the hose
+          test, seam sealer, and re-proofing spray. For the full technique on cleaning, seam care,
+          and folding, see <Link href="/skills/shelter/tent-care-and-storage">tent care and storage</Link>.
         </p>
 
         <h2>Sleeping bags and pads: uncompressed, or ruined</h2>
