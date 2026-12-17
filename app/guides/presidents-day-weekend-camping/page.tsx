@@ -84,7 +84,8 @@ export default function Page() {
 
         <h2>Two very different weekends</h2>
         <p>
-          Presidents Day weekend is the only long weekend between New Year&apos;s and spring, and
+          Presidents Day weekend is the second long weekend of the new year, after{' '}
+          <Link href="/guides/mlk-day-weekend-camping">MLK Day weekend</Link> in January, and
           where you go decides everything about the trip. In the Sun Belt it is a prime camping
           weekend with mild days and cool nights. Up north it is real winter camping, with
           snow, short days, and many campgrounds closed.
