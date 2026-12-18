@@ -98,6 +98,7 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'setting-up-camp-in-the-dark': { datePublished: '2026-10-05', dateModified: '2026-10-05' },
   'sleeping-pad-r-value-explained': { datePublished: '2026-10-05', dateModified: '2026-10-05' },
   'snake-safety-at-camp-with-kids': { datePublished: '2026-11-25', dateModified: '2026-11-25' },
+  'snowshoeing-with-kids': { datePublished: '2026-12-18', dateModified: '2026-12-18' },
   'spring-camping-for-beginners': { datePublished: '2026-04-25', dateModified: '2026-10-06' },
   'stargazing-camping-with-kids': { datePublished: '2026-10-05', dateModified: '2026-10-15' },
   'state-park-cabin-camping-with-kids': { datePublished: '2026-10-28', dateModified: '2026-10-28' },

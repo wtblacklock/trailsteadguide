@@ -1663,4 +1663,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
     { slot: 'SAFETY', productId: 'first-alert-ez-fire-spray' },
   ],
+  'snowshoeing-with-kids': [
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'KID_GEAR', productId: 'thermos-funtainer-food-jar' },
+    { slot: 'KID_GEAR', productId: 'field-guide-animal-tracks' },
+    { slot: 'LIGHTING', productId: 'black-diamond-spot-400' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+    { slot: 'POWER', productId: 'anker-zolo-power-bank' },
+  ],
 }

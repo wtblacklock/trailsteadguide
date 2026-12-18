@@ -104,7 +104,9 @@ export default function Page() {
             <strong>A snow walk with a mission.</strong> Walks go better with a job. Ask kids to
             find three kinds of bark, a pinecone, an animal track, and one thing that is frozen. A
             loop of a mile or less from camp is plenty. For route and pacing ideas, see{' '}
-            <Link href="/guides/hiking-with-kids-from-camp">hiking with kids from camp</Link>.
+            <Link href="/guides/hiking-with-kids-from-camp">hiking with kids from camp</Link>. In
+            deep snow, kid snowshoes turn the same walk into an adventure; see{' '}
+            <Link href="/guides/snowshoeing-with-kids">snowshoeing with kids</Link>.
           </li>
           <li>
             <strong>Animal tracking.</strong> Fresh snow is the best tracking surface of the year.
