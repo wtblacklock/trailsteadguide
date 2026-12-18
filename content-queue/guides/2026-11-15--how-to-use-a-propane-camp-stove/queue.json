@@ -11,8 +11,8 @@
     "relatedGuides": ["camp-stove-fuel-in-cold-weather", "easy-family-camping-meals", "camping-during-a-burn-ban"]
   },
   "gear": [
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" },
-    { "slot": "STOVE", "productId": "coleman-1-burner" },
+    { "slot": "STOVE", "productId": "stove-2-burner" },
+    { "slot": "STOVE", "productId": "gas-one-gs-3400p" },
     { "slot": "STOVE", "productId": "dozyant-propane-adapter-hose-5ft" },
     { "slot": "COOKWARE", "productId": "lodge-cast-iron-skillet" },
     { "slot": "COOKWARE", "productId": "gsi-glacier-stainless-camper" },

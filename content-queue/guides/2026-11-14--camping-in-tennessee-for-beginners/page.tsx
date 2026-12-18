@@ -337,7 +337,7 @@ export default function Page() {
           <li>
             <strong>Stove.</strong>{' '}
             <AmazonLink
-              productId="coleman-triton-2-burner"
+              productId="stove-2-burner"
               pageSlug="camping-in-tennessee-for-beginners"
             />
             . Cooks a real meal in the rain or during a burn ban.

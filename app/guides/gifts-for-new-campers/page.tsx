@@ -139,7 +139,7 @@ export default function Page() {
         <ul>
           <li>
             <strong>
-              <AmazonLink productId="coleman-1-burner" pageSlug={PAGE} />
+              <AmazonLink productId="gas-one-gs-3400p" pageSlug={PAGE} />
             </strong>{' '}
             ($25 to $50). A single-burner propane stove with no learning curve. It boils water fast
             and is often still allowed when campfires are banned. Our{' '}

@@ -272,8 +272,8 @@ export default function Page() {
           </li>
           <li>
             <strong>Stove.</strong>{' '}
-            <AmazonLink productId="coleman-1-burner" pageSlug="camping-with-dogs-first-time" />{' '}
-            (~$40). Fast meals leave more time for the dog walk before bed.
+            <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-with-dogs-first-time" />{' '}
+            (~$30). Fast meals leave more time for the dog walk before bed.
           </li>
           <li>
             <strong>Cooler.</strong>{' '}

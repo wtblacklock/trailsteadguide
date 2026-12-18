@@ -15,7 +15,7 @@
     { "slot": "TENT", "productId": "coleman-sundome-4p" },
     { "slot": "SLEEP_BAG", "productId": "coleman-brazos-bag" },
     { "slot": "SLEEP_SURFACE", "productId": "big-agnes-divide" },
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" },
+    { "slot": "STOVE", "productId": "stove-2-burner" },
     { "slot": "RAIN_GEAR", "productId": "tesorrio-sand-stakes-6pk" },
     { "slot": "SAFETY", "productId": "sawyer-permethrin-clothing-spray" },
     { "slot": "LIGHTING", "productId": "everbrite-headlamp-5-pack" }

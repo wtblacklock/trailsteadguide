@@ -180,7 +180,7 @@ export default function Page() {
         <ul>
           <li>
             Two-burner propane stove, such as the{' '}
-            <AmazonLink productId="coleman-triton-2-burner" pageSlug="winter-camping-packing-list" />
+            <AmazonLink productId="stove-2-burner" pageSlug="winter-camping-packing-list" />
             , plus twice the fuel you would bring in summer. Keep spare canisters out of the coldest
             spot. Why fuel struggles in the cold is covered in{' '}
             <Link href="/guides/camp-stove-fuel-in-cold-weather">

@@ -259,8 +259,8 @@ export default function Page() {
           </li>
           <li>
             <strong>Stove.</strong>{' '}
-            <AmazonLink productId="coleman-1-burner" pageSlug="camping-when-the-weather-turns" />{' '}
-            (~$40). Lights in wind, runs in light rain.
+            <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-when-the-weather-turns" />{' '}
+            (~$30). Lights in wind, runs in light rain.
           </li>
           <li>
             <strong>Cooler.</strong>{' '}

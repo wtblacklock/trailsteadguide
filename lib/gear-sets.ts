@@ -122,8 +122,8 @@ export const GEAR_SETS: Record<GearSetId, GearSet> = {
       { productId: 'mondoking-3d-pad', category: 'Sleep', slot: 'SLEEP_SURFACE', tier: 'premium' },
       // Single-burner is the right call for a weekend - fewer parts, faster
       // setup, still cooks real food. Save the 2-burner for basecamp.
-      { productId: 'coleman-1-burner', category: 'Cooking', slot: 'STOVE' },
-      { productId: 'coleman-triton-2-burner', category: 'Cooking', slot: 'STOVE', tier: 'premium' },
+      { productId: 'gas-one-gs-3400p', category: 'Cooking', slot: 'STOVE' },
+      { productId: 'stove-2-burner', category: 'Cooking', slot: 'STOVE', tier: 'premium' },
       { productId: 'coleman-classic-rolling-cooler', category: 'Cooler', slot: 'COOLER' },
       { productId: 'coleman-xtreme-50-cooler', category: 'Cooler', slot: 'COOLER', tier: 'budget' },
       { productId: 'cooler-basic', category: 'Cooler', slot: 'COOLER', tier: 'premium' },
@@ -154,9 +154,8 @@ export const GEAR_SETS: Record<GearSetId, GearSet> = {
       { productId: 'sleeping-pad-air', category: 'Sleep', slot: 'SLEEP_SURFACE', tier: 'budget' },
       { productId: 'mondoking-3d-pad', category: 'Sleep' },
       // 2-burner stove - three nights = real meals, not just boiling water.
-      { productId: 'coleman-triton-2-burner', category: 'Cooking', slot: 'STOVE' },
-      { productId: 'coleman-1-burner', category: 'Cooking', slot: 'STOVE', tier: 'budget' },
-      { productId: 'stove-2-burner', category: 'Cooking', slot: 'STOVE', tier: 'premium' },
+      { productId: 'stove-2-burner', category: 'Cooking', slot: 'STOVE' },
+      { productId: 'gas-one-gs-3400p', category: 'Cooking', slot: 'STOVE', tier: 'budget' },
       { productId: 'coleman-classic-rolling-cooler', category: 'Cooler', slot: 'COOLER' },
       { productId: 'coleman-xtreme-50-cooler', category: 'Cooler', slot: 'COOLER', tier: 'budget' },
       { productId: 'cooler-basic', category: 'Cooler', slot: 'COOLER', tier: 'premium' },

@@ -228,8 +228,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="fall-camping-for-beginners" />{' '}
-          (~$40). Boils water fast in the cold, works in wind, no learning curve in the dark.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="fall-camping-for-beginners" />{' '}
+          (~$30). Boils water fast in the cold, works in wind, no learning curve in the dark.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

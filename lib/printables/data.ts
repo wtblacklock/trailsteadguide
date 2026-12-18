@@ -134,7 +134,7 @@ export const PRINTABLES: Printable[] = [
     datePublished: '2026-04-27',
     relatedSkillPath: 'fire/starting-a-fire',
     relatedGuideSlug: 'first-camping-trip-checklist',
-    relatedProductIds: ['esbit-fire-cubes'],
+    relatedProductIds: ['coghlans-solid-fuel-tablets'],
   },
   // ── New printables ────────────────────────────────────────────────────────
   {

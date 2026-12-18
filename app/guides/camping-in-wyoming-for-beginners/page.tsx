@@ -261,8 +261,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-wyoming-for-beginners" />{' '}
-          (~$85). Set it in the lee of the car. Wind is the enemy of every camp stove.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-wyoming-for-beginners" />{' '}
+          (~$230). Set it in the lee of the car. Wind is the enemy of every camp stove.
         </li>
         <li>
           <strong>Cookware.</strong>{' '}

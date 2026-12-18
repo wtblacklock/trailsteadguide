@@ -257,8 +257,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-montana-for-beginners" />{' '}
-          (~$85). Assume you will be cooking under a fire ban at some point in August.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-montana-for-beginners" />{' '}
+          (~$230). Assume you will be cooking under a fire ban at some point in August.
         </li>
         <li>
           <strong>Cookware.</strong>{' '}

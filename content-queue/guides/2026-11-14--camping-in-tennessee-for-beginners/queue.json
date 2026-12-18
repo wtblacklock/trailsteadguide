@@ -16,7 +16,7 @@
     { "slot": "SLEEP_BAG", "productId": "coleman-brazos-bag" },
     { "slot": "SLEEP_SURFACE", "productId": "mondoking-3d-pad" },
     { "slot": "SLEEP_SURFACE", "productId": "redcamp-foam-sleeping-pad" },
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" },
+    { "slot": "STOVE", "productId": "stove-2-burner" },
     { "slot": "HEADLAMP", "productId": "black-diamond-spot-400" },
     { "slot": "RAIN_GEAR", "productId": "geertop-17x10-tarp" },
     { "slot": "SAFETY", "productId": "tickcheck-tick-remover-kit" }

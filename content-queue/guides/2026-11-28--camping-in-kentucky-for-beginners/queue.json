@@ -14,7 +14,7 @@
   "gear": [
     { "slot": "TENT", "productId": "coleman-sundome-6p" },
     { "slot": "SLEEP_BAG", "productId": "teton-junior-20" },
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" },
+    { "slot": "STOVE", "productId": "stove-2-burner" },
     { "slot": "HEADLAMP", "productId": "everbrite-headlamp-5-pack" },
     { "slot": "RAIN_GEAR", "productId": "geertop-17x10-tarp" },
     { "slot": "SAFETY", "productId": "sawyer-permethrin-clothing-spray" },

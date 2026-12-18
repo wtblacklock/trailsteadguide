@@ -249,8 +249,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-colorado-for-beginners" />{' '}
-          (~$40). Reliable, works under fire restrictions which are common in Colorado summers.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-colorado-for-beginners" />{' '}
+          (~$30). Reliable, works under fire restrictions which are common in Colorado summers.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

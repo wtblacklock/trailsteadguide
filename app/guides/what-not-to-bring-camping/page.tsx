@@ -108,7 +108,7 @@ export default function Page() {
           <strong>Bring instead:</strong> cash for a bundle at the campground or a nearby store,
           plus a reliable way to light it, such as{' '}
           <AmazonLink productId="uco-stormproof-matches" pageSlug="what-not-to-bring-camping" /> or{' '}
-          <AmazonLink productId="esbit-fire-cubes" pageSlug="what-not-to-bring-camping" />. Local
+          <AmazonLink productId="coghlans-solid-fuel-tablets" pageSlug="what-not-to-bring-camping" />. Local
           wood is sometimes damp, and a good starter matters more than the wood. See{' '}
           <Link href="/guides/how-to-start-a-campfire">how to start a campfire</Link>.
         </p>

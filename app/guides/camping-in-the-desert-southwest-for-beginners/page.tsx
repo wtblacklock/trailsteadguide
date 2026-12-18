@@ -272,8 +272,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-the-desert-southwest-for-beginners" />{' '}
-          (~$40). Reliable; works under most desert burn restrictions.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-the-desert-southwest-for-beginners" />{' '}
+          (~$30). Reliable; works under most desert burn restrictions.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

@@ -21,7 +21,7 @@
     { "slot": "KID_GEAR", "productId": "peterson-first-guide-trees" },
     { "slot": "KID_GEAR", "productId": "field-guide-animal-tracks" },
     { "slot": "SAFETY", "productId": "eurow-collapsible-bucket-10l" },
-    { "slot": "STOVE", "productId": "coleman-1-burner" }
+    { "slot": "STOVE", "productId": "gas-one-gs-3400p" }
   ],
   "reciprocal": [
     { "slug": "hiking-with-kids-from-camp", "replace": "how-to-choose-a-family-campsite" },
