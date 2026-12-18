@@ -257,8 +257,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-the-appalachians-for-beginners" />{' '}
-          (~$40). Reliable in damp conditions.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-the-appalachians-for-beginners" />{' '}
+          (~$30). Reliable in damp conditions.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

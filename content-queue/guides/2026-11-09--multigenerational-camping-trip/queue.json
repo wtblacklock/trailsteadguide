@@ -17,7 +17,7 @@
     { "slot": "HEADLAMP", "productId": "everbrite-headlamp-5-pack" },
     { "slot": "SAFETY", "productId": "thriad-first-aid-430" },
     { "slot": "CANOPY", "productId": "crown-shades-10x10-canopy" },
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" }
+    { "slot": "STOVE", "productId": "stove-2-burner" }
   ],
   "reciprocal": [
     { "slug": "how-to-choose-a-family-campsite", "replace": "how-to-plan-a-camping-trip" },

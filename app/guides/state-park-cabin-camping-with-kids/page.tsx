@@ -206,7 +206,7 @@ export default function Page() {
           </li>
           <li>
             A camp stove, fuel, cookware, plates, and utensils. A two-burner like the{' '}
-            <AmazonLink productId="coleman-triton-2-burner" pageSlug="state-park-cabin-camping-with-kids" />{' '}
+            <AmazonLink productId="stove-2-burner" pageSlug="state-park-cabin-camping-with-kids" />{' '}
             at the picnic table handles dinner and morning cocoa.
           </li>
           <li>

@@ -263,8 +263,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-arizona-for-beginners" />{' '}
-          (~$85). Plan every meal around it, because the fire ring will often be off limits.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-arizona-for-beginners" />{' '}
+          (~$230). Plan every meal around it, because the fire ring will often be off limits.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

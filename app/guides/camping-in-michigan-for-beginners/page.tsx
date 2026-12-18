@@ -256,8 +256,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-michigan-for-beginners" />{' '}
-          (~$85). Reliable in wind, which matters on the shoreline.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-michigan-for-beginners" />{' '}
+          (~$230). Reliable in wind, which matters on the shoreline.
         </li>
         <li>
           <strong>Rain and wind cover.</strong>{' '}

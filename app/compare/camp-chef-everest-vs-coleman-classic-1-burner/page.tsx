@@ -25,7 +25,10 @@ function P(id: string): AffiliateProduct {
 }
 
 const EVEREST = P('stove-2-burner')
-const COLEMAN_1 = P('fwc-stove-coleman-1burner')
+// The Coleman Classic 1-Burner (B0009PUR5E) has been out of stock on Amazon
+// and coleman.com since late Nov 2026, so buy links on this page point at the
+// closest in-stock single burner instead.
+const SINGLE = P('gas-one-gs-3400p')
 
 const FAQS = [
   {
@@ -70,10 +73,10 @@ const ROWS: Row[] = [
     ignition: 'Matchless electric',
     bestFor: 'Family / real cooking',
     wind: 'Three-sided baffles',
-    price: '~$210',
+    price: '~$230',
   },
   {
-    product: COLEMAN_1,
+    product: SINGLE,
     label: 'Coleman Classic 1-Burner',
     burners: '1',
     btu: '~10,000',
@@ -216,7 +219,7 @@ export default function Page() {
         </ul>
         <h3 className="font-serif text-xl font-semibold text-stone-900 mb-3">Tradeoffs</h3>
         <ul className="text-stone-700 leading-relaxed list-disc pl-6 space-y-1 mb-8">
-          <li>~$210 is a real investment compared to single-burner options</li>
+          <li>~$230 is a real investment compared to single-burner options</li>
           <li>Heavier and larger packed - takes a meaningful chunk of trunk space</li>
           <li>A 1-pound propane canister runs it ~1 hour on high, so longer trips want a 20-pound tank adapter</li>
         </ul>
@@ -241,10 +244,17 @@ export default function Page() {
           eggs in a 10-inch skillet. That&rsquo;s the job, and it does it
           reliably.
         </p>
+        <p className="text-stone-600 leading-relaxed text-lg mb-8">
+          Availability note: the Coleman Classic 1-Burner has been out of stock on Amazon and
+          on Coleman&rsquo;s own site since late November 2026. The closest in-stock option is
+          the {SINGLE.name} ({SINGLE.priceRange}): one burner, a 1-pound propane bottle through
+          its included adapter (or an 8 oz butane can), and push-button ignition instead of a
+          match. The pros and tradeoffs below hold for both, except the igniter.
+        </p>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={COLEMAN_1.imageUrl}
-          alt={COLEMAN_1.name}
+          src={SINGLE.imageUrl}
+          alt={SINGLE.name}
           loading="lazy"
           width={1464}
           height={600}
@@ -265,12 +275,12 @@ export default function Page() {
           <li>10-inch skillet is the practical max pan size</li>
         </ul>
         <a
-          href={getProductUrl(COLEMAN_1)}
+          href={getProductUrl(SINGLE)}
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
           className="inline-flex items-center justify-center rounded-md font-medium bg-stone-900 text-white hover:bg-stone-800 transition-colors px-6 py-3 text-sm"
         >
-          View the Coleman 1-Burner on Amazon
+          View the {SINGLE.name} on Amazon
         </a>
       </section>
 

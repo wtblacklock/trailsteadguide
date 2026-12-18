@@ -213,7 +213,7 @@ export const SKILLS: Skill[] = [
     safetyTone: 'standard',
     relatedGear: [
       { name: 'Camp Chef Everest 2X 2-Burner Stove', productId: 'stove-2-burner' },
-      { name: 'Coleman 1-Burner Propane Stove', productId: 'fwc-stove-coleman-1burner' },
+      { name: 'Gas One GS-3400P single-burner stove', productId: 'gas-one-gs-3400p' },
     ],
     videoEmbed: {
       url: 'https://www.youtube-nocookie.com/embed/KL90304Qppw',
@@ -345,7 +345,7 @@ export const SKILLS: Skill[] = [
     safetyNotes: ['No accelerants. No exceptions.'],
     relatedGear: [
       { name: 'Stormproof matches', productId: 'uco-stormproof-matches' },
-      { name: 'Fire starter cubes (Esbit or UCO)', productId: 'esbit-fire-cubes' },
+      { name: "Solid fuel tablets (Coghlan's or Esbit)", productId: 'coghlans-solid-fuel-tablets' },
     ],
     videoEmbed: {
       url: 'https://www.youtube-nocookie.com/embed/0O3Bj8JFcTc',
@@ -2376,7 +2376,7 @@ export const SKILLS: Skill[] = [
     relatedSkills: ['fire/starting-a-fire', 'fire/fire-structures', 'fire/fire-in-wet-conditions'],
     relatedPrintableSlug: 'fire-starting-checklist',
     relatedGear: [
-      { name: 'Esbit Fire Starter Cubes', productId: 'esbit-fire-cubes' },
+      { name: "Coghlan's Solid Fuel Tablets", productId: 'coghlans-solid-fuel-tablets' },
     ],
     videoEmbed: {
       url: 'https://www.youtube-nocookie.com/embed/0O3Bj8JFcTc',

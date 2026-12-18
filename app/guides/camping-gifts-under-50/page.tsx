@@ -110,7 +110,7 @@ export default function Page() {
           </li>
           <li>
             <strong>
-              <AmazonLink productId="coleman-1-burner" pageSlug={PAGE} />
+              <AmazonLink productId="gas-one-gs-3400p" pageSlug={PAGE} />
             </strong>
             . A single-burner propane stove for the camper still cooking everything over the fire.
             Boils water fast with no learning curve.

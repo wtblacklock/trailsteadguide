@@ -174,7 +174,7 @@ export default function Page() {
         <h3>4. The stove and lighting</h3>
         <p>
           If you have been cooking for a family on a single burner, a two-burner stove like the{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="black-friday-camping-gear" />{' '}
+          <AmazonLink productId="stove-2-burner" pageSlug="black-friday-camping-gear" />{' '}
           lets you boil water and cook at the same time. Lighting is the cheapest fix on this list:
           a rechargeable lantern such as the{' '}
           <AmazonLink productId="luminaid-packlite-max" pageSlug="black-friday-camping-gear" /> for

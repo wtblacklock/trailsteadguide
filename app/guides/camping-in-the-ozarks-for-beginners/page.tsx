@@ -256,8 +256,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-the-ozarks-for-beginners" />{' '}
-          (~$108). Dry falls can bring county burn bans, so plan meals around the stove.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-the-ozarks-for-beginners" />{' '}
+          (~$230). Dry falls can bring county burn bans, so plan meals around the stove.
         </li>
         <li>
           <strong>Headlamp.</strong>{' '}

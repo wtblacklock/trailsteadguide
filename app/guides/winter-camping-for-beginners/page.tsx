@@ -235,7 +235,7 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong> A liquid-fuel (white-gas) stove for real winter. The{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="winter-camping-for-beginners" />{' '}
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="winter-camping-for-beginners" />{' '}
           works above 20°F if you warm the canister against your body before lighting; below that, switch to liquid fuel.
         </li>
         <li>

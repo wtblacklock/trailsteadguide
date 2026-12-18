@@ -137,7 +137,7 @@ export default function Page() {
           </li>
           <li>
             <strong>
-              <AmazonLink productId="esbit-fire-cubes" pageSlug={PAGE} />
+              <AmazonLink productId="coghlans-solid-fuel-tablets" pageSlug={PAGE} />
             </strong>
             . Solid fuel cubes that light with one match and burn hot for several minutes. They make
             damp kindling much less of a fight. Pair with our{' '}

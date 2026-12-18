@@ -262,8 +262,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-pennsylvania-for-beginners" />{' '}
-          (~$85). Works when the fire ring is too wet to light.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-pennsylvania-for-beginners" />{' '}
+          (~$230). Works when the fire ring is too wet to light.
         </li>
         <li>
           <strong>First aid.</strong>{' '}

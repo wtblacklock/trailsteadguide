@@ -269,8 +269,8 @@ export default function Page() {
           </li>
           <li>
             <strong>Stove.</strong>{' '}
-            <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-a-heatwave" />{' '}
-            (~$40). Works under burn bans, which open fires do not.
+            <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-a-heatwave" />{' '}
+            (~$30). Works under burn bans, which open fires do not.
           </li>
           <li>
             <strong>Cooler.</strong>{' '}

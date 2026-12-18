@@ -256,8 +256,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-texas-for-beginners" />{' '}
-          (~$40). Works under nearly every Texas county burn ban, which open fires don&apos;t.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-texas-for-beginners" />{' '}
+          (~$30). Works under nearly every Texas county burn ban, which open fires don&apos;t.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

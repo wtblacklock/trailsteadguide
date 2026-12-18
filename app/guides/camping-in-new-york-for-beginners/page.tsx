@@ -264,8 +264,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-new-york-for-beginners" />{' '}
-          (~$85). Two burners means coffee and eggs at the same time on a cold morning.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-new-york-for-beginners" />{' '}
+          (~$230). Two burners means coffee and eggs at the same time on a cold morning.
         </li>
         <li>
           <strong>Lighting.</strong>{' '}

@@ -11,7 +11,7 @@
     "relatedGuides": ["how-to-wash-dishes-camping", "how-to-pack-a-cooler", "easy-family-camping-meals"]
   },
   "gear": [
-    { "slot": "STOVE", "productId": "coleman-triton-2-burner" },
+    { "slot": "STOVE", "productId": "stove-2-burner" },
     { "slot": "COOKWARE", "productId": "gsi-glacier-stainless-camper" },
     { "slot": "COOKWARE", "productId": "camp-grill-tongs" },
     { "slot": "COOKWARE", "productId": "reliance-aqua-tainer-7gal-2pack" },

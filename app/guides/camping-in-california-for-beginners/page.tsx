@@ -257,8 +257,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-california-for-beginners" />{' '}
-          (~$40). Keeps you cooking under nearly every California fire-restriction level.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-california-for-beginners" />{' '}
+          (~$30). Keeps you cooking under nearly every California fire-restriction level.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

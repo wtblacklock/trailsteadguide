@@ -260,8 +260,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-north-carolina-for-beginners" />{' '}
-          (~$108). Hot breakfast fast, and it works during fall burn bans when campfires do not.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-north-carolina-for-beginners" />{' '}
+          (~$230). Hot breakfast fast, and it works during fall burn bans when campfires do not.
         </li>
         <li>
           <strong>Hand warmers.</strong>{' '}

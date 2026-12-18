@@ -252,8 +252,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-in-florida-for-beginners" />{' '}
-          (~$40). Reliable in humidity; works under most Florida burn restrictions.
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-in-florida-for-beginners" />{' '}
+          (~$30). Reliable in humidity; works under most Florida burn restrictions.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

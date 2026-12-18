@@ -17,7 +17,7 @@ import type { AffiliateProduct } from '@/types'
  */
 const PREVIEW_SETS: string[][] = [
   // Beginner-balanced kit
-  ['coleman-sundome-4p', 'coleman-triton-2-burner', 'black-diamond-spot-400'],
+  ['coleman-sundome-4p', 'stove-2-burner', 'black-diamond-spot-400'],
   // Family-comfort kit
   ['core-6p-instant-cabin', 'lost-horizon-air-foam-mattress', 'crown-shades-10x10-canopy'],
   // Cold-weather kit

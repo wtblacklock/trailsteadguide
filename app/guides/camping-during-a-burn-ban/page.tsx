@@ -159,9 +159,9 @@ export default function Page() {
         <p>
           A propane camp stove is the backbone of a burn-ban trip. A compact single burner such
           as the{' '}
-          <AmazonLink productId="coleman-1-burner" pageSlug="camping-during-a-burn-ban" /> boils
+          <AmazonLink productId="gas-one-gs-3400p" pageSlug="camping-during-a-burn-ban" /> boils
           water for oatmeal and hot cocoa, and a two-burner like the{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-during-a-burn-ban" />{' '}
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-during-a-burn-ban" />{' '}
           handles a full family dinner. Set the stove on a picnic table or a cleared gravel pad,
           away from dry grass, and keep a full water jug within reach while it runs.
         </p>

@@ -90,16 +90,16 @@ export default function Page() {
             <strong>Two-burner tabletop stoves.</strong> The classic family camp stove: a suitcase
             shape with a lid and two side panels that fold up as wind screens. A model like the{' '}
             <AmazonLink
-              productId="coleman-triton-2-burner"
+              productId="stove-2-burner"
               pageSlug="how-to-use-a-propane-camp-stove"
             />{' '}
             cooks pancakes on one burner while the coffee water heats on the other.
           </li>
           <li>
-            <strong>Single-burner stoves.</strong> A burner that screws directly on top of the
-            cylinder, like the{' '}
-            <AmazonLink productId="coleman-1-burner" pageSlug="how-to-use-a-propane-camp-stove" />.
-            Small, cheap, and great for boiling water, though tippier with a big pot.
+            <strong>Single-burner stoves.</strong> A compact burner that runs off a 1 lb cylinder
+            through a short adapter hose, like the{' '}
+            <AmazonLink productId="gas-one-gs-3400p" pageSlug="how-to-use-a-propane-camp-stove" />.
+            Small, cheap, and great for boiling water, but it cooks one pot at a time.
           </li>
         </ul>
         <p>

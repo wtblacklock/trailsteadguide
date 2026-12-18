@@ -254,13 +254,13 @@ export default function Page() {
         </li>
         <li>
           <strong>Tent fan.</strong>{' '}
-          <AmazonLink productId="frizcol-camping-fan" pageSlug="camping-in-georgia-for-beginners" />{' '}
+          <AmazonLink productId="vosfeel-camping-fan" pageSlug="camping-in-georgia-for-beginners" />{' '}
           (~$40). Moving air is what makes a humid Georgia night sleepable.
         </li>
         <li>
           <strong>Stove.</strong>{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="camping-in-georgia-for-beginners" />{' '}
-          (~$85). Works under the burn bans that show up during dry spells.
+          <AmazonLink productId="stove-2-burner" pageSlug="camping-in-georgia-for-beginners" />{' '}
+          (~$230). Works under the burn bans that show up during dry spells.
         </li>
         <li>
           <strong>Cooler.</strong>{' '}

@@ -151,7 +151,7 @@ export default function Page() {
         </p>
         <p>
           A two-burner propane stove like the{' '}
-          <AmazonLink productId="coleman-triton-2-burner" pageSlug="how-to-set-up-a-camp-kitchen" /> is
+          <AmazonLink productId="stove-2-burner" pageSlug="how-to-set-up-a-camp-kitchen" /> is
           the family standard: one burner for the pot, one for the pan. Set it up so the fuel
           cylinder sits on the side away from where people walk, close the wind screens, and light
           it once at home before the trip so you know it works.

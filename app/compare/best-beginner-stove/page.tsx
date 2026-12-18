@@ -19,9 +19,9 @@ function P(id: string): AffiliateProduct {
   return p
 }
 
-const STOVE_SINGLE = P('coleman-1-burner') // single-burner backpacking-style
-const STOVE_TWO = P('coleman-triton-2-burner') // 2-burner classic
-const STOVE_PREMIUM = P('stove-2-burner') // Camp Chef Everest 2X (deprecated, kept for compare)
+const STOVE_SINGLE = P('gas-one-gs-3400p') // single-burner, 1 lb propane or butane
+const STOVE_TWO = P('camp-chef-explorer-2-burner') // freestanding 2-burner on a 20 lb tank
+const STOVE_TABLETOP = P('stove-2-burner') // Camp Chef Everest 2X tabletop
 
 type Pick = {
   label: string
@@ -37,29 +37,29 @@ const PICKS: Pick[] = [
   {
     label: 'Single-burner',
     product: STOVE_SINGLE,
-    btu: '10,000 BTU',
-    fuel: '1 lb propane canister',
-    cleanup: 'Wipe down - one burner head',
-    footprint: '~6 × 6 in',
+    btu: '~9,000 BTU',
+    fuel: '1 lb propane canister (adapter included) or 8 oz butane can',
+    cleanup: 'Wipe down - one burner, flat top',
+    footprint: 'Lunchbox-size, packs in its own case',
     priceTier: '$ Budget',
   },
   {
-    label: 'Two-burner classic',
-    product: STOVE_TWO,
-    btu: '22,000 BTU per burner',
-    fuel: '1 lb propane canister or hose to 20 lb tank',
-    cleanup: 'Removable grease tray, dishwasher-safe grates',
-    footprint: '~22 × 14 in (open)',
-    priceTier: '$$ Mid',
+    label: 'Tabletop two-burner',
+    product: STOVE_TABLETOP,
+    btu: '20,000 BTU per burner (40,000 total)',
+    fuel: '1 lb propane canister, or hose to 20 lb tank with an adapter',
+    cleanup: 'Drip tray slides out; lid folds down over the grate',
+    footprint: 'About half a picnic table, open',
+    priceTier: '$$$ Premium',
   },
   {
-    label: 'Premium two-burner',
-    product: STOVE_PREMIUM,
-    btu: '40,000 BTU per burner',
-    fuel: 'Hose to 20 lb tank (canister adapter optional)',
-    cleanup: 'Three-sided wind screen lifts off, full tray',
-    footprint: '~24 × 14 in (open)',
-    priceTier: '$$$ Premium',
+    label: 'Freestanding two-burner',
+    product: STOVE_TWO,
+    btu: '30,000 BTU per burner (60,000 total)',
+    fuel: 'Hose to 20 lb tank (included); 1 lb canister needs an adapter',
+    cleanup: 'Three-sided wind screen lifts off; legs detach for packing',
+    footprint: 'Stands on its own legs, no table needed',
+    priceTier: '$$ Mid',
   },
 ]
 
@@ -73,20 +73,20 @@ const PLAN_MAP: { plan: string; href: string; pick: string; reason: string }[] =
   {
     plan: 'First Night Camp',
     href: '/plans/first-night-camp',
-    pick: 'Coleman 1-Burner Propane Stove',
+    pick: 'Gas One GS-3400P single burner',
     reason: 'One night, simple meals. Boil water for coffee and oatmeal, heat one pan for dinner. The single burner is enough.',
   },
   {
     plan: 'First Weekend Camp',
     href: '/plans/first-weekend-camp',
-    pick: 'Coleman Triton+ 2-Burner',
-    reason: 'Two nights with a family. The two-burner cooks bacon and eggs at the same time - that\'s the difference between breakfast on time and breakfast in shifts.',
+    pick: 'Camp Chef Everest 2X',
+    reason: 'Two nights with a family. The two-burner cooks bacon and eggs at the same time - that\'s the difference between breakfast on time and breakfast in shifts. It sits on a picnic table and runs on the same 1 lb bottles.',
   },
   {
     plan: 'Easy Family Basecamp',
     href: '/plans/easy-family-basecamp',
-    pick: 'Triton+ or Camp Chef Everest 2X',
-    reason: 'Three nights of comfort. The Triton handles most meals; the Everest\'s 40,000 BTU and wind screen earn their place when shoulder-season weather rolls in.',
+    pick: 'Everest 2X or Camp Chef Explorer',
+    reason: 'Three nights of comfort. The Everest handles most meals from a picnic table; the Explorer\'s 30,000 BTU burners, own legs, and 20 lb tank earn their place when you cook big meals for a crowd.',
   },
 ]
 
@@ -115,15 +115,15 @@ const FAQS = [
   },
   {
     q: 'How much BTU do I actually need for camp cooking?',
-    a: '10,000 BTU boils water and handles simple meals fine. 22,000 BTU per burner cooks real meals at a normal pace. 40,000 BTU per burner is overkill for most families - it mainly buys faster boil times and better wind resistance, not better food.',
+    a: 'Around 9,000 to 10,000 BTU boils water and handles simple meals fine. 20,000 BTU per burner cooks real meals at a normal pace. 30,000 BTU per burner is more than most families need - it mainly buys faster boil times and better wind resistance, not better food.',
   },
   {
-    q: 'Is the premium two-burner stove worth the upgrade?',
-    a: 'Only if you cook in windy conditions often - the three-sided wind screen is the real differentiator, not the extra BTU. For sheltered sites and calm-weather trips, the two-burner classic performs the same for less money.',
+    q: 'Tabletop or freestanding two-burner?',
+    a: 'Tabletop if your sites have picnic tables and you want to run on the same 1 lb bottles as everything else. Freestanding if you cook for a crowd, often camp without a table, or already own a 20 lb tank - the Explorer costs less but takes more room in the car.',
   },
   {
     q: 'What fuel do these camp stoves use?',
-    a: 'All three run on propane. The single-burner uses small 1 lb canisters only. Both two-burner options can run on a 1 lb canister or hose to a 20 lb tank - the tank hose is cheaper per-meal and better for a full weekend of cooking.',
+    a: 'All three run on propane. The single-burner takes a 1 lb canister through its included adapter, or an 8 oz butane can. The Everest runs on a 1 lb canister and can use a 20 lb tank with an adapter hose; the Explorer ships with a hose for a 20 lb tank. The tank is cheaper per meal and better for a full weekend of cooking.',
   },
 ]
 
@@ -150,7 +150,7 @@ export default function Page() {
           description: DESCRIPTION,
           breadcrumbs,
           articleSection: 'Gear comparisons',
-          keywords: ['best beginner camp stove', 'family camping stove', 'Coleman stove', 'two-burner stove'],
+          keywords: ['best beginner camp stove', 'family camping stove', 'Camp Chef stove', 'two-burner stove'],
         })}
       />
       <JsonLd
@@ -175,23 +175,23 @@ export default function Page() {
         </h1>
         <p className="mt-6 text-lg md:text-xl text-stone-600 leading-relaxed">
           A camp stove decides whether breakfast is hot or cold. Here are three picks - single
-          burner, two-burner classic, and premium two-burner - with what actually matters for a
-          first family trip.
+          burner, tabletop two-burner, and freestanding two-burner - with what actually matters
+          for a first family trip.
         </p>
       </header>
 
       <section className="max-w-3xl mx-auto px-8 pb-12">
         <QuickAnswer
-          tldr="One night, simple meals? Coleman 1-burner. Family weekend? Coleman Triton+ 2-burner. Cooking real meals in wind? Camp Chef Everest 2X."
+          tldr="One night, simple meals? Gas One GS-3400P single burner. Family weekend at a picnic table? Camp Chef Everest 2X. Big meals for a crowd off a 20 lb tank? Camp Chef Explorer."
           summary={
             <>
-              The <strong>Coleman 1-Burner Propane Stove</strong> is the right call for a single
-              overnight or backpacking-leaning trip - boils water fast, fits in any pack, no
-              learning curve. The <strong>Coleman Triton+ 2-Burner</strong> is the family default:
-              22,000 BTU per burner, wind-blocking panels, cooks bacon and eggs at the same time.
-              Step up to the <strong>Camp Chef Everest 2X</strong> when you&rsquo;re cooking real
-              meals in shoulder-season weather - 40,000 BTU per burner and a deeper wind screen
-              change what&rsquo;s possible.
+              The <strong>Gas One GS-3400P</strong> is the right call for a single overnight or a
+              burn-ban trip - boils water fast, push-button ignition, runs on a 1 lb propane bottle
+              or a butane can. The <strong>Camp Chef Everest 2X</strong> is the family default: two
+              20,000 BTU burners, a lid that blocks wind, and it cooks bacon and eggs at the same
+              time on a picnic table. The <strong>Camp Chef Explorer</strong> stands on its own legs
+              with two 30,000 BTU burners and a 20 lb tank hose - more stove for less money, if you
+              have the car space.
             </>
           }
         />
@@ -257,11 +257,11 @@ export default function Page() {
         </h2>
         <div className="space-y-6 text-stone-700 leading-relaxed text-lg">
           <p>
-            <strong>BTU isn&rsquo;t the headline number - wind is.</strong> A 22,000 BTU burner
-            and a 40,000 BTU burner both boil water fast in calm conditions. The difference shows
-            up in 10 mph wind: the Triton+&rsquo;s panels protect a low simmer; the Everest&rsquo;s
-            three-sided steel screen keeps a rolling boil going through gusts. If your first trips
-            are summer and calm, the Triton+ is plenty.
+            <strong>BTU isn&rsquo;t the headline number - wind is.</strong> A 20,000 BTU burner
+            and a 30,000 BTU burner both boil water fast in calm conditions. The difference shows
+            up in 10 mph wind: the Everest&rsquo;s folding lid and windscreen protect a low simmer; the
+            Explorer&rsquo;s three-sided screen and bigger burners keep a rolling boil going through
+            gusts. If your first trips are summer and calm, the Everest is plenty.
           </p>
           <p>
             <strong>One burner versus two is a meal-planning decision.</strong> One burner means
@@ -270,15 +270,15 @@ export default function Page() {
             time&rdquo; is the difference between a 20-minute breakfast and a 45-minute one.
           </p>
           <p>
-            <strong>Footprint matters at picnic tables.</strong> The 1-burner takes the corner of
-            a table. The two-burners take half the table. On a developed campsite with a real
-            picnic table this is fine; on a backcountry site or a small bench, plan accordingly.
+            <strong>Footprint matters at picnic tables.</strong> The single burner takes the corner
+            of a table. The Everest takes half of it. The Explorer skips the table entirely and
+            stands on its own legs, which helps on sites without one but takes more room in the car.
           </p>
           <p>
-            <strong>Cleanup is the underrated spec.</strong> The Triton+&rsquo;s grease tray
-            slides out and the grates go in a dishwasher when you get home. The Everest&rsquo;s
-            wind screen lifts off the same way. The 1-burner has nothing to clean - a wipe-down
-            is the whole job.
+            <strong>Cleanup is the underrated spec.</strong> The Everest&rsquo;s drip tray slides
+            out and the lid closes over the grate for the drive home. The Explorer&rsquo;s wind
+            screen lifts off and the legs come off for packing. The single burner has nothing to
+            clean - a wipe-down is the whole job.
           </p>
         </div>
       </section>

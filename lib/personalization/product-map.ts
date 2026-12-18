@@ -64,17 +64,17 @@ export const SLEEP_PRODUCTS: SleepMap = {
 
 export const COOKING_PRODUCTS: CookingMap = {
   minimal: {
-    stoves: ['coleman-1-burner'],
+    stoves: ['gas-one-gs-3400p'],
     cookware: ['thtybros-cookware-mess-kit'],
     coolers: ['coleman-classic-rolling-cooler'],
   },
   standard: {
-    stoves: ['coleman-triton-2-burner'],
+    stoves: ['stove-2-burner'],
     cookware: ['thtybros-cookware-mess-kit'],
     coolers: ['coleman-classic-rolling-cooler'],
   },
   comfort: {
-    stoves: ['coleman-triton-2-burner'],
+    stoves: ['stove-2-burner'],
     cookware: ['thtybros-cookware-mess-kit'],
     coolers: ['coleman-classic-rolling-cooler'],
   },

@@ -275,7 +275,7 @@ export default function Page() {
           </li>
           <li>
             <strong>
-              <AmazonLink productId="coleman-triton-2-burner" pageSlug={PAGE} />
+              <AmazonLink productId="stove-2-burner" pageSlug={PAGE} />
             </strong>
             . A two-burner propane stove for the family still cooking on a single burner. Propane
             also handles cold mornings far better than butane does.
