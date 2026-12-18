@@ -79,7 +79,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'A small group in bright winter jackets snowshoeing single file up a snowy trail between snow-covered evergreens',
         }}
-        dateModified="2026-11-25"
+        dateModified="2026-12-18"
       >
         <QuickAnswer
           tldr="Rent kid snowshoes first, pick a short, flat, packed trail or a ranger-led walk, plan on half their summer hiking distance, and layer with no cotton."
@@ -94,8 +94,8 @@ export default function Page() {
           easiest first winter sport for a family, and it works anywhere with a few inches of snow.
         </p>
         <p>
-          Late November is the time to plan it. The first real snow is arriving in the mountains
-          and the northern states, holiday breaks are a few weeks away, and a snowy cabin trip over{' '}
+          Midwinter is the time to go. January and February are prime snowshoe season in most
+          snowy regions, many parks run their guided walks then, and a snowy cabin trip over{' '}
           <Link href="/guides/winter-break-camping-with-kids">winter break</Link> is a natural
           place for a first outing.
         </p>

@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'camping-when-the-weather-turns', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'snowshoeing-with-kids', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -906,7 +906,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Christmas Break Camping With Kids',
     metaDescription:
       'Christmas break camping with kids: where campgrounds are open in late December, when to book, planning around 15-hour nights, and New Year at camp.',
-    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'thanksgiving-camping-with-kids', 'how-to-keep-kids-warm-camping', 'new-years-eve-camping-with-kids', 'mlk-day-weekend-camping'],
+    relatedGuides: ['warm-winter-camping-destinations', 'winter-camping-activities-for-kids', 'snowshoeing-with-kids', 'how-to-keep-kids-warm-camping', 'new-years-eve-camping-with-kids', 'mlk-day-weekend-camping'],
   },
   {
     slug: 'winter-camping-activities-for-kids',
@@ -917,7 +917,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Winter Camping Activities for Kids',
     metaDescription:
       'Winter camping activities for kids: snow walks, safe sledding, tracking games, and evening ideas for long dark nights, plus how to keep little hands warm.',
-    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids'],
+    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids', 'snowshoeing-with-kids'],
   },
   {
     slug: 'warm-winter-camping-destinations',
@@ -1411,5 +1411,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Propane fire pit vs wood campfire for family camping: heat, smoke, cost, fire rules, and kid safety, plus when to bring each one or both.',
     relatedGuides: ['camping-during-a-burn-ban', 'how-to-start-a-campfire', 'how-to-put-out-a-campfire'],
+  },
+  {
+    slug: 'snowshoeing-with-kids',
+    category: 'seasonal',
+    title: 'Snowshoeing With Kids',
+    description: 'Renting vs buying kid snowshoes, where to go, ranger-led snowshoe walks, how far kids can go, and how to layer them.',
+    eyebrow: 'Winter',
+    shortLabel: 'Snowshoeing',
+    metaTitle: 'Snowshoeing With Kids: Rent or Buy?',
+    metaDescription:
+      'Snowshoeing with kids: renting vs buying kid snowshoes, where to go, ranger-led snowshoe walks, how far kids can go, and how to layer them.',
+    relatedGuides: ['winter-break-camping-with-kids', 'how-to-keep-kids-warm-camping', 'hiking-with-kids-from-camp'],
   },
 ]
