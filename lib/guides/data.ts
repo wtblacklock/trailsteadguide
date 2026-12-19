@@ -44,7 +44,7 @@ export const GUIDES: Guide[] = [
     title: 'Weekend Camping Packing List',
     description: 'Two-night family pack list, by category.',
     eyebrow: 'Packing',
-    relatedGuides: ['first-camping-trip-checklist', 'how-to-plan-a-camping-trip', 'camping-for-beginners'],
+    relatedGuides: ['first-camping-trip-checklist', 'how-to-plan-a-camping-trip', 'winter-camping-packing-list'],
   },
   {
     slug: 'first-time-camping-mistakes',
@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'snowshoeing-with-kids', 'camping-in-colorado-for-beginners', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'snowshoeing-with-kids', 'winter-camping-packing-list', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -1423,5 +1423,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Snowshoeing with kids: renting vs buying kid snowshoes, where to go, ranger-led snowshoe walks, how far kids can go, and how to layer them.',
     relatedGuides: ['winter-break-camping-with-kids', 'how-to-keep-kids-warm-camping', 'hiking-with-kids-from-camp'],
+  },
+  {
+    slug: 'winter-camping-packing-list',
+    category: 'seasonal',
+    title: 'Winter Camping Packing List',
+    description: 'The cold-weather family packing list by category: sleep system, clothing counts per kid, kitchen, and the warm-car bag.',
+    eyebrow: 'Packing',
+    shortLabel: 'Winter packing',
+    metaTitle: 'Winter Camping Packing List for Families',
+    metaDescription:
+      'A winter camping packing list for a family, by category: the sleep system, clothing counts per kid, cold-weather kitchen, and what rides in the warm car.',
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-keep-kids-warm-camping', 'weekend-camping-packing-list'],
   },
 ]
