@@ -64,10 +64,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-sans">
         {/* TEMPORARY: AvantLink affiliate application ownership check (application 1702149).
             Remove once AvantLink confirms the site, along with its CSP entry in next.config.ts. */}
-        <script
-          type="text/javascript"
-          src="https://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=56a8a2f53ae070c80d3c4fffe87daabf93531f5d"
-          async
+        {/* Raw HTML so the tag appears in the page source byte for byte: a JSX
+            <script> gets its "&" escaped and is moved into <head>, and
+            AvantLink's checker then cannot find it. */}
+        <div
+          hidden
+          dangerouslySetInnerHTML={{
+            __html:
+              '<script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=56a8a2f53ae070c80d3c4fffe87daabf93531f5d"></script>',
+          }}
         />
         <JsonLd data={siteGraph()} />
         <ScrollRevealer />
