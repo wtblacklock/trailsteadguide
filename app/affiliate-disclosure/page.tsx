@@ -4,13 +4,13 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   title: 'Affiliate Disclosure',
   description:
-    'How Trailstead Guide earns from affiliate links - Amazon Associates and select outdoor retailers - and how that does not influence what we recommend.',
+    'How Trailstead Guide earns from Amazon affiliate links, and how that does not influence what we recommend.',
   path: '/affiliate-disclosure',
 })
 
 export default function Page() {
   return (
-    <LegalPage title="Affiliate Disclosure" updated="April 24, 2026">
+    <LegalPage title="Affiliate Disclosure" updated="December 19, 2026">
       <h2>The short version</h2>
       <p>
         Some links on this site are affiliate links. If you click one and buy something, we earn a small commission at no extra cost to you. This is a major part of how we fund the site.
@@ -20,7 +20,7 @@ export default function Page() {
         Trailstead Guide is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.
       </p>
       <p>
-        We also participate in affiliate programs with select outdoor retailers (such as REI, Backcountry, and Public Lands). All affiliate links are clearly marked on our gear pages or fall under the site-wide disclosure in the footer.
+        Right now, Amazon is the only retailer we link to with affiliate links. If we add another retailer later, we will name it here. Affiliate links are marked on our gear pages or fall under the site-wide disclosure in the footer.
       </p>
       <h2>Our editorial policy</h2>
       <ul>

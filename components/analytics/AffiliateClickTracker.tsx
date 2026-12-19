@@ -22,6 +22,8 @@ import { track } from '@/lib/analytics'
  * click is the only live signal available - see that route for detail.
  */
 const AMAZON_HOST_RE = /(^|\.)amazon\.(com|co\.uk|ca|de|fr|it|es)$/i
+// amzn.to short links still appear in a few registry entries; count them too.
+const AMAZON_SHORT_HOST_RE = /^amzn\.to$/i
 
 export default function AffiliateClickTracker() {
   const pathname = usePathname()
@@ -38,10 +40,14 @@ export default function AffiliateClickTracker() {
       } catch {
         return
       }
-      if (!AMAZON_HOST_RE.test(url.hostname)) return
+      const isShortLink = AMAZON_SHORT_HOST_RE.test(url.hostname)
+      if (!AMAZON_HOST_RE.test(url.hostname) && !isShortLink) return
 
       const dpMatch = url.pathname.match(/\/dp\/([A-Z0-9]{10})/i)
-      const product = dpMatch?.[1] ?? url.searchParams.get('k') ?? 'unknown'
+      const product =
+        dpMatch?.[1] ??
+        url.searchParams.get('k') ??
+        (isShortLink ? `amzn.to${url.pathname}` : 'unknown')
       const subtag = url.searchParams.get('ascsubtag') ?? ''
       const linkText = (anchor.innerText || anchor.textContent || '').trim().slice(0, 60)
 

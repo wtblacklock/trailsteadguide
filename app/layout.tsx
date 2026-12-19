@@ -8,6 +8,7 @@ import ScrollRevealer from '@/components/landing/ScrollRevealer'
 import PageTransition from '@/components/PageTransition'
 import JsonLd from '@/components/seo/JsonLd'
 import AffiliateClickTracker from '@/components/analytics/AffiliateClickTracker'
+import CampaignLandingTracker from '@/components/analytics/CampaignLandingTracker'
 import { SITE_URL, SITE_NAME, siteGraph } from '@/lib/seo'
 
 const figtree = Figtree({
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Analytics />
         <SpeedInsights />
         <AffiliateClickTracker />
+        <CampaignLandingTracker />
       </body>
     </html>
   )
