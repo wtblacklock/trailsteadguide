@@ -8,6 +8,7 @@
 
 import type { Metadata } from 'next'
 import { GUIDE_DATES } from './guides/guide-dates.generated'
+import { DATA_DATES, ROUTE_DATES } from './route-dates.generated'
 
 export const SITE_URL = 'https://www.trailsteadguide.com'
 export const SITE_NAME = 'Trailstead Guide'
@@ -93,6 +94,8 @@ export function pageMetadata(input: {
 
 // --- Graph fragments (reused across pages) ---------------------------------
 
+export const ORGANIZATION_PINTEREST = 'https://www.pinterest.com/trailsteadguide/'
+
 export const organizationNode = {
   '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
@@ -104,6 +107,9 @@ export const organizationNode = {
     width: 180,
     height: 180,
   },
+  // Brand profiles. Lets search and AI engines tie the site to its social
+  // presence (entity reconciliation). Add new official profiles here.
+  sameAs: [ORGANIZATION_PINTEREST],
 }
 
 export const AUTHOR_NAME = 'William Blacklock'
@@ -211,9 +217,8 @@ export type ArticleInput = {
 }
 
 /**
- * Per-guide dates from GUIDE_DATES (real git history) when the caller is a
- * guide page and didn't pass explicit dates; otherwise the long-standing
- * site-wide defaults.
+ * Real git-derived dates (see contentDates) when the caller didn't pass
+ * explicit dates; otherwise the long-standing site-wide defaults.
  */
 function articleDates(a: ArticleInput) {
   if (a.datePublished || a.dateModified) {
@@ -222,12 +227,27 @@ function articleDates(a: ArticleInput) {
       dateModified: a.dateModified ?? '2026-04-24',
     }
   }
-  const guideSlug = a.slug.startsWith('/guides/') ? a.slug.slice('/guides/'.length) : null
-  const guideDates = guideSlug ? GUIDE_DATES[guideSlug] : undefined
+  const dates = contentDates(a.slug)
   return {
-    datePublished: guideDates?.datePublished ?? '2026-01-01',
-    dateModified: guideDates?.dateModified ?? '2026-04-24',
+    datePublished: dates?.datePublished ?? '2026-01-01',
+    dateModified: dates?.dateModified ?? '2026-04-24',
   }
+}
+
+/**
+ * Real git-derived dates for a route path: GUIDE_DATES for guides, the
+ * page file's own history for other static routes, and the backing data
+ * file for dynamic skill, activity and printable pages. Undefined when the
+ * path is unknown, so callers keep their own fallback.
+ */
+export function contentDates(path: string): { datePublished: string; dateModified: string } | undefined {
+  const guideSlug = path.startsWith('/guides/') ? path.slice('/guides/'.length) : null
+  if (guideSlug && GUIDE_DATES[guideSlug]) return GUIDE_DATES[guideSlug]
+  if (ROUTE_DATES[path]) return ROUTE_DATES[path]
+  if (path.startsWith('/skills/')) return DATA_DATES.skills
+  if (path.startsWith('/activities/')) return DATA_DATES.activities
+  if (path.startsWith('/printables/')) return DATA_DATES.printables
+  return undefined
 }
 
 export function articleGraph(a: ArticleInput) {

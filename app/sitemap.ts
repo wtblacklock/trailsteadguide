@@ -13,6 +13,7 @@ import { getCategoryById } from '@/lib/skills/categories'
 import { GUIDES, GUIDE_CATEGORIES } from '@/lib/guides'
 import { PRINTABLES } from '@/lib/printables'
 import { GUIDE_DATES } from '@/lib/guides/guide-dates.generated'
+import { contentDates } from '@/lib/seo'
 
 const BASE_URL = 'https://www.trailsteadguide.com'
 
@@ -23,8 +24,34 @@ const STABLE = '2026-01-10' // rarely changes: legal pages
 // Guide lastmod comes from the git-derived map that also feeds each guide's
 // Article schema and visible "Last updated" date, so all three agree.
 // Regenerate with `node scripts/generate-guide-dates.mjs`.
+//
+// Every other URL takes its lastmod from contentDates() (git history of the
+// page file or its data file, regenerated with
+// `node scripts/generate-route-dates.mjs`). The tier constants below are only
+// the fallback for a path with no recorded history. Hubs that list guides
+// (home, /guides, category hubs) also move whenever a guide changes.
+
+const NEWEST_GUIDE_DATE = Object.values(GUIDE_DATES)
+  .map((d) => d.dateModified)
+  .sort()
+  .at(-1)
+
+const GUIDE_LISTING_PATHS = new Set(['/', '/guides'])
+
+function realLastModified(entry: MetadataRoute.Sitemap[number]): MetadataRoute.Sitemap[number] {
+  const path = entry.url.slice(BASE_URL.length) || '/'
+  const recorded = contentDates(path)?.dateModified
+  const listsGuides = GUIDE_LISTING_PATHS.has(path) || GUIDE_CATEGORIES.some((c) => path === `/guides/${c.slug}`)
+  const candidates = [recorded, listsGuides ? NEWEST_GUIDE_DATE : undefined].filter(Boolean) as string[]
+  if (candidates.length === 0) return entry
+  return { ...entry, lastModified: candidates.sort().at(-1) }
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  return baseEntries().map(realLastModified)
+}
+
+function baseEntries(): MetadataRoute.Sitemap {
   const skillEntries: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/skills`, lastModified: FRESH, changeFrequency: 'monthly', priority: 0.8 },
     ...SKILLS.map((s) => ({
