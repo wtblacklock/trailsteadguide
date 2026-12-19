@@ -1683,4 +1683,22 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
   ],
+  'memorial-day-weekend-camping': [
+    { slot: 'CANOPY', productId: 'crown-shades-10x10-canopy' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'COOLER', productId: 'coleman-classic-rolling-cooler' },
+    { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
+    { slot: 'SAFETY', productId: 'aveeno-kids-sunscreen-lotion' },
+  ],
+  'spring-camping-gear-check': [
+    { slot: 'TENT', productId: 'eurmax-galvanized-tent-stakes' },
+    { slot: 'RAIN_GEAR', productId: 'nikwax-tent-gear-solarproof' },
+    { slot: 'SLEEP_BAG', productId: 'teton-junior-20' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+    { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
+  ],
 }

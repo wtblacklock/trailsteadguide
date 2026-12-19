@@ -4,6 +4,7 @@ import { QuickAnswer } from '@/components/guide/QuickAnswer'
 import GuideArticleCTA from '@/components/guide/GuideArticleCTA'
 import RelatedGuides from '@/components/guide/RelatedGuides'
 import GuideGearShelf from '@/components/guide/GuideGearShelf'
+import AmazonLink from '@/components/affiliate/AmazonLink'
 import JsonLd from '@/components/seo/JsonLd'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
@@ -157,7 +158,9 @@ export default function Page() {
           </li>
           <li>
             <strong>Its own insulated pad.</strong> A closed-cell foam pad folded or cut to the dog&apos;s
-            size goes down first. Our{' '}
+            size goes down first. A cheap one like the{' '}
+            <AmazonLink productId="redcamp-foam-sleeping-pad">RedCamp foam pad</AmazonLink> is easy to
+            trim with scissors. Our{' '}
             <Link href="/guides/sleeping-pad-r-value-explained">sleeping pad R-value guide</Link> explains
             why the ground is the real enemy on a cold night, and the same physics applies to a dog lying
             on a tent floor.
@@ -194,7 +197,9 @@ export default function Page() {
           <li>
             <strong>Paw wax before every outing.</strong> A thin layer rubbed into the pads and between
             the toes keeps snow from packing into ice balls and protects against salt and rough ice. It is
-            the cheapest, easiest fix and most dogs ignore it.
+            the cheapest, easiest fix and most dogs ignore it.{' '}
+            <AmazonLink productId="mushers-secret-paw-wax">Musher&apos;s Secret</AmazonLink> is the
+            standard, and one tin lasts many trips.
           </li>
           <li>
             <strong>Boots, if you practice first.</strong> Boots protect better on crust and ice, but a
@@ -226,7 +231,9 @@ export default function Page() {
             <strong>A coat for the dogs that need one.</strong> Small, short-haired, lean, and senior dogs
             should wear an insulated, water-resistant coat that covers the chest and belly, especially in
             camp when they are sitting still. Double-coated breeds usually do not need one and can
-            overheat in one on a hike.
+            overheat in one on a hike. The{' '}
+            <AmazonLink productId="kurgo-loft-dog-jacket">Kurgo Loft jacket</AmazonLink> is a good
+            example of the fit to look for: chest and belly covered, easy to put on with cold hands.
           </li>
           <li>
             <strong>Feed a little more.</strong> Bring roughly a quarter to a third more food than usual

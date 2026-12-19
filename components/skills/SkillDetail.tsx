@@ -7,6 +7,8 @@ import { getPrintableBySlug } from '@/lib/printables'
 import PrintableEmailGate from '@/components/printables/PrintableEmailGate'
 import DifficultyBadge from './DifficultyBadge'
 import RelatedGearBlock from '@/components/gear/RelatedGearBlock'
+import { ACTIVE_AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
+import { getProductUrl } from '@/lib/amazon'
 import SafetyBlock from './SafetyBlock'
 import SkillMediaBlock from './SkillMediaBlock'
 
@@ -27,6 +29,12 @@ function formatUpdatedLabel(iso: string): string {
 
 export default function SkillDetail({ skill, category, dateModified }: Props) {
   const safetyTone = skill.safetyTone ?? 'standard'
+  // First related-gear item, surfaced as one quiet line under "What you need"
+  // where the reader is deciding what to use. The full block stays at the bottom.
+  const materialPickId = skill.materials.length > 0 ? skill.relatedGear?.[0]?.productId : undefined
+  const materialPick = materialPickId
+    ? ACTIVE_AFFILIATE_PRODUCTS.find((p) => p.id === materialPickId)
+    : undefined
   const updatedLabel = formatUpdatedLabel(dateModified ?? DEFAULT_DATE_MODIFIED)
   return (
     <article className="bg-[#F5F3EE]">
@@ -119,6 +127,20 @@ export default function SkillDetail({ skill, category, dateModified }: Props) {
                 </li>
               ))}
             </ul>
+          )}
+          {materialPick && (
+            <p className="mt-4 text-sm text-stone-500">
+              Don&apos;t have one yet? Our pick:{' '}
+              <a
+                href={getProductUrl(materialPick)}
+                rel="nofollow sponsored noopener"
+                target="_blank"
+                className="text-stone-700 underline decoration-stone-300 underline-offset-4 hover:text-stone-900"
+              >
+                {materialPick.name}
+              </a>
+              .
+            </p>
           )}
         </Section>
 

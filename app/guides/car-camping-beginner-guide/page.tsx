@@ -4,6 +4,7 @@ import { QuickAnswer } from '@/components/guide/QuickAnswer'
 import GuideArticleCTA from '@/components/guide/GuideArticleCTA'
 import RelatedGuides from '@/components/guide/RelatedGuides'
 import GuideGearShelf from '@/components/guide/GuideGearShelf'
+import AmazonLink from '@/components/affiliate/AmazonLink'
 import GuidePrintablesBlock from '@/components/guide/GuidePrintablesBlock'
 import JsonLd from '@/components/seo/JsonLd'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
@@ -115,12 +116,15 @@ export default function Page() {
         Because you don&apos;t have to carry it, car camping lets you bring real furniture-like items. This matters more than you&apos;d think:
       </p>
       <ul>
-        <li>Camp chairs with a cupholder and a footrest</li>
-        <li>A full-size cooler, not a tiny backpacking one</li>
-        <li>A queen-size air mattress (optional, but the upgrade is real)</li>
-        <li>A full-size pillow</li>
-        <li>A proper 2-burner stove, not a little canister stove</li>
+        <li>Camp chairs with a cupholder (we like the <AmazonLink productId="coleman-portable-chair-cooler">Coleman chair with a built-in can cooler</AmazonLink>)</li>
+        <li>A full-size cooler, not a tiny backpacking one (a <AmazonLink productId="coleman-classic-rolling-cooler">wheeled 100-quart</AmazonLink> rolls from the car to the table)</li>
+        <li>A thick air or foam mattress (optional, but the upgrade is real: see the <AmazonLink productId="lost-horizon-air-foam-mattress">Lost Horizon air-foam mattress</AmazonLink>)</li>
+        <li>A full-size pillow from home</li>
+        <li>A proper 2-burner stove, not a little canister stove (the <AmazonLink productId="stove-2-burner">Camp Chef Everest 2X</AmazonLink> is our pick)</li>
       </ul>
+      <p>
+        You probably own half of this already. Borrow or bring what you have before buying anything; the full list we&apos;d start with is at the bottom of this page.
+      </p>
 
       <h2>Logistics that will save you</h2>
       <ul>

@@ -136,7 +136,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Spring',
     description: 'Mud, swing temperatures, and the season opener - what to expect and pack.',
     eyebrow: 'Spring',
-    relatedGuides: ['fall-camping-for-beginners', 'rainy-camping-trips', 'camping-when-the-weather-turns'],
+    relatedGuides: ['fall-camping-for-beginners', 'rainy-camping-trips', 'spring-camping-gear-check'],
   },
   {
     slug: 'summer-camping-for-beginners',
@@ -513,7 +513,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Store Camping Gear Off-Season',
     metaDescription:
       'How to store camping gear over winter: drying the tent, storing sleeping bags uncompressed, pulling batteries before they corrode, and propane rules.',
-    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list', 'how-to-waterproof-a-tent'],
+    relatedGuides: ['how-to-break-camp', 'how-to-wash-a-sleeping-bag', 'family-camping-gear-list', 'how-to-waterproof-a-tent', 'spring-camping-gear-check'],
   },
   {
     slug: 'how-to-wash-a-sleeping-bag',
@@ -657,7 +657,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Recreation.gov Reservation Strategy',
     metaDescription:
       'How recreation.gov actually works: the 6-month rolling window, the 10am ET drop, and what to do when nothing is available. A playbook for beginners.',
-    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'how-to-plan-a-camping-trip'],
+    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'memorial-day-weekend-camping'],
   },
   {
     slug: 'labor-day-weekend-camping',
@@ -668,7 +668,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Labor Day Weekend Camping: What to Expect',
     metaDescription:
       'Labor Day camping: why the good spots filled up months ago, what still has openings, holiday crowd etiquette, and packing for the summer-to-fall turn.',
-    relatedGuides: ['recreation-gov-reservation-strategy', 'columbus-day-weekend-camping', 'fall-camping-for-beginners'],
+    relatedGuides: ['recreation-gov-reservation-strategy', 'columbus-day-weekend-camping', 'memorial-day-weekend-camping'],
   },
   {
     slug: 'columbus-day-weekend-camping',
@@ -1435,5 +1435,28 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'A winter camping packing list for a family, by category: the sleep system, clothing counts per kid, cold-weather kitchen, and what rides in the warm car.',
     relatedGuides: ['winter-camping-for-beginners', 'how-to-keep-kids-warm-camping', 'weekend-camping-packing-list'],
+  },
+  {
+    slug: 'memorial-day-weekend-camping',
+    category: 'scenario',
+    title: 'Memorial Day Weekend Camping With Kids',
+    description: 'The first big camping weekend of the year: when sites open, what is still bookable, and packing for rain, cold nights, and bugs.',
+    eyebrow: 'Holiday weekend',
+    shortLabel: 'Memorial Day',
+    metaTitle: 'Memorial Day Weekend Camping 2027',
+    metaDescription:
+      'Memorial Day 2027 camping with kids: when reservations open, what still has openings, early-season closures and bugs, and packing for rain and cold nights.',
+    relatedGuides: ['recreation-gov-reservation-strategy', 'spring-camping-for-beginners', 'labor-day-weekend-camping'],
+  },
+  {
+    slug: 'spring-camping-gear-check',
+    category: 'basics',
+    title: 'Spring Camping Gear Check',
+    description: 'A backyard tent pitch, a stove test, sleeping bag and pad checks, and what the kids outgrew, before the first trip of the year.',
+    eyebrow: 'Season opener',
+    metaTitle: 'Spring Camping Gear Check for Families',
+    metaDescription:
+      'Get stored camping gear ready for the first trip of the year: a backyard tent pitch, stove test, sleeping bag and pad checks, and what kids have outgrown.',
+    relatedGuides: ['spring-camping-for-beginners', 'how-to-waterproof-a-tent', 'how-to-store-camping-gear'],
   },
 ]
