@@ -62,6 +62,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${figtree.variable} ${sourceSerif4.variable}`}>
       <body className="font-sans">
+        {/* TEMPORARY: AvantLink affiliate application ownership check (application 1702149).
+            Remove once AvantLink confirms the site, along with its CSP entry in next.config.ts. */}
+        <script
+          type="text/javascript"
+          src="https://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=56a8a2f53ae070c80d3c4fffe87daabf93531f5d"
+          async
+        />
         <JsonLd data={siteGraph()} />
         <ScrollRevealer />
         <ChromeNav />
