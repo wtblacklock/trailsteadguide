@@ -77,7 +77,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'Dome tent pitched in deep snow among snow-covered evergreens, with snowshoes resting by the door',
         }}
-        dateModified="2026-11-07"
+        dateModified="2026-12-19"
       >
         <QuickAnswer
           tldr="Pack for the forecast low, not the high. Two pads and a warmer bag for every person, a separate dry set of clothes for bed, extra socks and gloves for kids, and a thermos."
@@ -124,12 +124,8 @@ export default function Page() {
             <Link href="/guides/sleeping-pad-r-value-explained">sleeping pad R-value explained</Link>.
           </li>
           <li>
-            <strong>A bag liner</strong> for anyone whose bag is borderline. A{' '}
-            <AmazonLink
-              productId="sea-to-summit-reactor-extreme-liner"
-              pageSlug="winter-camping-packing-list"
-            />{' '}
-            adds warmth to a bag you already own.
+            <strong>A bag liner</strong> for anyone whose bag is borderline. An insulated liner
+            adds some warmth to a bag you already own.
           </li>
           <li>
             <strong>Pillow, or a stuff sack filled with tomorrow&apos;s puffy.</strong> Keeping the
