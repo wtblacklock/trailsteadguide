@@ -147,7 +147,11 @@ export default function Page() {
             drafty tent with dry bags is far warmer than a sealed one where the bags slowly soak up
             drips.{' '}
             <Link href="/guides/how-to-keep-kids-warm-camping">How to keep kids warm camping</Link>{' '}
-            covers the pads, layers, and hats that let you vent without anyone shivering.
+            covers the pads, layers, and hats that let you vent without anyone shivering, and{' '}
+            <Link href="/guides/how-to-insulate-a-tent-for-winter">
+              how to insulate a tent for winter
+            </Link>{' '}
+            shows how to warm the floor instead of sealing the walls.
           </li>
         </ul>
 

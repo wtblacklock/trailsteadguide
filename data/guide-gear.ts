@@ -1701,4 +1701,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
     { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
   ],
+  'how-to-insulate-a-tent-for-winter': [
+    { slot: 'TENT', productId: 'geertop-4p-4-season' },
+    { slot: 'SLEEP_BAG', productId: 'teton-celsius-xxl-0' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SLEEP_SURFACE', productId: 'rab-ionosphere-5-5' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+  ],
 }

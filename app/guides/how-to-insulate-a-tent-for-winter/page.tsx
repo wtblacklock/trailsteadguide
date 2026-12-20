@@ -77,7 +77,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'A tent with a red roof standing on a snowy hillside during a snowfall, with snow-covered trees behind it',
         }}
-        dateModified="2026-11-13"
+        dateModified="2026-12-20"
       >
         <QuickAnswer
           tldr="Insulate the floor first with a footprint, closed-cell foam, and stacked pads, block the wind, and keep the vents open. Do not try to heat the air."
@@ -197,7 +197,7 @@ export default function Page() {
           <AmazonLink productId="geertop-4p-4-season" pageSlug="how-to-insulate-a-tent-for-winter" />
           , has less mesh and a fly that reaches closer to the ground, which helps against wind and
           spindrift. For most family car camping, though, a 3-season tent with a well-insulated floor
-          and a sheltered site works on a typical November night.
+          and a sheltered site works on a typical early-winter night.
         </p>
 
         <h2>The condensation tradeoff</h2>
