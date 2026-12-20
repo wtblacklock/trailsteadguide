@@ -490,7 +490,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Prevent Tent Condensation',
     metaDescription:
       'How to prevent tent condensation: why the tent is wet when it never rained, how to vent and pitch the rainfly, and what to do when the ceiling drips.',
-    relatedGuides: ['rainy-camping-trips', 'fall-camping-for-beginners', 'how-to-set-up-a-tent'],
+    relatedGuides: ['rainy-camping-trips', 'how-to-insulate-a-tent-for-winter', 'how-to-set-up-a-tent'],
   },
   {
     slug: 'how-to-waterproof-a-tent',
@@ -1113,7 +1113,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Are Propane Tent Heaters Safe?',
     metaDescription:
       'Are tent heaters safe? Why fuel-burning heaters never belong in a tent, the limits of oxygen-depletion sensors, and the sleep system to use instead.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'tent-camping-at-an-electric-site', 'winter-camping-for-beginners'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'tent-camping-at-an-electric-site', 'how-to-insulate-a-tent-for-winter'],
   },
   {
     slug: 'tent-camping-at-an-electric-site',
@@ -1458,5 +1458,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Get stored camping gear ready for the first trip of the year: a backyard tent pitch, stove test, sleeping bag and pad checks, and what kids have outgrown.',
     relatedGuides: ['spring-camping-for-beginners', 'how-to-waterproof-a-tent', 'how-to-store-camping-gear'],
+  },
+  {
+    slug: 'how-to-insulate-a-tent-for-winter',
+    category: 'seasonal',
+    title: 'How to Insulate a Tent for Winter',
+    description: 'Insulate from the ground up with a footprint, closed-cell foam, and stacked pads, block the wind, and keep condensation down without sealing the vents.',
+    eyebrow: 'Cold nights',
+    shortLabel: 'Winter tent',
+    metaTitle: 'How to Insulate a Tent for Winter',
+    metaDescription:
+      'How to insulate a tent for winter: start with the floor, add closed-cell foam and blankets, block the wind, and keep vents open so condensation stays low.',
+    relatedGuides: ['sleeping-pad-r-value-explained', 'how-to-prevent-tent-condensation', 'tent-heater-safety'],
   },
 ]
