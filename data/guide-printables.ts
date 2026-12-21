@@ -81,4 +81,13 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'poison-ivy-oak-and-sumac-in-kids': ['camp-first-aid-quick-reference'],
   'mosquito-safety-at-camp-with-kids': ['camp-first-aid-quick-reference'],
   'snake-safety-at-camp-with-kids': ['camp-first-aid-quick-reference'],
+  'bee-and-wasp-stings-in-kids': ['camp-first-aid-quick-reference'],
+  'memorial-day-weekend-camping': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
+  'mlk-day-weekend-camping': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
+  'new-years-eve-camping-with-kids': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
+  'how-to-insulate-a-tent-for-winter': ['camp-first-aid-quick-reference'],
+  'winter-camping-packing-list': ['fire-starting-checklist', 'camp-first-aid-quick-reference'],
+  'snowshoeing-with-kids': ['animal-track-id-card', 'leave-no-trace-quick-reference'],
+  'spring-camping-gear-check': ['backyard-test-checklist'],
+  'propane-fire-pit-vs-wood-campfire-camping': ['fire-starting-checklist'],
 }
