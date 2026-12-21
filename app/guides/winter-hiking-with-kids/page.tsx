@@ -77,7 +77,7 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'A small child in a pink snowsuit and hat walking up a snow-dusted trail through an evergreen forest',
         }}
-        dateModified="2026-11-19"
+        dateModified="2026-12-21"
       >
         <QuickAnswer
           tldr="Dress kids in three non-cotton layers, hike half your summer distance, finish well before sunset, add traction on ice, and feed them often."
