@@ -145,7 +145,7 @@ export default function Page() {
           Light is the real constraint in mid-January. Plan to have camp set up and dinner started
           well before dark, and bring a headlamp for every person. Then build the sleep system
           from the ground up: an insulated pad under each person, a bag rated below the forecast
-          low, dry base layers, and a hat. Hand warmers in the foot of each bag make the margin.
+          low, dry base layers, and a hat. Hand warmers are for daytime and the campfire, not for sleeping bags.
           Our{' '}
           <Link href="/guides/how-to-keep-kids-warm-camping">how to keep kids warm camping</Link>{' '}
           covers the full system, and{' '}

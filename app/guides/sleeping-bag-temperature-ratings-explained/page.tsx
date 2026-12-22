@@ -197,7 +197,7 @@ export default function Page() {
             body fuel and heat to hold on to.
           </li>
           <li>
-            <strong>Use warm water bottles and hand warmers.</strong> A sealed bottle of warm water
+            <strong>Use a warm water bottle.</strong> A sealed bottle of warm water
             at the feet works well on cold nights. See{' '}
             <Link href="/guides/how-to-keep-kids-warm-camping">how to keep kids warm camping</Link>
             .

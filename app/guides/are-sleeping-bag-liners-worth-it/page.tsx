@@ -221,10 +221,10 @@ export default function Page() {
             bag hood, or wear a warm hat.
           </li>
           <li>
-            <strong>Add a hand warmer at the feet.</strong> A{' '}
+            <strong>Leave hand warmers out.</strong> A{' '}
             <AmazonLink productId="hothands-hand-warmers-bulk" pageSlug="are-sleeping-bag-liners-worth-it" />{' '}
-            packet in the footbox, outside the liner and never against bare skin, warms cold feet
-            on the coldest nights.
+            packet is for cold hands before bed. The package warnings say not to use one while
+            sleeping, because it can cause a burn you do not notice.
           </li>
           <li>
             <strong>Air it out every morning.</strong> Turn the liner inside out and let it dry in

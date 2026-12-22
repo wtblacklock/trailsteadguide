@@ -258,7 +258,8 @@ export default function Page() {
           <AmazonLink productId="hothands-hand-warmers-bulk" pageSlug="camping-in-the-snow-with-kids">
             hand warmers
           </AmazonLink>{' '}
-          in the day pack for cold fingers and for the sleeping bag footbox.
+          in the day pack for cold fingers, and collect them before bed. They are not made to be slept
+          with.
         </p>
 
         <h2>Water, food, and fire in the snow</h2>

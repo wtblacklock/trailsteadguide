@@ -231,9 +231,10 @@ export default function Page() {
             to sleep hungry runs cold no matter how good the gear is.
           </li>
           <li>
-            <strong>Hand warmers for the margin.</strong> An air-activated warmer such as{' '}
+            <strong>Hand warmers before bed, not in it.</strong> An air-activated warmer such as{' '}
             <AmazonLink productId="hothands-hand-warmers-bulk" pageSlug="tent-heater-safety" />{' '}
-            tucked into the foot of a bag inside a sock, never against bare skin.
+            is good for cold hands in the evening. Take it out before anyone sleeps: the package
+            warnings say not to use one while sleeping, because of burns.
           </li>
         </ol>
         <p>

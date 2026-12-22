@@ -58,7 +58,7 @@ export default function Page() {
           },
           {
             q: 'Is it safe to use a heater in a tent to stay warm?',
-            a: 'Never run a fuel-burning heater, stove, or charcoal in a tent, because carbon monoxide can kill sleeping people without warning. A powered electric heater at an electric site is a different case, and still needs a tip-over shutoff and a safe cord. Passive heat is safer: a hot water bottle, hand warmers, and extra insulation under you.',
+            a: 'Never run a fuel-burning heater, stove, or charcoal in a tent, because carbon monoxide can kill sleeping people without warning. A powered electric heater at an electric site is a different case, and still needs a tip-over shutoff and a safe cord. Passive heat is safer: a hot water bottle, dry layers, and extra insulation under you.',
           },
         ])}
       />
@@ -82,7 +82,7 @@ export default function Page() {
       >
         <QuickAnswer
           tldr="Insulate from the ground first, sleep in dry layers, add a hot bottle at your feet, and go to bed warm and fed. Never run a fuel-burning heater in the tent."
-          summary="Staying warm in a tent comes down to a short list, in order of impact. First, the pad: the ground pulls heat out through your back, and a sleeping bag cannot insulate where your weight crushes it, so a pad with an R-value of 4 or more for freezing nights matters more than a warmer bag. Second, the bag and a liner rated for the forecast low. Third, dry clothes only: a clean base layer, dry socks, and a hat, never the sweaty clothes from the day. Fourth, a leakproof bottle of hot water in a sock near your feet, plus hand warmers. Fifth, the routine: eat something, use the bathroom, and warm up with a few jumping jacks before you climb in. Keep the tent vents cracked to limit condensation. Never use a propane, charcoal, or fuel heater inside a tent because of carbon monoxide."
+          summary="Staying warm in a tent comes down to a short list, in order of impact. First, the pad: the ground pulls heat out through your back, and a sleeping bag cannot insulate where your weight crushes it, so a pad with an R-value of 4 or more for freezing nights matters more than a warmer bag. Second, the bag and a liner rated for the forecast low. Third, dry clothes only: a clean base layer, dry socks, and a hat, never the sweaty clothes from the day. Fourth, a leakproof bottle of hot water in a sock near your feet. Fifth, the routine: eat something, use the bathroom, and warm up with a few jumping jacks before you climb in. Keep the tent vents cracked to limit condensation. Never use a propane, charcoal, or fuel heater inside a tent because of carbon monoxide."
         />
 
         <h2>Start under you, not on top of you</h2>
@@ -131,7 +131,7 @@ export default function Page() {
           <Link href="/guides/how-to-dress-kids-for-cold-weather-camping">how to dress kids for cold-weather camping</Link>.
         </p>
 
-        <h2>Add a hot bottle and hand warmers</h2>
+        <h2>Add a hot bottle, and leave hand warmers out</h2>
         <p>
           A leakproof bottle of hot water, in a sock, in the bag by your feet is the best trick
           there is. It stays warm for hours, and in the morning you still have unfrozen water, as
@@ -143,9 +143,8 @@ export default function Page() {
         </p>
         <p>
           Air-activated warmers like{' '}
-          <AmazonLink productId="hothands-hand-warmers-bulk">HotHands</AmazonLink> give you a second
-          source. Tuck them inside your socks&apos; outer layer or in the bag, never directly against
-          bare skin, and never next to a sleeping toddler.
+          <AmazonLink productId="hothands-hand-warmers-bulk">HotHands</AmazonLink> are
+          for cold hands before bed. Take them out before you sleep. The package warnings say not to use them while sleeping, because they can cause burns you do not notice.
         </p>
 
         <h2>The hour before bed</h2>
@@ -204,7 +203,7 @@ export default function Page() {
         <h3>Is it safe to use a heater in a tent to stay warm?</h3>
         <p>
           Never run a fuel-burning heater in a tent because of carbon monoxide. Use passive heat: a
-          hot water bottle, hand warmers, and extra insulation under you.
+          hot water bottle, dry layers, and extra insulation under you.
         </p>
       </GuidePage>
       <GuideGearShelf
