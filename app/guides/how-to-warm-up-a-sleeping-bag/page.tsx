@@ -49,11 +49,11 @@ export default function Page() {
           },
           {
             q: 'Is it safe to put a hot water bottle in a sleeping bag?',
-            a: 'Yes, with care. Use a hard-sided, leakproof bottle made for hot liquids, fill it with hot water rather than boiling water, tighten the lid, and turn it upside down over the ground to check for drips. Wrap it in a sock or a fleece so it never sits against bare skin. For children, an adult fills and checks the bottle, and for young kids the safer move is to warm the bag with it and take it out before the child gets in.',
+            a: 'Yes, to warm the bag before you get in. Use a hard-sided, leakproof bottle made for hot liquids, fill it with hot water rather than boiling water, tighten the lid, and turn it upside down over the ground to check for drips. Wrap it in a sock or a fleece, leave it in the empty bag for 15 to 20 minutes, then take it out before you sleep. For children, an adult fills and checks the bottle and removes it before the child climbs in. Never give a hot water bottle to a baby or young child.',
           },
           {
             q: 'Do sleeping bag liners actually make you warmer?',
-            a: 'Yes, though how much depends on the liner. A thin silk or cotton liner mostly keeps the bag clean and adds a little warmth. A thermal fleece-style liner adds noticeably more, which makes it a cheap way to stretch a bag you already own into a colder night. A liner will not rescue a summer bag on a freezing night, and it does nothing for the cold coming up from the ground, which a warm sleeping pad has to solve.',
+            a: 'Yes, though how much depends on the liner. REI puts the range at roughly 5 to 15 degrees of added warmth. A thin silk or cotton liner sits at the low end and mostly keeps the bag clean, while a thermal fleece-style liner adds more, which makes it a cheap way to stretch a bag you already own into a colder night. A liner will not rescue a summer bag on a freezing night, and it does nothing for the cold coming up from the ground, which a warm sleeping pad has to solve.',
           },
           {
             q: 'How do I keep my child warm in a sleeping bag overnight?',
@@ -77,11 +77,11 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'An orange sleeping bag spread across a bed inside a camper, with a pillow and an open book on top',
         }}
-        dateModified="2026-11-16"
+        dateModified="2026-12-22"
       >
         <QuickAnswer
           tldr="Loft the bag hours early, pre-warm it with a wrapped hot water bottle, go to bed fed, empty, and in dry layers, and keep the bag dry."
-          summary="A sleeping bag does not create heat. It holds in the heat your body makes, so a cold bag only gets warm when something warm goes in first. Take the bag out of its stuff sack in the afternoon so the insulation has hours to loft, and keep it in the tent rather than a cold car trunk. About 20 minutes before bed, slide a hard-sided bottle of hot, not boiling, water wrapped in a sock into the footbox. Then get yourself warm: eat a snack with some fat and protein, use the bathroom right before bed, and change into dry base layers, dry socks, and a hat. A thermal liner adds warmth to a bag you already own, and an insulated pad stops the ground from pulling heat away. For kids, an adult handles the hot water bottle and takes it out for young children once the bag is warm."
+          summary="A sleeping bag does not create heat. It holds in the heat your body makes, so a cold bag only gets warm when something warm goes in first. Take the bag out of its stuff sack in the afternoon so the insulation has hours to loft, and keep it in the tent rather than a cold car trunk. About 20 minutes before bed, slide a hard-sided bottle of hot, not boiling, water wrapped in a sock into the footbox, and take it out before you sleep. Then get yourself warm: eat a snack with some fat and protein, use the bathroom right before bed, and change into dry base layers, dry socks, and a hat. A thermal liner adds warmth to a bag you already own, and an insulated pad stops the ground from pulling heat away. For kids, an adult handles the bottle and always takes it out before the child gets in."
         />
 
         <h2>Why a sleeping bag feels cold at bedtime</h2>
@@ -131,7 +131,7 @@ export default function Page() {
 
         <h2>The hot water bottle trick, done safely</h2>
         <p>
-          This is the single most effective way to warm a bag before getting in, and it is also
+          This is the quickest way to take the chill off a bag before getting in, and it is also
           the one that can go wrong if you rush it. Do it the careful way every time.
         </p>
         <ol>
@@ -156,16 +156,20 @@ export default function Page() {
             touches bare skin.
           </li>
           <li>
-            <strong>Put it in early.</strong> About 15 to 20 minutes before bed, set it in the
-            footbox or the middle of the bag and zip the bag closed.
+            <strong>Put it in early, then take it out.</strong> About 15 to 20 minutes before bed,
+            set it in the footbox or the middle of the bag and zip the bag closed. Pull it out when
+            you climb in.
           </li>
         </ol>
         <p>
-          For adults, the bottle can stay in all night between the thighs or at the feet. For
-          kids, an adult always fills and checks it. With younger children, use the bottle to warm
-          the bag, then take it out before the child climbs in, so nobody wakes up pressed against
-          a hot bottle or a loose lid. Never put a hot water bottle in with a baby. A
-          vacuum-insulated bottle like the{' '}
+          Taking it out matters for adults too. Some campers sleep with the bottle at their feet, but
+          home-safety agencies advise removing it before sleep, because skin can burn slowly against
+          something that only feels warm, and a lid can work loose. For kids, an adult always fills
+          and checks the bottle and removes it before the child climbs in. Never give a hot water
+          bottle to a baby or young child.
+        </p>
+        <p>
+          A vacuum-insulated bottle like the{' '}
           <AmazonLink productId="thermos-stainless-king-40oz" pageSlug="how-to-warm-up-a-sleeping-bag" />{' '}
           is still useful here: fill it at dinner and you have hot water ready for the bag and for
           cocoa without relighting the stove.
@@ -175,15 +179,15 @@ export default function Page() {
           <AmazonLink productId="hothands-hand-warmers-bulk" pageSlug="how-to-warm-up-a-sleeping-bag">
             HotHands
           </AmazonLink>{' '}
-          can pre-warm a footbox too. Follow the package directions and keep them out of direct
-          contact with skin, since they can burn when pressed against the body for a long time. For
-          young kids, use them to warm the bag and then take them out.
+          are for cold hands around the fire, not for bed. The package warnings say not to use them
+          while sleeping or to lie on them, because they can cause burns you do not notice. Count
+          them, and get them out of pockets and gloves, before anyone zips in.
         </p>
 
         <h2>Get yourself warm before you get in</h2>
         <p>
           Your body is the real heater, and a sleeping bag can only hold the heat you bring to it.
-          The routine below takes ten minutes and works better than any gear upgrade.
+          The routine below takes ten minutes and costs nothing.
         </p>
         <ul>
           <li>
@@ -231,14 +235,16 @@ export default function Page() {
 
         <h2>Add a liner, and fix what is under you</h2>
         <p>
-          A liner is the cheapest way to make a bag you already own warmer. A thin silk or cotton
-          liner mostly keeps the bag clean, while a thermal liner such as the{' '}
+          A liner is a low-cost way to make a bag you already own warmer. REI puts the gain at about 5
+          to 15 degrees. A thin silk or cotton liner mostly keeps the bag clean, while a thermal
+          liner such as the{' '}
           <AmazonLink
             productId="sea-to-summit-reactor-extreme-liner"
             pageSlug="how-to-warm-up-a-sleeping-bag"
           />{' '}
-          adds real warmth for a few cold nights a year. A liner also washes far more easily than
-          the bag itself, which matters with kids.
+          adds real warmth for a few cold nights a year. We compare the types in{' '}
+          <Link href="/guides/are-sleeping-bag-liners-worth-it">are sleeping bag liners worth it</Link>.
+          A liner also washes far more easily than the bag itself, which matters with kids.
         </p>
         <p>
           The other half of a warm bag is the ground. The insulation under your body is crushed
@@ -254,8 +260,9 @@ export default function Page() {
         <h2>Keep the bag warm and dry until morning</h2>
         <ul>
           <li>
-            <strong>Cinch the hood and draft collar.</strong> Much of the heat a bag loses escapes
-            around the shoulders and face. Snug the drawcords so only your nose and mouth are out.
+            <strong>Cinch the hood and draft collar.</strong> Warm air slips out around the shoulders
+            and face. Snug the drawcords so only your nose and mouth are out. Kids should only use a
+            hood they can loosen by themselves.
           </li>
           <li>
             <strong>Vent the tent.</strong> A sealed tent collects condensation that drips onto the
@@ -300,8 +307,8 @@ export default function Page() {
             picks cover temperature ratings by age.
           </li>
           <li>
-            <strong>Warm bag, then kid.</strong> Pre-warm their bag first, take out the bottle or
-            warmer, and tuck them in right after their bathroom trip.
+            <strong>Warm bag, then kid.</strong> Pre-warm their bag first, take out the bottle,
+            and tuck them in right after their bathroom trip.
           </li>
           <li>
             <strong>Check before you sleep.</strong> Feel the back of the neck. Cool and dry means
@@ -323,13 +330,14 @@ export default function Page() {
         </p>
         <h3>Is it safe to put a hot water bottle in a sleeping bag?</h3>
         <p>
-          Yes, with a leakproof bottle made for hot liquids, hot rather than boiling water, a tested
-          lid, and a sock wrapped around it. For young kids, warm the bag and take the bottle out
-          before they get in.
+          Yes, to pre-warm the empty bag. Use a leakproof bottle made for hot liquids, hot rather than
+          boiling water, a tested lid, and a sock wrapped around it. Take it out before anyone goes to
+          sleep, and never leave one with a baby or young child.
         </p>
         <h3>Do sleeping bag liners actually make you warmer?</h3>
         <p>
-          Yes. Thermal liners add noticeable warmth and thin liners add a little. A liner will not
+          Yes, by roughly 5 to 15 degrees according to REI. Thermal liners add the most and thin
+          liners the least. A liner will not
           fix a summer bag on a freezing night or a cold sleeping pad.
         </p>
         <h3>How do I keep my child warm in a sleeping bag overnight?</h3>

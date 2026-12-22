@@ -425,7 +425,7 @@ export const GUIDES: Guide[] = [
     title: 'The Best Kids Sleeping Bags for Camping (2026)',
     description: 'Five kid-sized bags by age and season, plus the temperature rating your child actually needs.',
     eyebrow: 'Gear guide',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'family-camping-gear-list', 'sleeping-bag-temperature-ratings-explained'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'family-camping-gear-list', 'sleeping-bag-temperature-ratings-explained', 'how-to-warm-up-a-sleeping-bag'],
   },
   {
     slug: 'how-to-set-up-a-tent',
@@ -941,7 +941,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in 30 and 40 Degree Weather',
     metaDescription:
       'Camping in 40 degree weather or a night in the 30s: the sleeping bag and pad you need, what to wear to bed, and when a cold snap means it is time to leave.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids', 'how-to-warm-up-a-sleeping-bag'],
   },
   {
     slug: 'gifts-for-campers',
@@ -1482,5 +1482,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Winter hiking with kids: how to layer them, plan around short days, add traction on ice, pack snacks and warm drinks, and set a turnaround time.',
     relatedGuides: ['hiking-with-kids-from-camp', 'how-to-keep-kids-warm-camping', 'winter-camping-for-beginners'],
+  },
+  {
+    slug: 'how-to-warm-up-a-sleeping-bag',
+    category: 'seasonal',
+    title: 'How to Warm Up a Sleeping Bag',
+    description: 'Loft it early, a safe hot water bottle, eat and pee before bed, dry layers, liners, and keeping kids warm in their bags overnight.',
+    eyebrow: 'Cold nights',
+    shortLabel: 'Warm sleeping bag',
+    metaTitle: 'How to Warm Up a Sleeping Bag Fast',
+    metaDescription:
+      'How to warm up a sleeping bag on a cold night: loft it early, a safe hot water bottle, eat and pee before bed, dry layers, a liner, and tips for kids.',
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'camping-in-40-degree-weather', 'sleeping-pad-r-value-explained'],
   },
 ]
