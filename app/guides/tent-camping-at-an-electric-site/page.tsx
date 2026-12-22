@@ -272,12 +272,13 @@ export default function Page() {
           every person, such as the{' '}
           <AmazonLink productId="mondoking-3d-pad" pageSlug="tent-camping-at-an-electric-site" />,
           matters more than anything you plug in. A bag rated below the forecast low, dry base
-          layers, a hat, and a snack before bed do the rest. Air-activated{' '}
+          layers, a hat, and a snack before bed do the rest. Save air-activated{' '}
           <AmazonLink
             productId="hothands-hand-warmers-bulk"
             pageSlug="tent-camping-at-an-electric-site"
           />{' '}
-          tucked into a sock at the foot of a bag are the no-power version of the electric blanket.{' '}
+          for cold hands around camp, and take them out before bed, since the package warnings say not to
+          use them while sleeping.{' '}
           <Link href="/guides/how-to-keep-kids-warm-camping">How to keep kids warm camping</Link>{' '}
           covers that full ground-up system, and{' '}
           <Link href="/guides/camping-in-40-degree-weather">camping in 40-degree weather</Link>{' '}

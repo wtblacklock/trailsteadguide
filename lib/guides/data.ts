@@ -425,7 +425,7 @@ export const GUIDES: Guide[] = [
     title: 'The Best Kids Sleeping Bags for Camping (2026)',
     description: 'Five kid-sized bags by age and season, plus the temperature rating your child actually needs.',
     eyebrow: 'Gear guide',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'family-camping-gear-list', 'sleeping-bag-temperature-ratings-explained'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'family-camping-gear-list', 'sleeping-bag-temperature-ratings-explained', 'how-to-warm-up-a-sleeping-bag'],
   },
   {
     slug: 'how-to-set-up-a-tent',
@@ -941,7 +941,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in 30 and 40 Degree Weather',
     metaDescription:
       'Camping in 40 degree weather or a night in the 30s: the sleeping bag and pad you need, what to wear to bed, and when a cold snap means it is time to leave.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'sleeping-pad-r-value-explained', 'how-to-keep-batteries-warm-camping', 'camping-in-the-snow-with-kids', 'how-to-warm-up-a-sleeping-bag'],
   },
   {
     slug: 'gifts-for-campers',
@@ -1169,7 +1169,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Hiking With Kids From Camp',
     metaDescription:
       'Hiking with kids from camp: picking a trail for their age and pace, the day-pack essentials, reading trail markers, and what to do if someone gets lost.',
-    relatedGuides: ['how-to-choose-a-family-campsite', 'camping-first-aid-kit-for-families', 'fishing-with-kids-at-camp', 'first-day-hikes-with-kids'],
+    relatedGuides: ['how-to-choose-a-family-campsite', 'camping-first-aid-kit-for-families', 'winter-hiking-with-kids', 'first-day-hikes-with-kids'],
   },
   {
     slug: 'state-park-cabin-camping-with-kids',
@@ -1470,5 +1470,29 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to insulate a tent for winter: start with the floor, add closed-cell foam and blankets, block the wind, and keep vents open so condensation stays low.',
     relatedGuides: ['sleeping-pad-r-value-explained', 'how-to-prevent-tent-condensation', 'tent-heater-safety'],
+  },
+  {
+    slug: 'winter-hiking-with-kids',
+    category: 'seasonal',
+    title: 'Winter Hiking With Kids',
+    description: 'Layering kids for the cold, planning around short days, traction on ice, snacks and warm drinks, and a turnaround time you keep.',
+    eyebrow: 'Winter',
+    shortLabel: 'Winter hiking',
+    metaTitle: 'Winter Hiking With Kids: Safe and Fun',
+    metaDescription:
+      'Winter hiking with kids: how to layer them, plan around short days, add traction on ice, pack snacks and warm drinks, and set a turnaround time.',
+    relatedGuides: ['hiking-with-kids-from-camp', 'how-to-keep-kids-warm-camping', 'winter-camping-for-beginners'],
+  },
+  {
+    slug: 'how-to-warm-up-a-sleeping-bag',
+    category: 'seasonal',
+    title: 'How to Warm Up a Sleeping Bag',
+    description: 'Loft it early, a safe hot water bottle, eat and pee before bed, dry layers, liners, and keeping kids warm in their bags overnight.',
+    eyebrow: 'Cold nights',
+    shortLabel: 'Warm sleeping bag',
+    metaTitle: 'How to Warm Up a Sleeping Bag Fast',
+    metaDescription:
+      'How to warm up a sleeping bag on a cold night: loft it early, a safe hot water bottle, eat and pee before bed, dry layers, a liner, and tips for kids.',
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'camping-in-40-degree-weather', 'sleeping-pad-r-value-explained'],
   },
 ]

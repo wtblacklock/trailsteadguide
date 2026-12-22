@@ -7,6 +7,7 @@ export type GuideDates = { datePublished: string; dateModified: string }
 
 export const GUIDE_DATES: Record<string, GuideDates> = {
   'how-to-insulate-a-tent-for-winter': { datePublished: '2026-12-20', dateModified: '2026-12-20' },
+  'how-to-warm-up-a-sleeping-bag': { datePublished: '2026-12-22', dateModified: '2026-12-22' },
   'how-to-waterproof-a-tent': { datePublished: '2026-12-07', dateModified: '2026-12-07' },
   'backyard-camping-with-kids': { datePublished: '2026-05-04', dateModified: '2026-10-06' },
   'bee-and-wasp-stings-in-kids': { datePublished: '2026-12-16', dateModified: '2026-12-16' },
@@ -146,4 +147,5 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'mlk-day-weekend-camping': { datePublished: '2026-12-17', dateModified: '2026-12-17' },
   'mosquito-safety-at-camp-with-kids': { datePublished: '2026-12-02', dateModified: '2026-12-02' },
   'new-years-eve-camping-with-kids': { datePublished: '2026-12-12', dateModified: '2026-12-12' },
+  'winter-hiking-with-kids': { datePublished: '2026-12-21', dateModified: '2026-12-21' },
 }

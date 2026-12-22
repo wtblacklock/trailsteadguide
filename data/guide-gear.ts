@@ -1710,4 +1710,19 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
   ],
+  'winter-hiking-with-kids': [
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'KID_GEAR', productId: 'thermos-funtainer-food-jar' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'quietwear-youth-blaze-vest' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
+  'how-to-warm-up-a-sleeping-bag': [
+    { slot: 'SLEEP_BAG', productId: 'sea-to-summit-reactor-extreme-liner' },
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+    { slot: 'KID_GEAR', productId: 'teton-junior-20' },
+  ],
 }
