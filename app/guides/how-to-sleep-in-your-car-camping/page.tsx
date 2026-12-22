@@ -54,7 +54,7 @@ export default function Page() {
           },
           {
             q: 'How do you stay warm sleeping in a car in cold weather?',
-            a: 'Treat the car exactly like a tent with metal walls: the warmth comes from what is under and around each person, not from the car. Put an insulated pad under every sleeper, because the cargo floor and seats pull heat away just like cold ground. Use a sleeping bag rated below the forecast low, wear a dry hat and socks, and tuck an air-activated hand warmer in a sock at the foot of a kid bag. A car cools to near the outside temperature within an hour or two of the engine going off.',
+            a: 'Treat the car exactly like a tent with metal walls: the warmth comes from what is under and around each person, not from the car. Put an insulated pad under every sleeper, because the cargo floor and seats pull heat away just like cold ground. Use a sleeping bag rated below the forecast low, and wear a dry hat and socks. A car cools to near the outside temperature within an hour or two of the engine going off.',
           },
           {
             q: 'Can you sleep in your car at a campground?',
@@ -233,10 +233,10 @@ export default function Page() {
             are warm in the morning.
           </li>
           <li>
-            <strong>A hand warmer at the feet.</strong> Air-activated{' '}
+            <strong>Hand warmers until bedtime.</strong> Air-activated{' '}
             <AmazonLink productId="hothands-hand-warmers-bulk" pageSlug="how-to-sleep-in-your-car-camping" />{' '}
-            tucked into a sock at the foot of a kid&apos;s bag work well, never directly against
-            skin.
+            help cold hands in the evening. Take them out before anyone sleeps: the package warnings
+            say not to use them while sleeping.
           </li>
           <li>
             <strong>Keep the windows cracked anyway.</strong> A damp bag loses warmth fast. The
@@ -297,7 +297,7 @@ export default function Page() {
         <h3>How do you stay warm sleeping in a car in cold weather?</h3>
         <p>
           The same way you do in a tent: an insulated pad under every sleeper, a bag rated below
-          the forecast low, dry sleep clothes and a hat, and a hand warmer in a sock at the feet.
+          the forecast low, and dry sleep clothes with a hat.
         </p>
         <h3>Can you sleep in your car at a campground?</h3>
         <p>

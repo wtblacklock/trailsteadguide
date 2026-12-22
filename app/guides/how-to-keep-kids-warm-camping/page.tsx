@@ -60,7 +60,7 @@ export default function Page() {
           },
           {
             q: 'What do I do if my child wakes up cold in the middle of the night?',
-            a: 'Work the sequence in order: check for damp clothing first and change them into anything dry, add a hat, then add insulation underneath them rather than piling more blankets on top. A quick warm drink and a small snack help, since digesting food genuinely produces heat, and a kid who went to bed hungry runs cold. An air-activated hand warmer tucked into the foot of the bag (never against bare skin) works well. If a child is shivering hard and cannot warm up in about 20 minutes, move them to a heated car or building.',
+            a: 'Work the sequence in order: check for damp clothing first and change them into anything dry, add a hat, then add insulation underneath them rather than piling more blankets on top. A quick warm drink and a small snack help, since digesting food genuinely produces heat, and a kid who went to bed hungry runs cold. Skip air-activated hand warmers in the bag, since the package warnings say not to use them while sleeping. If a child is shivering hard and cannot warm up in about 20 minutes, move them to a heated car or building.',
           },
         ])}
       />
@@ -247,13 +247,13 @@ export default function Page() {
             <strong>Food and a warm drink.</strong> Small, quick, and it genuinely works.
           </li>
           <li>
-            <strong>Hand warmers.</strong> An air-activated warmer like{' '}
+            <strong>No hand warmers in the bag.</strong> Air-activated warmers like{' '}
             <AmazonLink
               productId="hothands-hand-warmers-bulk"
               pageSlug="how-to-keep-kids-warm-camping"
             />{' '}
-            tucked into the foot of the bag inside a sock. Never place one against bare skin,
-            where it can cause a low-temperature burn over a long night.
+            are for cold hands while a child is awake. The package warnings say not to use them while
+            sleeping, because they can cause a low-temperature burn over a long night.
           </li>
           <li>
             <strong>Share body heat.</strong> Zipping two bags together or moving a small child
@@ -312,8 +312,7 @@ export default function Page() {
         </p>
         <h3>What do I do if my child wakes up cold in the middle of the night?</h3>
         <p>
-          Dry clothes, hat, insulation underneath, food and a warm drink, then hand warmers in a
-          sock. If hard shivering does not stop in about 20 minutes, move them to a heated car or
+          Dry clothes, hat, insulation underneath, then food and a warm drink. If hard shivering does not stop in about 20 minutes, move them to a heated car or
           building.
         </p>
       </GuidePage>

@@ -168,7 +168,7 @@ export default function Page() {
         <li>Headlamp per person, with fresh batteries; cold drains old batteries fast.</li>
         <li>Bright lantern for the picnic table; dinner by 5pm is cooked in the dark.</li>
         <li>Tarp and rope as a wind break on exposed sites - far more useful in fall than a canopy.</li>
-        <li>Hand warmers - a $10 box covers chilly mornings and cold-foot tent nights.</li>
+        <li>Hand warmers - a $10 box covers chilly mornings and evenings. Take them out before bed.</li>
         <li>Bear box, food locker, or locked trunk for all food and scented items. Bears are eating 20+ hours a day in the fall and they remember campgrounds.</li>
         <li>First aid kit; cold weather hides minor injuries - a stubbed toe goes unnoticed until you take the boot off.</li>
         <li>NOAA radio or weather app - fronts move fast in October and November.</li>
