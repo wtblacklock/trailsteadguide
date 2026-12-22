@@ -90,4 +90,6 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'snowshoeing-with-kids': ['animal-track-id-card', 'leave-no-trace-quick-reference'],
   'spring-camping-gear-check': ['backyard-test-checklist'],
   'propane-fire-pit-vs-wood-campfire-camping': ['fire-starting-checklist'],
+  'winter-hiking-with-kids': ['nature-scavenger-hunt-card', 'camp-first-aid-quick-reference'],
+  'how-to-warm-up-a-sleeping-bag': ['camp-first-aid-quick-reference'],
 }
