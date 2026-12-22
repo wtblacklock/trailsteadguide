@@ -1,0 +1,146 @@
+{
+  "last_scheduled_date": "2027-01-18",
+  "boards": [
+    "Camp Meals & Snacks",
+    "Camping Gear Guides",
+    "Camping Skills",
+    "Campsite Reservations & Trip Planning",
+    "Family Camping for Beginners",
+    "Gift Ideas for Campers"
+  ],
+  "ab_test": {
+    "variants": [
+      "v3a",
+      "v3c"
+    ],
+    "status": "running"
+  },
+  "batches": [
+    {
+      "name": "batch1",
+      "start": "2026-10-08",
+      "end": "2026-10-14",
+      "pins": 7,
+      "status": "posted"
+    },
+    {
+      "name": "batch3",
+      "start": "2026-10-27",
+      "end": "2026-11-02",
+      "pins": 7,
+      "status": "posted"
+    },
+    {
+      "name": "batch4",
+      "start": "2026-11-03",
+      "end": "2026-11-12",
+      "pins": 10,
+      "status": "built",
+      "note": "Posted status unknown."
+    },
+    {
+      "name": "batch5",
+      "start": "2026-11-17",
+      "end": "2026-11-23",
+      "pins": 7,
+      "status": "posted",
+      "posted_via": "catchup-2026-12",
+      "note": "Do not upload this CSV. In-season pins went out re-dated in the catch-up file."
+    },
+    {
+      "name": "batch6",
+      "start": "2026-11-24",
+      "end": "2026-11-30",
+      "pins": 7,
+      "status": "posted",
+      "posted_via": "catchup-2026-12",
+      "note": "Do not upload this CSV. In-season pins went out re-dated in the catch-up file."
+    },
+    {
+      "name": "batch7",
+      "start": "2026-12-03",
+      "end": "2026-12-09",
+      "pins": 7,
+      "status": "posted",
+      "posted_via": "catchup-2026-12",
+      "note": "Do not upload this CSV. In-season pins went out re-dated in the catch-up file."
+    },
+    {
+      "name": "batch8",
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "pins": 7,
+      "status": "posted",
+      "posted_via": "catchup-2026-12",
+      "note": "Do not upload this CSV. In-season pins went out re-dated in the catch-up file."
+    },
+    {
+      "name": "batch9",
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "pins": 7,
+      "status": "posted",
+      "posted_via": "catchup-2026-12",
+      "note": "Do not upload this CSV. In-season pins went out re-dated in the catch-up file."
+    },
+    {
+      "name": "catchup-2026-12",
+      "start": "2026-12-21",
+      "end": "2027-01-18",
+      "pins": 29,
+      "status": "posted",
+      "posted_on": "2026-12-19",
+      "note": "Uploaded once. Do not upload again."
+    }
+  ],
+  "pinned_urls": [
+    "https://www.trailsteadguide.com/compare/best-beginner-cooler",
+    "https://www.trailsteadguide.com/guides/best-camping-gifts-for-families",
+    "https://www.trailsteadguide.com/guides/best-camping-sleeping-bag-for-kids",
+    "https://www.trailsteadguide.com/guides/best-family-tent-for-beginners",
+    "https://www.trailsteadguide.com/guides/best-tent-for-hot-weather",
+    "https://www.trailsteadguide.com/guides/best-tent-for-rainy-camping",
+    "https://www.trailsteadguide.com/guides/camp-stove-fuel-in-cold-weather",
+    "https://www.trailsteadguide.com/guides/camping-gifts-for-kids",
+    "https://www.trailsteadguide.com/guides/camping-gifts-under-50",
+    "https://www.trailsteadguide.com/guides/camping-in-40-degree-weather",
+    "https://www.trailsteadguide.com/guides/camping-stocking-stuffers",
+    "https://www.trailsteadguide.com/guides/cold-weather-camping-meals",
+    "https://www.trailsteadguide.com/guides/fall-camping-for-beginners",
+    "https://www.trailsteadguide.com/guides/family-camping-on-a-budget",
+    "https://www.trailsteadguide.com/guides/first-day-hikes-with-kids",
+    "https://www.trailsteadguide.com/guides/gifts-for-campers",
+    "https://www.trailsteadguide.com/guides/gifts-for-new-campers",
+    "https://www.trailsteadguide.com/guides/halloween-camping-with-kids",
+    "https://www.trailsteadguide.com/guides/how-to-break-camp",
+    "https://www.trailsteadguide.com/guides/how-to-keep-feet-warm-camping",
+    "https://www.trailsteadguide.com/guides/how-to-keep-kids-warm-camping",
+    "https://www.trailsteadguide.com/guides/how-to-plan-a-camping-trip",
+    "https://www.trailsteadguide.com/guides/how-to-stay-warm-in-a-tent-at-night",
+    "https://www.trailsteadguide.com/guides/how-to-store-camping-gear",
+    "https://www.trailsteadguide.com/guides/how-to-wash-a-sleeping-bag",
+    "https://www.trailsteadguide.com/guides/how-to-waterproof-a-tent",
+    "https://www.trailsteadguide.com/guides/national-forest-christmas-tree-permit",
+    "https://www.trailsteadguide.com/guides/nighttime-bathroom-trips-camping-with-kids",
+    "https://www.trailsteadguide.com/guides/no-cook-camping-meals-kids",
+    "https://www.trailsteadguide.com/guides/presidents-day-weekend-camping",
+    "https://www.trailsteadguide.com/guides/recreation-gov-reservation-strategy",
+    "https://www.trailsteadguide.com/guides/setting-up-camp-in-the-dark",
+    "https://www.trailsteadguide.com/guides/sleeping-bag-temperature-ratings-explained",
+    "https://www.trailsteadguide.com/guides/sleeping-pad-r-value-explained",
+    "https://www.trailsteadguide.com/guides/thanksgiving-camping-with-kids",
+    "https://www.trailsteadguide.com/guides/warm-winter-camping-destinations",
+    "https://www.trailsteadguide.com/guides/weekend-camping-packing-list",
+    "https://www.trailsteadguide.com/guides/when-do-campgrounds-close",
+    "https://www.trailsteadguide.com/guides/winter-break-camping-with-kids",
+    "https://www.trailsteadguide.com/guides/winter-camping-for-beginners",
+    "https://www.trailsteadguide.com/guides/winter-camping-with-dogs"
+  ],
+  "built_but_never_posted_urls": [
+    "https://www.trailsteadguide.com/guides/camping-gifts-under-50",
+    "https://www.trailsteadguide.com/guides/camping-stocking-stuffers",
+    "https://www.trailsteadguide.com/guides/gifts-for-campers",
+    "https://www.trailsteadguide.com/guides/national-forest-christmas-tree-permit",
+    "https://www.trailsteadguide.com/guides/thanksgiving-camping-with-kids"
+  ]
+}
