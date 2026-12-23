@@ -1725,4 +1725,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
     { slot: 'KID_GEAR', productId: 'teton-junior-20' },
   ],
+  'how-to-use-a-propane-camp-stove': [
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'STOVE', productId: 'gas-one-gs-3400p' },
+    { slot: 'STOVE', productId: 'dozyant-propane-adapter-hose-5ft' },
+    { slot: 'COOKWARE', productId: 'lodge-cast-iron-skillet' },
+    { slot: 'COOKWARE', productId: 'gsi-glacier-stainless-camper' },
+    { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
+  ],
 }

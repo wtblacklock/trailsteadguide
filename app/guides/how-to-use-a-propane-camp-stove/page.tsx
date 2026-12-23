@@ -15,7 +15,7 @@ const META_TITLE = 'How to Use a Propane Camp Stove'
 const DESCRIPTION =
   'How to use a propane camp stove: first-time setup and leak check, lighting it safely, getting a real simmer, beating the wind, and storing the cylinders.'
 const HERO_IMAGE =
-  'https://images.unsplash.com/photo-1792513688573-d6c4ab91be76?w=1400&auto=format&fit=crop&q=80'
+  'https://images.unsplash.com/photo-1665005499765-45bab6b1dddb?rect=62,1339,2721,1530&w=1400&auto=format&fit=crop&q=80'
 
 export const metadata = pageMetadata({
   title: META_TITLE,
@@ -57,7 +57,7 @@ export default function Page() {
           },
           {
             q: 'How long does a 1 pound propane cylinder last on a camp stove?',
-            a: 'It depends on the stove, the burner setting, the wind, and the temperature, so check your stove\'s manual for its run time. In practice, a family cooking breakfast and dinner on a two-burner stove often goes through about one cylinder per day or two. Cold and wind increase fuel use, so bring at least one spare, or use an adapter hose to run the stove from a refillable 20-pound tank.',
+            a: 'It depends on the stove, the burner setting, the wind, and the temperature, so check your stove\'s manual for its run time. As a benchmark, Coleman says its 20,000 BTU Classic two-burner runs up to 1 hour on one cylinder with both burners on high. Lower flames last longer, and higher-output stoves empty a cylinder faster. Wind and cold also cost you fuel, so bring at least one spare.',
           },
         ])}
       />
@@ -72,16 +72,16 @@ export default function Page() {
         slug="how-to-use-a-propane-camp-stove"
         eyebrow="How-to"
         title="How to Use a Propane Camp Stove"
-        lede="A propane camp stove is the most useful piece of kitchen gear at a family campsite. Ten minutes of practice in the driveway turns it from a mystery box into the thing that makes every meal easy."
+        lede="A propane camp stove is the most useful piece of kitchen gear at a family campsite. If one turned up under the tree this year, ten minutes of practice in the driveway turns it from a mystery box into the thing that makes every meal easy."
         heroImage={{
           src: HERO_IMAGE,
-          alt: 'Two small camp stoves with cooking pots on a wooden ledge in front of green mountains under a blue sky',
+          alt: 'Sliced sausage browning in a skillet beside a boiling pot on an orange two-burner propane camp stove at night',
         }}
-        dateModified="2026-11-15"
+        dateModified="2026-12-23"
       >
         <QuickAnswer
           tldr="Set it up outdoors on a flat surface, leak-check new connections with soapy water, light the flame before opening the gas, raise the wind panels, and cook only in open air."
-          summary="Using a propane camp stove takes about five minutes to learn. Set it on a flat, stable table outdoors, open the lid and raise the side wind panels, and screw the 1-pound propane cylinder into the regulator by hand until it is snug, never cross-threaded or forced. The first time, brush soapy water on the connection: growing bubbles mean a leak, so disconnect and reconnect. To light it, turn the knob to low and press the igniter, or hold a lit long lighter beside the burner before slowly opening the gas. For simmering, use the lowest steady flame, keep the wind panels up, and use a heavy pot or skillet. In cold weather, propane loses pressure, so keep the cylinder out of the wind and bring a spare. Cook only in open air, never in a tent or closed vehicle. When finished, close the knobs, let the stove cool, and remove the cylinder before packing it away."
+          summary="Using a propane camp stove takes about five minutes to learn. Set it on a flat, stable table outdoors, open the lid and raise the side wind panels, and screw the 1-pound propane cylinder into the regulator by hand until it is snug, never cross-threaded or forced. The first time, brush soapy water on the connection, away from any flame: growing bubbles mean a leak, so do not light it. To light the stove, turn one knob to low and press the igniter, or hold a lit long lighter beside the burner before slowly opening the gas. For simmering, use the lowest steady flame, keep the wind panels up, and use a heavy pot or skillet. Cook only in open air, never in a tent, camper, or vehicle, because the stove makes carbon monoxide. When finished, close the knobs, let the stove cool, and remove the cylinder before packing up."
         />
 
         <h2>The two common types</h2>
@@ -131,21 +131,23 @@ export default function Page() {
             and stop if it feels like it is cross-threading.
           </li>
           <li>
-            <strong>Leak check.</strong> With all knobs off, brush or spray soapy water on the
-            connection. Growing bubbles or a hissing sound mean a leak. Unscrew, check the seal,
-            and reconnect. If it still leaks, do not use that cylinder.
+            <strong>Leak check, outdoors.</strong> With all knobs off and no flames nearby, brush or spray soapy water on the
+            connection. Growing bubbles or a hissing sound mean a leak. Unscrew, check the seal and threads, reconnect, and test again. If it still leaks, take the cylinder off and contact the stove maker. Never look for a leak with a flame.
           </li>
         </ol>
         <p>
-          A faint smell of gas when you first connect or disconnect a cylinder is normal. A
-          steady smell is not.
+          A brief hiss as you thread a cylinder on or off is common. A smell of gas that lingers is
+          not. Coleman&apos;s stove manual says to put out any nearby flames, disconnect the
+          disposable cylinder, leave the area, and let the gas clear for 5 minutes. Propane is
+          heavier than air, so it can pool in low spots, and the added odor can fade. That is why
+          the soapy water test beats trusting your nose.
         </p>
 
         <h2>How to light it</h2>
         <ol>
           <li>
             <strong>Pick the spot.</strong> A flat, stable picnic table or stove stand, outdoors,
-            away from the tent, low branches, and dry leaves.
+            away from the tent, low branches, and dry leaves. Coleman&apos;s manual calls for at least 12 inches clear on the sides and 48 inches clear above the stove. Check your own manual for its numbers.
           </li>
           <li>
             <strong>Open the lid and raise the wind panels.</strong> Check that every knob is
@@ -154,7 +156,7 @@ export default function Page() {
           <li>
             <strong>With a built-in igniter:</strong> turn one knob to low or medium and press the
             igniter button. It may take a few clicks. If it does not light within a few seconds,
-            turn the knob off, wait a moment for the gas to clear, and try again.
+            turn the knob off, let the gas clear completely, and try again. If the igniter is wet, it may not spark, so switch to a match or long lighter.
           </li>
           <li>
             <strong>Without an igniter:</strong> light a long lighter or match first, hold the flame
@@ -162,7 +164,7 @@ export default function Page() {
             looking for a light.
           </li>
           <li>
-            <strong>Check the flame.</strong> A healthy propane flame is mostly blue. A tall,
+            <strong>Check the flame.</strong> A healthy propane flame is blue with a hint of yellow at the tips. A tall,
             lazy yellow flame usually means a draft, a dirty burner, or a problem worth checking
             before you cook.
           </li>
@@ -209,8 +211,7 @@ export default function Page() {
         <h2>Wind: the real enemy</h2>
         <p>
           Wind blows heat away from the pot, wastes fuel, and can blow out a low flame entirely.
-          Always raise the wind panels. Set the stove where the car, a tent, or a tree blocks the
-          breeze, with the back of the stove facing into the wind. Avoid fully wrapping the stove
+          Always raise the wind panels. Turn the back of the stove into the wind, and look for a naturally sheltered table. Do not use the tent as your windbreak: tent fabric and a lit burner need plenty of space between them. Avoid fully wrapping the stove
           and cylinder in a homemade enclosure: trapping heat around a propane cylinder can
           overheat it.
         </p>
@@ -218,12 +219,13 @@ export default function Page() {
         <h2>Cold-weather notes</h2>
         <p>
           Propane works far below freezing, but cold lowers the pressure in the cylinder, so the
-          flame gets weaker as the temperature drops. On a frosty November morning:
+          flame gets weaker as the temperature drops. On a frosty winter morning:
         </p>
         <ul>
           <li>
-            Disconnect and cap tomorrow&apos;s cylinder at bedtime and keep it out of the overnight
-            cold, never next to a flame or heater.
+            Do not bring the cylinder into the tent to keep it warm. The Propane Education and
+            Research Council says never to store cylinders in enclosed spaces, tents included. Cap
+            it and leave it outside, upright and out of the wind.
           </li>
           <li>Shelter the stove from wind and use a lid on every pot.</li>
           <li>Expect slower boils and higher fuel use, and bring a spare cylinder.</li>
@@ -233,7 +235,7 @@ export default function Page() {
               productId="dozyant-propane-adapter-hose-5ft"
               pageSlug="how-to-use-a-propane-camp-stove"
             />{' '}
-            to run the stove from a 20-pound tank, which holds pressure better in the cold.
+            to run the stove from a 20-pound tank, which holds pressure better in the cold. Check your stove&apos;s manual first, since some makers, Coleman included, list only 1-pound cylinders for certain models. Leak-check both ends of the hose.
           </li>
         </ul>
         <p>
@@ -246,7 +248,7 @@ export default function Page() {
           <li>
             <strong>Open air only.</strong> Never use a camp stove in a tent, camper shell, or closed
             vehicle. Stoves produce carbon monoxide, and tent fabric burns. Cook under an open-sided
-            tarp or canopy in the rain, with plenty of space above the flame.
+            tarp or canopy in the rain, with at least the overhead clearance your manual calls for.
           </li>
           <li>
             <strong>Make a kid-free zone.</strong> Mark a stove area that kids do not run through,
@@ -271,19 +273,16 @@ export default function Page() {
           <li>Turn every knob fully off and watch the flame go out.</li>
           <li>Let the stove cool before closing the lid or touching the burners.</li>
           <li>
-            Unscrew the cylinder once everything is cool. Do not store or pack the stove with a
-            cylinder attached.
+            Unscrew the cylinder outdoors, once everything is cool and no flame is nearby, and put its cap back on. Do not store or pack the stove with a cylinder attached.
           </li>
           <li>
             Wipe grease and spills off the stove before packing, and keep it dry to prevent rust.
           </li>
           <li>
-            Store cylinders upright in a cool, ventilated place, away from heat and flame, and out
-            of the living areas of your home. Never leave them in a hot car.
+            Store cylinders upright outdoors, shaded and out of kids&apos; reach, away from heat, flame, and anywhere that gets above 120°F. Skip the basement, garage, and tent, and do not leave them in the car.
           </li>
           <li>
-            Treat empty disposable cylinders as hazardous waste or recycle them where your local
-            program accepts them. Refillable cylinders cut down on waste.
+            Never refill a disposable cylinder. The National Park Service warns that refilled ones can leak. Recycle or discard empties the way your local program asks, or buy 1-pound cylinders made to be refilled.
           </li>
         </ol>
 
@@ -306,9 +305,7 @@ export default function Page() {
         </p>
         <h3>How long does a 1 pound propane cylinder last on a camp stove?</h3>
         <p>
-          It depends on the stove and conditions, so check the manual. A family cooking two meals a
-          day often uses about one cylinder per day or two. Bring a spare, especially in cold
-          weather.
+          It depends on the stove. Coleman says its 20,000 BTU Classic two-burner runs up to 1 hour with both burners on high. Lower flames last longer, and higher-output stoves burn through fuel faster. Bring a spare.
         </p>
       </GuidePage>
       <GuideGearShelf

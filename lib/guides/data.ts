@@ -624,7 +624,7 @@ export const GUIDES: Guide[] = [
     description: 'What Stage 1 and Stage 2 fire restrictions allow, cooking on a stove, propane fire pits, and no-campfire evenings with kids.',
     eyebrow: 'Fire restrictions',
     metaTitle: 'Camping During a Burn Ban: A Family Guide',
-    relatedGuides: ['how-to-start-a-campfire', 'propane-fire-pit-vs-wood-campfire-camping', 'camping-after-dark-with-kids'],
+    relatedGuides: ['how-to-start-a-campfire', 'propane-fire-pit-vs-wood-campfire-camping', 'camping-after-dark-with-kids', 'how-to-use-a-propane-camp-stove'],
   },
   // --- Location: where to camp with family ---
   {
@@ -1069,7 +1069,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camp Stove Fuel in Cold Weather',
     metaDescription:
       'Why butane stoves sputter near freezing, how cold propane still works, and the tricks that keep a family camp stove running on a frosty fall morning.',
-    relatedGuides: ['fall-camping-for-beginners', 'how-to-keep-kids-warm-camping', 'winter-camping-for-beginners', 'how-to-keep-water-from-freezing-camping'],
+    relatedGuides: ['fall-camping-for-beginners', 'how-to-keep-kids-warm-camping', 'how-to-use-a-propane-camp-stove', 'how-to-keep-water-from-freezing-camping'],
   },
   {
     slug: 'camping-with-a-baby',
@@ -1494,5 +1494,16 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to warm up a sleeping bag on a cold night: loft it early, a safe hot water bottle, eat and pee before bed, dry layers, a liner, and tips for kids.',
     relatedGuides: ['how-to-keep-kids-warm-camping', 'camping-in-40-degree-weather', 'sleeping-pad-r-value-explained'],
+  },
+  {
+    slug: 'how-to-use-a-propane-camp-stove',
+    category: 'basics',
+    title: 'How to Use a Propane Camp Stove',
+    description: 'First-time setup and leak check, lighting it the safe way, getting a real simmer, beating the wind, cold mornings, and storing the cylinders.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Use a Propane Camp Stove',
+    metaDescription:
+      'How to use a propane camp stove: first-time setup and leak check, lighting it safely, getting a real simmer, beating the wind, and storing the cylinders.',
+    relatedGuides: ['camp-stove-fuel-in-cold-weather', 'easy-family-camping-meals', 'camping-during-a-burn-ban'],
   },
 ]
