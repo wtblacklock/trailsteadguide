@@ -63,7 +63,7 @@ export default function Page() {
           },
           {
             q: 'Do propane stoves work in winter?',
-            a: 'Marginally. Standard propane canisters lose pressure as the temperature drops and stop flowing well around 14°F. Liquid-fuel stoves (white gas) are the cold-weather standard. If you stay with propane, keep canisters inside your jacket or sleeping bag overnight, and warm them in your hands for a minute before lighting. For a winter cabin trip with a kitchen, none of this matters.',
+            a: 'Marginally. Standard propane canisters lose pressure as the temperature drops and stop flowing well around 14°F. Liquid-fuel stoves (white gas) are the cold-weather standard. If you stay with propane, leave canisters outside the tent overnight, capped and upright, and warm them in your gloved hands for a few minutes before you connect them. For a winter cabin trip with a kitchen, none of this matters.',
           },
           {
             q: 'What is the actual risk in winter camping?',
@@ -158,7 +158,7 @@ export default function Page() {
 
       <h3>Cooking and water</h3>
       <ul>
-        <li>Liquid-fuel (white gas) stove for sub-freezing camping. Propane works above 20°F if you keep canisters warm in your jacket.</li>
+        <li>Liquid-fuel (white gas) stove for sub-freezing camping. Propane works above 20°F if you hand-warm the canister before connecting it.</li>
         <li>2x the fuel you&apos;d bring in summer - most of it goes to melting snow into water, not cooking.</li>
         <li>Insulated water bottles, not metal canteens or flimsy plastic.</li>
         <li>Bring 1.5 gallons of drinking water per person per day; campground spigots are off, and melting snow is slow and fuel-heavy.</li>
@@ -236,7 +236,7 @@ export default function Page() {
         <li>
           <strong>Stove.</strong> A liquid-fuel (white-gas) stove for real winter. The{' '}
           <AmazonLink productId="gas-one-gs-3400p" pageSlug="winter-camping-for-beginners" />{' '}
-          works above 20°F if you warm the canister against your body before lighting; below that, switch to liquid fuel.
+          works above 20°F if you warm the canister in your gloved hands before connecting it; below that, switch to liquid fuel.
         </li>
         <li>
           <strong>Lighting.</strong>{' '}
@@ -291,7 +291,7 @@ export default function Page() {
       </p>
       <h3>Do propane stoves work in winter?</h3>
       <p>
-        Marginally. Standard propane loses pressure as the temperature drops and stops flowing well around 14°F. Liquid-fuel (white gas) stoves are the cold-weather standard. If you stay with propane, keep canisters in your jacket and warm them in your hands before lighting.
+        Marginally. Standard propane loses pressure as the temperature drops and stops flowing well around 14°F. Liquid-fuel (white gas) stoves are the cold-weather standard. If you stay with propane, leave canisters outside the tent overnight and warm them in your gloved hands before connecting them.
       </p>
       <h3>What is the actual risk in winter camping?</h3>
       <p>
