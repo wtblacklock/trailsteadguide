@@ -52,7 +52,7 @@ export default function Page() {
           },
           {
             q: 'Does a camp stove work in cold weather?',
-            a: 'Yes, but a propane stove loses power as the temperature drops, because the pressure inside the cylinder falls with it. At 30 to 40 degrees you will notice a weaker flame and longer boil times, and a cylinder that has been sitting in the cold all night is at its worst first thing in the morning. Keep the cylinder in the car overnight rather than outside, bring a spare, and set up the stove out of the wind, since wind steals more heat from the pot than the cold does. Never bring a stove, a lit cylinder, or any fuel-burning heater inside a tent: carbon monoxide builds up fast in an enclosed space.',
+            a: 'Yes, but a propane stove loses power as the temperature drops, because the pressure inside the cylinder falls with it. At 30 to 40 degrees you will notice a weaker flame and longer boil times, and a cylinder that has been sitting in the cold all night is at its worst first thing in the morning. Leave it outside overnight, capped and upright, never in the tent or car, warm it in your gloved hands before connecting it, bring a spare, and set up the stove out of the wind, since wind steals more heat from the pot than the cold does. Never bring a stove, a lit cylinder, or any fuel-burning heater inside a tent: carbon monoxide builds up fast in an enclosed space.',
           },
           {
             q: 'What should kids eat before bed when camping in the cold?',
@@ -266,9 +266,9 @@ export default function Page() {
         <h2>Stove and fuel in the cold</h2>
         <p>
           A standard propane camp stove works fine on a fall trip if you plan for it running a
-          little weaker. Keep the fuel cylinder in the car overnight rather than on the picnic
-          table, because a cylinder that spent the night at 30 degrees delivers noticeably less
-          pressure at breakfast. Bring one more cylinder than you think you need, since longer boil
+          little weaker. A cylinder that spent the night at 30 degrees delivers noticeably less pressure at
+          breakfast, so warm it in your gloved hands for a few minutes before you connect it. Store
+          it outside overnight, capped and upright, never in the tent or the car. Bring one more cylinder than you think you need, since longer boil
           times burn more fuel. Set up with the stove&apos;s windscreens up and the back of the
           stove to the wind.
         </p>
@@ -355,7 +355,7 @@ export default function Page() {
         <h3>Does a camp stove work in cold weather?</h3>
         <p>
           Yes, but propane loses pressure as it gets colder, so expect a weaker flame and slower
-          boils. Keep the cylinder in the car overnight, bring a spare, and block the wind. Never
+          boils. Leave the cylinder outside overnight, warm it in your gloved hands before connecting it, bring a spare, and block the wind. Never
           use a stove or fuel-burning heater inside a tent.
         </p>
         <h3>What should kids eat before bed when camping in the cold?</h3>

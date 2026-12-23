@@ -56,7 +56,7 @@ export default function Page() {
           },
           {
             q: 'Where should you store propane canisters over the winter?',
-            a: 'Outdoors or in an unheated shed or detached garage, upright, off the ground, and away from anything with a pilot light or a spark. Never in the house, never in a basement with a water heater or furnace, and never left in a car through a summer or a cold snap. Disconnect the canister from the stove before storing either one, and dispose of empties through your local hazardous waste program rather than the household trash.',
+            a: 'Outdoors, upright, shaded, off the ground, and away from anything with a pilot light or a spark. Never in the house, basement, garage, or shed, where a slow leak can collect, and never left in a car through a summer or a cold snap. Disconnect the canister from the stove before storing either one, and dispose of empties through your local hazardous waste program rather than the household trash.',
           },
         ])}
       />
@@ -192,9 +192,7 @@ export default function Page() {
         <h2>Fuel, stoves, coolers, and the kitchen box</h2>
         <p>
           Propane is the item with an actual safety rule attached. Disconnect the canister from the
-          stove, store it upright, and keep it out of the house. An unheated shed, a detached
-          garage, or a covered spot outdoors is right. A basement with a furnace or a water heater
-          is wrong, and a car through a heat wave or a hard freeze is worse. Empty canisters go to a
+          stove, store it upright, and keep it out of the house. A shaded, covered spot outdoors is right. A basement, garage, or shed is wrong, because a slow leak can collect there, and a car through a heat wave or a hard freeze is worse. Empty canisters go to a
           local hazardous waste program, not the household trash.
         </p>
         <p>
@@ -274,8 +272,7 @@ export default function Page() {
         </p>
         <h3>Where should you store propane canisters over the winter?</h3>
         <p>
-          Outdoors or in an unheated shed or detached garage, upright and away from pilot lights.
-          Never inside the house, never near a furnace or water heater, and never left in a car.
+          Outdoors, upright, shaded, and away from pilot lights. Never inside the house, garage, or shed, never near a furnace or water heater, and never left in a car.
           Disconnect the canister from the stove first.
         </p>
       </GuidePage>

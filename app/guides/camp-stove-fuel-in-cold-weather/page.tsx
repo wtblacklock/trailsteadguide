@@ -54,7 +54,7 @@ export default function Page() {
           },
           {
             q: 'How do you keep a propane canister warm while camping?',
-            a: 'Keep the next morning\'s canister out of the cold overnight: disconnected, cap on, in the foot of a sleeping bag or wrapped in a jacket. In the morning, hold it in your hands for a minute before connecting it, and swap between two canisters if one frosts over while cooking. Never warm a canister with a flame, the campfire, or the stove itself.',
+            a: 'Leave it outside overnight, disconnected, capped, upright, and out of the wind, never in the tent or a sleeping bag. In the morning, hold it in your gloved hands for a few minutes before connecting it, and swap between two canisters if one frosts over while cooking. Never warm a canister with a flame, the campfire, or the stove itself.',
           },
           {
             q: 'Is it safe to use a camp stove in the tent when it is cold out?',
@@ -80,8 +80,8 @@ export default function Page() {
         }}
       >
         <QuickAnswer
-          tldr="Use propane, not butane, once nights get near freezing. Keep tomorrow's canister warm overnight, block the wind, and pack about twice the fuel you would use in summer."
-          summary="Cold weather changes how camp stove fuel behaves, and the fuel you pick matters more in October than in July. Regular butane stops vaporizing at about 31°F, so the slim tabletop butane stoves that work fine in summer sputter or quit on a frosty morning. Propane stays a gas far below zero, which is why a standard propane stove with green 1-pound cylinders keeps working through a typical fall trip. It still loses pressure as it chills, so the flame shrinks and water takes longer to boil once nights reach the 20s. Four habits fix most cold-stove trouble: keep the next morning's canister disconnected and warm overnight, block the wind, fill the kettle the night before and store it in the cooler so it doesn't freeze, and bring roughly twice the fuel you'd use in summer. Always cook outside the tent."
+          tldr="Use propane, not butane, once nights get near freezing. Hand-warm the canister before breakfast, block the wind, and pack about twice the fuel you would use in summer."
+          summary="Cold weather changes how camp stove fuel behaves, and the fuel you pick matters more in October than in July. Regular butane stops vaporizing at about 31°F, so the slim tabletop butane stoves that work fine in summer sputter or quit on a frosty morning. Propane stays a gas far below zero, which is why a standard propane stove with green 1-pound cylinders keeps working through a typical fall trip. It still loses pressure as it chills, so the flame shrinks and water takes longer to boil once nights reach the 20s. Four habits fix most cold-stove trouble: warm the capped canister in your hands before you connect it, block the wind, fill the kettle the night before and store it in the cooler so it doesn't freeze, and bring roughly twice the fuel you'd use in summer. Always cook outside the tent."
         />
 
         <h2>Why fuel matters more once nights get cold</h2>
@@ -137,28 +137,25 @@ export default function Page() {
           }}
         />
 
-        <h2>Keep tomorrow&apos;s canister warm tonight</h2>
+        <h2>Get a cold canister going safely</h2>
         <p>
-          The single most useful cold-weather habit is keeping the breakfast canister out of the
-          overnight cold. A canister that spent the night at 25°F in the car trunk starts the
-          morning already struggling. One that spent the night near a sleeping body starts close
-          to 50°F and runs strong.
+          A canister that spent the night at 25°F starts the morning already struggling. You may hear
+          campers suggest sleeping with it to keep it warm. Skip that one: the Propane Education and
+          Research Council says never to store cylinders in an enclosed space, tents included,
+          because a small leak has nowhere to go. A few outdoor habits do the job instead.
         </p>
         <ul>
           <li>
-            Disconnect the canister from the stove before bed and put the cap back on.
+            Disconnect the canister from the stove before bed, put the cap back on, and leave it outside, upright and sheltered from the wind.
           </li>
           <li>
-            Tuck it into the foot of an adult&apos;s sleeping bag, or wrap it in a jacket inside
-            the tent. A sealed, disconnected canister is safe to keep with you. A connected stove
-            is not, and neither is lighting anything inside.
+            Stand it on a piece of wood or foam rather than bare frozen ground.
           </li>
           <li>
-            In the morning, hold the canister in your hands for a minute before connecting it.
+            In the morning, hold the canister in your gloved hands for a few minutes before connecting it.
           </li>
           <li>
-            Bring two canisters to the stove and swap them if one frosts over while you cook. The
-            warm one keeps going while the cold one rests in a pocket.
+            Bring two canisters to the stove and swap them if one frosts over while you cook. One keeps going while the other recovers.
           </li>
         </ul>
         <p>
@@ -247,8 +244,7 @@ export default function Page() {
         </p>
         <h3>How do you keep a propane canister warm while camping?</h3>
         <p>
-          Keep it disconnected and capped in the foot of a sleeping bag overnight, warm it in your
-          hands before connecting, and swap between two canisters. Never warm one with a flame.
+          Leave it outside, disconnected and capped, never in the tent. Warm it in your gloved hands before connecting, and swap between two canisters. Never warm one with a flame.
         </p>
         <h3>Is it safe to use a camp stove in the tent when it is cold out?</h3>
         <p>
