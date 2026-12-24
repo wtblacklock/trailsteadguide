@@ -50,11 +50,11 @@ export default function Page() {
           },
           {
             q: 'Where should a first-timer camp in Louisiana?',
-            a: 'A Louisiana state park with a bathhouse, cabins as a backup, and water to explore. Fontainebleau on the north shore of Lake Pontchartrain, Chicot near Ville Platte, Lake Fausse Pointe on the edge of the Atchafalaya Basin, and Tickfaw with its boardwalks are all good first trips. Kisatchie National Forest in central Louisiana offers hilly pine woods once you want something more rustic.',
+            a: 'A Louisiana state park with a bathhouse, cabins as a backup, and water to explore. Fontainebleau on the north shore of Lake Pontchartrain, Chicot near Ville Platte, Lake Fausse Pointe on the edge of the Atchafalaya Basin, and Tickfaw near Springfield are all good first trips, and all four rent cabins. Kisatchie National Forest in central Louisiana offers hilly pine woods once you want something more rustic.',
           },
           {
             q: 'Are alligators dangerous at Louisiana campgrounds?',
-            a: 'Attacks are rare, but alligators live in most Louisiana lakes, bayous, and swamps, so treat any freshwater edge as their home. Keep kids and dogs back from the water, especially at dawn and dusk, swim only in designated areas, and never feed an alligator, which is illegal in Louisiana and teaches it to approach people. Keep fish scraps and food away from the shoreline.',
+            a: 'Attacks are rare, but alligators live in most Louisiana lakes, bayous, and swamps, so treat any freshwater edge as their home. Keep kids and dogs back from the water, especially at dawn and dusk, swim only in designated areas, and never feed one, because feeding teaches alligators to approach people. State wildlife officials advise staying at least 50 feet away and putting fish scraps in a trash can, never in the water or on the bank.',
           },
           {
             q: 'How do you deal with bugs and humidity camping in Louisiana?',
@@ -79,11 +79,11 @@ export default function Page() {
           src: HERO_IMAGE,
           alt: 'Bald cypress trees draped in moss along calm swamp water at golden hour, with a lone paddler in a small boat in the distance',
         }}
-        dateModified="2026-11-24"
+        dateModified="2026-12-24"
       >
         <QuickAnswer
           tldr="Camp from late October to early April, start at a state park with cabins, treat clothes with permethrin, and keep kids back from the water's edge."
-          summary="Louisiana camping runs on a reverse calendar. Summer is hot, humid, buggy, and in hurricane season, so the good season starts when the first cold fronts arrive in late October and lasts into early April. That makes Thanksgiving week a great time to go. For a first trip, choose a Louisiana state park with a bathhouse and cabins as a backup: Fontainebleau on Lake Pontchartrain, Chicot in south-central Louisiana, Lake Fausse Pointe on the Atchafalaya Basin, or Tickfaw near Baton Rouge. Expect mild days, cool and damp nights, heavy morning dew, and the occasional cold snap. Mosquitoes ease in the cool season but return on warm days, so treat clothing with permethrin and pack repellent. Watch for fire ant mounds at the tent site, and keep kids and dogs back from the water, since alligators live in nearly every lake and bayou."
+          summary="Louisiana camping runs on a reverse calendar. Summer is hot, humid, buggy, and in hurricane season, so the good season starts when the first cold fronts arrive in late October and lasts into early April. For a first trip, choose a Louisiana state park with a bathhouse and cabins as a backup: Fontainebleau on Lake Pontchartrain, Chicot in south-central Louisiana, Lake Fausse Pointe on the Atchafalaya Basin, or Tickfaw near Baton Rouge. In January, average highs run about 63 degrees in New Orleans and 58 in Shreveport, with lows around 46 and 37, so expect mild days, damp nights, and the occasional cold snap. Mosquitoes ease but return on warm days, so pack repellent. Watch for fire ant mounds at the tent site, and keep kids and dogs at least 50 feet from any alligator and well back from the water."
         />
 
         <h2>What camping in Louisiana is actually like</h2>
@@ -112,15 +112,23 @@ export default function Page() {
         <h3>The season starts when everyone else&apos;s ends</h3>
         <p>
           While northern families are winterizing gear, Louisiana campgrounds are entering their
-          best months. Days in late November are often in the 60s and 70s in the south of the
-          state, and nights are cool enough to sleep well. Cold fronts can drop nights into the 30s
-          for a day or two, especially in the north, so pack for the low, not the average. Check
+          best months. Even January, the coldest month, averages a high of about 63 and a low of about 46 in New
+          Orleans. Shreveport, in the north, averages about 58 and 37. Those are averages, though. A
+          strong cold front can bring a freezing night, so pack for the low in the forecast. Check
           the forecast the day you leave, not the week before, since fronts move fast.
         </p>
         <p>
-          Hurricane season runs through November 30. Late-season storms are uncommon but
-          possible, so keep an eye on the tropics if you are camping near the coast at the end of
-          November.
+          Hurricane season runs from June 1 through November 30, so a winter or early spring trip
+          avoids it. Heavy rain is still a concern, because low-lying river parks can flood. Tickfaw
+          closed for high water in May 2026. Call the park the day before you leave if it has been a
+          wet week.
+        </p>
+        <p>
+          Two winter dates are worth planning around. Some parks host guided hikes on New
+          Year&apos;s Day, and our{' '}
+          <Link href="/guides/first-day-hikes-with-kids">First Day Hikes guide</Link> covers how
+          those work with kids. Mardi Gras falls on February 9 in 2027, and many Louisiana schools
+          are off around it, so book early if you want a campsite near New Orleans that week.
         </p>
 
         <h3>Bugs ease but never fully leave</h3>
@@ -130,8 +138,8 @@ export default function Page() {
             still evening. Never assume a winter trip is bug free.
           </li>
           <li>
-            Treat clothing with permethrin a day before the trip and use picaridin or DEET on
-            skin.
+            Treat clothing with permethrin a day before the trip, let it dry fully, and use
+            picaridin or DEET on skin.
           </li>
           <li>
             Near marsh and coast, tiny biting midges (no-see-ums) can be worse than mosquitoes at
@@ -160,18 +168,19 @@ export default function Page() {
         <h3>Alligators and snakes</h3>
         <p>
           Alligators live in nearly every freshwater lake, bayou, and swamp in the state,
-          including inside state parks. They are slower in cold weather but still present. Keep
-          kids and dogs well back from the water&apos;s edge, especially at dawn and dusk, swim
-          only where swimming is allowed, and never feed one. Feeding alligators is illegal in
-          Louisiana, and fish scraps left on the bank count. Venomous snakes, including
+          including inside state parks. They are slower in cold weather but still present. The Louisiana
+          Department of Wildlife and Fisheries advises staying at least 50 feet away, and a hiss means
+          you are too close. Keep kids and dogs well back from the water&apos;s edge, especially at dawn and dusk, swim
+          only where swimming is allowed, and never feed one. Fish scraps tossed in the water or left on the bank have
+          the same effect as feeding, so put them in a trash can. Venomous snakes, including
           cottonmouths and copperheads, live here too, so teach kids to watch where they step and
           never reach into brush or logs.
         </p>
 
         <h3>Hunting season</h3>
         <p>
-          Fall and winter are hunting seasons in Louisiana, including deer in the woods and ducks
-          in the marsh. If you hike in Kisatchie National Forest or on wildlife management areas,
+          Fall and winter are hunting seasons in Louisiana. Duck season runs through most of January,
+          and some deer seasons continue into February. If you hike in Kisatchie National Forest or on wildlife management areas,
           wear blaze orange and stay on marked trails. See{' '}
           <Link href="/guides/camping-during-hunting-season">camping during hunting season</Link>{' '}
           for the details.
@@ -190,7 +199,9 @@ export default function Page() {
             <strong>
               <Link href="/plans/first-night-camp">First Night Camp.</Link>
             </strong>{' '}
-            One night at a state park within two hours of home, in a site near the bathhouse:
+            A short stay at a state park within two hours of home, in a site near the bathhouse. Go
+            midweek or on a school break if you want just one night, since weekends have a two-night
+            minimum. Try
             Fontainebleau or Bayou Segnette from New Orleans, Tickfaw from Baton Rouge, Chicot from
             Lafayette or Alexandria.
           </li>
@@ -207,32 +218,41 @@ export default function Page() {
         <h3>Louisiana state parks</h3>
         <p>
           The easiest first trips in the state. Most have campgrounds with water and electric
-          hookups, bathhouses, and staff, and many rent cabins. Reserve through the Louisiana State
-          Parks reservation system, and book cool-season weekends and holidays early, since that
-          is when everyone goes. Check each park&apos;s site for current closures, since storms
-          have damaged several parks in recent years.
+          hookups, bathhouses, and staff, and many rent cabins. Reserve through the
+          Louisiana State Parks reservation system, which opens 13 months ahead and asks for at least
+          48 hours of notice. Weekend stays have a two-night minimum. Check the park&apos;s page for
+          closures before you book, since storms have damaged several parks in recent years.
+        </p>
+        <p>
+          As of December 2026, park entry is $3 a person, and free for kids 3 and under and adults 62
+          and over. Sites with water and electric hookups run $28 to $49.50 a night before tax, and
+          the deluxe cabins that sleep eight run $175 to $262.50.
         </p>
         <ul>
           <li>
             <strong>Fontainebleau State Park.</strong> On the north shore of Lake Pontchartrain
-            near Mandeville, with lakefront cabins, a beach area, and easy flat walking and biking.
+            near Mandeville, with a sandy beach, easy flat walking, and the paved Tammany Trace
+            for bikes. The cabins on the lake reopened in 2025 after long repairs from Hurricane
+            Ida.
           </li>
           <li>
-            <strong>Chicot State Park.</strong> A large lake park in south-central Louisiana with
-            cabins, fishing, and a long hiking trail around the lake. The Louisiana State Arboretum
-            is right next door.
+            <strong>Chicot State Park.</strong> A large lake park in south-central Louisiana with cabins, fishing, and nearly 200 campsites with hookups. The trail around the lake is
+            20 miles, so walk a short piece of it with kids, or try the Louisiana State Arboretum
+            next door.
           </li>
           <li>
             <strong>Lake Fausse Pointe State Park.</strong> On the western edge of the Atchafalaya
-            Basin, with cabins and calm paddling routes through swamp and bayou.
+            Basin, with waterside cabins, canoe rentals, a 7-mile canoe trail, and a 3/4-mile
+            nature trail that suits short legs.
           </li>
           <li>
-            <strong>Tickfaw State Park.</strong> Boardwalks through cypress swamp and bottomland
-            forest, which makes it one of the easiest ways for little kids to see a real swamp.
+            <strong>Tickfaw State Park.</strong> Short trails and boardwalks through cypress swamp and
+            bottomland forest, including a half-mile accessible trail. Call ahead to confirm the
+            boardwalks are open, because the river floods.
           </li>
           <li>
-            <strong>Bayou Segnette State Park.</strong> Close to New Orleans, with waterfront
-            cabins and a campground, good for a short first night.
+            <strong>Bayou Segnette State Park.</strong> Close to New Orleans, with waterfront cabins and 98 campsites with hookups. The wave pool was closed until further
+            notice as of December 2026, so do not promise it to the kids.
           </li>
         </ul>
 
@@ -250,8 +270,9 @@ export default function Page() {
         <p>
           Louisiana&apos;s only national forest spreads across central and north Louisiana, with
           longleaf pine, sandstone bluffs, and creeks that feel nothing like the bayou country. It
-          has developed campgrounds and plenty of rustic camping, which makes it a good second or
-          third trip once you have a state park weekend behind you.
+          has developed campgrounds and plenty of rustic camping, which makes it a good second or third trip once you have a state park weekend
+          behind you. Check the forest&apos;s alerts first. Hurricane Laura closed the Kincaid Lake
+          campgrounds for years, so confirm that the one you want is open.
         </p>
 
         <h2>What to bring (for Louisiana)</h2>
@@ -268,7 +289,7 @@ export default function Page() {
         </ul>
         <h3>Skip or downsize</h3>
         <ul>
-          <li>Heavy winter gear for a south Louisiana trip. Layers and a fleece are enough.</li>
+          <li>Snow boots and bulky parkas. Layers, a fleece, and a rain jacket cover most weekends.</li>
           <li>Cotton sweatshirts as the warm layer. In this humidity, they stay damp.</li>
         </ul>
 
@@ -287,8 +308,8 @@ export default function Page() {
             lake bank as alligator habitat.
           </li>
           <li>
-            <strong>Packing a closed-up tent.</strong> Without airflow, condensation soaks the
-            sleeping bags by morning.
+            <strong>Sealing the tent shut on a cool night.</strong> Without airflow, condensation can
+            leave the sleeping bags damp by morning.
           </li>
         </ol>
 
@@ -338,7 +359,7 @@ export default function Page() {
           For more on warm, buggy southern camping, our{' '}
           <Link href="/guides/camping-in-florida-for-beginners">Florida</Link> and{' '}
           <Link href="/guides/camping-in-texas-for-beginners">Texas</Link> guides cover the same
-          cool-season playbook in neighboring states.
+          cool-season playbook nearby.
         </p>
 
         <h2>Frequently asked</h2>
@@ -354,8 +375,7 @@ export default function Page() {
         </p>
         <h3>Are alligators dangerous at Louisiana campgrounds?</h3>
         <p>
-          Attacks are rare, but alligators live in most fresh water. Keep kids and dogs back from
-          the edge, swim only in designated areas, and never feed one.
+          Attacks are rare, but alligators live in most fresh water. Keep kids and dogs back from the edge, stay at least 50 feet away, swim only in designated areas, and never feed one.
         </p>
         <h3>How do you deal with bugs and humidity camping in Louisiana?</h3>
         <p>
