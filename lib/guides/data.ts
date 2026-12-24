@@ -172,7 +172,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Texas',
     description: 'Heat, bugs, TPWD state parks - and a setup that actually works in the Texas climate.',
     eyebrow: 'Texas',
-    relatedGuides: ['camping-in-the-desert-southwest-for-beginners', 'camping-in-florida-for-beginners', 'camping-in-a-heatwave'],
+    relatedGuides: ['camping-in-the-desert-southwest-for-beginners', 'camping-in-florida-for-beginners', 'camping-in-louisiana-for-beginners'],
   },
   {
     slug: 'camping-in-california-for-beginners',
@@ -199,7 +199,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Florida',
     description: 'Why winter is the season, how to manage the bug load, and where the springs are.',
     eyebrow: 'Florida',
-    relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-a-heatwave', 'summer-camping-for-beginners'],
+    relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-a-heatwave', 'camping-in-louisiana-for-beginners'],
   },
   {
     slug: 'camping-in-the-pacific-northwest-for-beginners',
@@ -1505,5 +1505,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'How to use a propane camp stove: first-time setup and leak check, lighting it safely, getting a real simmer, beating the wind, and storing the cylinders.',
     relatedGuides: ['camp-stove-fuel-in-cold-weather', 'easy-family-camping-meals', 'camping-during-a-burn-ban'],
+  },
+  {
+    slug: 'camping-in-louisiana-for-beginners',
+    category: 'location',
+    title: 'Camping in Louisiana for Beginners',
+    description: 'Why fall through spring is the season, bayou state parks with cabins, bugs and humidity, and alligator sense for kids.',
+    eyebrow: 'Louisiana',
+    shortLabel: 'Louisiana',
+    metaTitle: 'Louisiana Camping for Beginners (Bayous)',
+    metaDescription:
+      'Camping in Louisiana for beginners: why fall through spring is the season, bayou state parks with cabins, bugs and humidity, and alligator sense.',
+    relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-florida-for-beginners', 'state-park-cabin-camping-with-kids'],
   },
 ]
