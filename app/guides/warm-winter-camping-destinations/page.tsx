@@ -124,7 +124,9 @@ export default function Page() {
           beach parks such as Gulf State Park in Alabama and the Fort Pickens area of Gulf Islands
           National Seashore stay open, and you trade summer crowds for wide empty beaches. Expect
           mild days and cool, often windy nights. The water is too cold for most kids to swim, so
-          plan the trip around shelling, birding, bike paths, and campfires.
+          plan the trip around shelling, birding, and bike paths. Our{' '}
+          <Link href="/guides/camping-in-alabama-for-beginners">Alabama camping guide</Link> covers
+          Gulf State Park, where a campfire means bringing your own raised fire pit.
         </p>
         <p>
           Sand and wind are the two practical issues. Standard tent pegs pull straight out of soft
