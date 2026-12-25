@@ -166,7 +166,17 @@ export default function Page() {
           is a reasonable call for any young or weak swimmer in open water with no lifeguard. Fit
           matters: jackets are sized by a child&apos;s weight, not age, so check the label rather than
           guessing, and for younger or lighter kids look for a style with a strap under the legs and
-          support behind the head so the jacket cannot ride up over the chin in the water. A{' '}
+          support behind the head so the jacket cannot ride up over the chin in the water. For a child who weighs 30 to 50 pounds, the{' '}
+          <AmazonLink
+            productId="stearns-kids-life-vest-30-50"
+            pageSlug="water-safety-at-camp-with-kids"
+          />{' '}
+          is a simple Coast Guard-approved vest with a leg strap. It is a Type III jacket, which is
+          not designed to turn a child face-up, so stay within arm&apos;s reach. If your campground
+          or marina lends life jackets, borrowing one that fits works just as well.
+        </p>
+        <p>
+          A{' '}
           <AmazonLink
             productId="thriad-first-aid-430"
             pageSlug="water-safety-at-camp-with-kids"

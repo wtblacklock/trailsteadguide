@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { classifyAmazonProductHtml, asinFromUrl } from '../lib/amazon-page.mjs'
+import { classifyAmazonProductHtml, asinFromUrl, shownAsin } from '../lib/amazon-page.mjs'
 
 const productPage = (buyBox: string) =>
   `<html><body><span id="productTitle">Example Tent</span><div id="rightCol">${buyBox}</div></body></html>`
@@ -53,6 +53,17 @@ describe('classifyAmazonProductHtml', () => {
     // page; it must not depend on anything outside its own body.
     const fn = new Function(`return (${classifyAmazonProductHtml.toString()})`)()
     expect(fn(productPage('<input id="add-to-cart-button">')).status).toBe('buyable')
+  })
+})
+
+describe('shownAsin', () => {
+  it('reads the listing Amazon is showing, whatever the attribute order', () => {
+    expect(shownAsin('<input type="hidden" id="ASIN" name="ASIN" value="B0C3HCZW4N">')).toBe('B0C3HCZW4N')
+    expect(shownAsin('<input value="B0C3HCZW4N" id="ASIN">')).toBe('B0C3HCZW4N')
+  })
+
+  it('returns null when the page has no ASIN field', () => {
+    expect(shownAsin(productPage(''))).toBeNull()
   })
 })
 

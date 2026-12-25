@@ -290,10 +290,10 @@ export default function Page() {
           </li>
           <li>
             <strong>
-              <AmazonLink productId="coleman-kids-45" pageSlug={PAGE} />
+              <AmazonLink productId="coleman-kids-50-glow" pageSlug={PAGE} />
             </strong>{' '}
-            ($25 to $50). A 45 degree rectangular bag for summer camping and sleepovers, machine
-            washable.
+            ($25 to $50). A 50 degree glow-in-the-dark bag for summer camping and sleepovers,
+            for kids up to 5 ft, machine washable.
           </li>
         </ul>
         <p>

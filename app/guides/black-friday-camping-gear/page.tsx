@@ -162,7 +162,7 @@ export default function Page() {
         <p>
           A cooler that cannot hold ice through a two-night weekend means extra store runs and
           spoiled food. A wheeled cooler like the{' '}
-          <AmazonLink productId="coleman-xtreme-50-cooler" pageSlug="black-friday-camping-gear" />{' '}
+          <AmazonLink productId="coleman-classic-62-wheeled-cooler" pageSlug="black-friday-camping-gear" />{' '}
           handles most family weekends at a modest price, while a rotomolded cooler like the{' '}
           <AmazonLink productId="rtic-45-cooler" pageSlug="black-friday-camping-gear" /> holds ice
           for days and is the kind of big-ticket item where a sale saves real money.{' '}

@@ -194,9 +194,9 @@ export default function Page() {
         <ul>
           <li>
             <strong>
-              <AmazonLink productId="coleman-kids-45" pageSlug={PAGE} />
+              <AmazonLink productId="coleman-kids-50-glow" pageSlug={PAGE} />
             </strong>
-            . A 45 degree youth sleeping bag for kids up to 5 ft 5 in. Right for summer camping and
+            . A 50 degree glow-in-the-dark youth sleeping bag for kids up to 5 ft. Right for summer camping and
             sleepovers; for spring and fall, see the warmer picks in{' '}
             <Link href="/guides/best-camping-sleeping-bag-for-kids">
               the best kids sleeping bags
