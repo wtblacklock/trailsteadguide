@@ -51,6 +51,17 @@ export function classifyAmazonProductHtml(html) {
   return { status: 'not-buyable', reason: 'No Add to Cart button on the product page' }
 }
 
+/**
+ * The ASIN Amazon actually shows on a product page. A retired ASIN often lands
+ * on a different listing (another size, or another product entirely) that still
+ * has an Add to Cart button, so compare this with the ASIN that was requested.
+ */
+export function shownAsin(html) {
+  const input = String(html || '').match(/<input\b[^>]*\bid="ASIN"[^>]*>/)
+  const m = input && input[0].match(/\bvalue="([A-Z0-9]{10})"/)
+  return m ? m[1] : null
+}
+
 /** Pulls the 10-character ASIN out of an Amazon product URL, if present. */
 export function asinFromUrl(url) {
   const m = String(url).match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[/?#]|$)/)

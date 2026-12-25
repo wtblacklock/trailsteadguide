@@ -4,50 +4,46 @@ Products spotted during the weekly gear-rotation pass that look worth a slot but
 were not wired in yet. Each entry says what still needs to happen before it can
 ship. Trim this file as items are actioned or go stale.
 
-Last reviewed: 2026-12-18
+Last reviewed: 2026-12-25
 
-## Resolved this run (2026-12-18)
+## Resolved this run (2026-12-25)
 
-- **Stove-slot crisis from #225 is closed.** `coleman-triton-2-burner`
-  (no featured offers) and `coleman-1-burner` (currently unavailable, also out
-  of stock on coleman.com) are now deprecated. Every guide shelf, page link,
-  gear set, personalization map and the landing preview now point at:
-  - `stove-2-burner` (Camp Chef Everest 2X, B09KNVRDNQ, $229.99, Add to Cart
-    confirmed), moved into the active block with `slot: 'STOVE'` and the
-    Triton's plan `templateSlugs`.
-  - `gas-one-gs-3400p` (Gas One GS-3400P dual fuel single burner, B01HQRD8EO,
-    $29.99, 4.6 stars on 15,636 ratings) for every single-burner slot.
-  - `camp-chef-explorer-2-burner` (B0006VORDY, $159.99, 9,525 ratings) added as
-    the freestanding pick on `/compare/best-beginner-stove`.
-  `/compare/camp-chef-everest-vs-coleman-classic-1-burner` keeps its Coleman
-  copy but carries an availability note and buys the Gas One instead.
-- `esbit-fire-cubes` (unavailable 4+ weeks) replaced by
-  `coghlans-solid-fuel-tablets` (B00079YU46).
-- `frizcol-camping-fan` (listing 404) replaced by `vosfeel-camping-fan`
-  (B0CSMTV23H, 4.8 stars on 2,309 ratings).
-- `gci-freestyle-rocker` moved to the in-stock Black listing (B087DRTZBF) and
-  `fwc-trash-can-wakeman` to the in-stock 46-gallon listing (B0DGVQ7NNN); same
-  products, so copy is unchanged.
-- `how-to-pack-a-cooler` shelf gained `cooler-shock-ice-packs` and
-  `bee-and-wasp-stings-in-kids` gained `general-medi-instant-cold-packs`.
+- `coleman-xtreme-50-cooler` (both colors unavailable) replaced by
+  `coleman-classic-62-wheeled-cooler` (B08PL58LS2, $74.99, 9,901 ratings).
+- `coleman-kids-45` (all three colors unavailable) replaced by
+  `coleman-kids-50-glow` (B0CVSDQXJB, $42.99, 155 ratings), with the rating and
+  size claims updated on the three pages that quote them.
+- `rtic-45-cooler` moved from the sold-out White to the in-stock Olive listing
+  (B0CJ29NJ93, $203.15).
+- `sea-to-summit-reactor-extreme-liner`: the old ASIN now redirects to the
+  Extreme Compact size (B0CT67MSSN, $55.95), so the entry links it directly.
+  The page still rates the Extreme liner to add up to 25°F.
+- `stearns-kids-life-vest-30-50` (B000NV7QB2) added to
+  `water-safety-at-camp-with-kids`, with the weight range in the copy.
+
+- Eight links passed the audit but Amazon now sends the old ASIN to another
+  listing. Seven were the same product (CORE 6P cabin, Rab Ionosphere, guy line,
+  ENO DoubleNest, UCO matches, scrimmage vests, TETON Junior) and now link the
+  live ASIN. The water jug (`reliance-aqua-tainer-7gal-2pack`) was landing on a
+  $149.99 20-gallon tank and is now a 5-gallon jug (B0FDQH47MH, $42.99, 433
+  ratings). The validator now lists redirects like these.
 
 ## Open
 
-- `sea-to-summit-reactor-extreme-liner` (B0CT69SWJP) went "Currently
-  unavailable" this week for the first time. Not swapped yet: 11 pages name it
-  and quote its "adds up to 25°F" rating, and no clean replacement exists.
-  Sea to Summit's current line is the "Reactor Insulated" liner (for example
-  B0CT6B4WGH, $74.95, only 42 ratings; B0GFY9VMS7 is rated for only +7°F).
-  If it is still unavailable next run, swap to the best-reviewed insulated
-  liner and edit the warmth claims on `are-sleeping-bag-liners-worth-it`,
-  `best-beginner-sleeping-system` and `sleeping-bag-temperature-ratings-explained`.
-- `water-safety-at-camp-with-kids` shelf is thin (first aid kit + sunscreen)
-  while the copy leans on USCG-approved life jackets. A kids' PFD needs
-  weight-range sizing in the copy, so it was left for a content pass.
+- `rab-ionosphere-5-5` is up to $267.44 (was about $168) and has only 3 ratings,
+  yet it sits on 17 guide shelves. Look for a well-reviewed insulated pad with an
+  R-value of 5 or more at a friendlier price. The two compare pages and the
+  winter guides that name it need copy edits with the swap.
+  Checked and held back: Gear Doctors ApolloAir (B08D8VZPDL, $62.99, 4.4 stars on
+  2,458 ratings, buyable). The maker claims R 5.2 but the listing names no test
+  method, and `sleeping-pad-r-value-explained` tells readers to distrust exactly
+  that. Swap only if an ASTM F3340 or independent rating turns up.
+
 - `snake-safety-at-camp-with-kids` shelf is thin (headlamp + first aid kit).
+  Gaiters or boots would need sizing copy, so it needs a content pass.
 
-## Not yet verified
+## Not yet added
 
-- NEMO Aurora Highrise 6P (family tent). Before adding, verify a variant ASIN
-  with Add to Cart and a price, and compare it against `kelty-wireless-6` and
-  `core-6p-instant-cabin`.
+- NEMO Aurora Highrise 6P (family tent). Checked 2026-12-25: the NEMO tents in
+  Amazon search had at most 61 ratings, too few to displace `kelty-wireless-6` or
+  `core-6p-instant-cabin`. Look again in spring.

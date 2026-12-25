@@ -25,13 +25,16 @@
  * --browser-audit and run the printed snippet in a normal browser tab,
  * where Amazon serves real product pages.
  *
+ * A retired ASIN can also land on a different, buyable listing. Those are
+ * listed as a warning so a person can confirm the product still matches.
+ *
  * Exits non-zero on any broken or not-buyable product, and with --strict on
  * any product that could not be verified.
  */
 
 import { execSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
-import { classifyAmazonProductHtml, asinFromUrl } from './lib/amazon-page.mjs'
+import { classifyAmazonProductHtml, asinFromUrl, shownAsin } from './lib/amazon-page.mjs'
 
 const QUIET = process.argv.includes('--quiet')
 const STRICT = process.argv.includes('--strict')
@@ -138,7 +141,7 @@ async function checkProduct(url) {
   const { status, finalUrl, body } = await get(url)
   if (status !== 200) return { kind: 'broken', detail: String(status) }
   const { status: page, reason } = classifyAmazonProductHtml(body)
-  if (page === 'buyable') return { kind: 'ok', detail: reason, finalAsin: asinFromUrl(finalUrl) }
+  if (page === 'buyable') return { kind: 'ok', detail: reason, finalAsin: shownAsin(body) ?? asinFromUrl(finalUrl) }
   if (page === 'not-buyable') return { kind: 'not-buyable', detail: reason }
   return { kind: 'unverified', detail: reason }
 }
@@ -213,6 +216,7 @@ async function main() {
   )
 
   const results = { ok: [], 'not-buyable': [], broken: [], unverified: [] }
+  const redirected = []
   const record = (label, r) => {
     results[r.kind].push({ label, detail: r.detail })
     const mark = { ok: '✓', 'not-buyable': '✗', broken: '✗', unverified: '?' }[r.kind]
@@ -221,7 +225,9 @@ async function main() {
 
   // Sequential with a small delay: Amazon throttles aggressive parallel requests.
   for (const [asin] of productUrls) {
-    record(asin, await checkProduct(`https://www.amazon.com/dp/${asin}`))
+    const r = await checkProduct(`https://www.amazon.com/dp/${asin}`)
+    record(asin, r)
+    if (r.finalAsin && r.finalAsin !== asin) redirected.push(`${asin} -> ${r.finalAsin}`)
     await new Promise((r) => setTimeout(r, 400))
   }
   for (const url of shortLinks) {
@@ -249,6 +255,13 @@ async function main() {
         `(Amazon served a robot check or an unrecognised page). This is not a pass.\n` +
         `Run with --browser-audit and paste the snippet into an amazon.com tab to check them.`,
     )
+  }
+
+  if (redirected.length) {
+    console.error(
+      `\n${redirected.length} buyable link(s) land on a different listing. Open each one and confirm it is still the same product:`,
+    )
+    for (const line of redirected) console.error(`  ${line}`)
   }
 
   // Always print the summary, even in --quiet mode.

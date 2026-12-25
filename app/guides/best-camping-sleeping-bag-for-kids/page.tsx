@@ -17,7 +17,7 @@ const DESCRIPTION =
   'The best kids sleeping bags for camping in 2026, from a $30 summer bag to a 20°F bag for cold nights, plus the temperature rating your child really needs.'
 const HERO_IMAGE =
   'https://images.unsplash.com/photo-1674230316788-d9c8b92f0d63?w=1400&auto=format&fit=crop&q=80'
-const DATE_MODIFIED = '2026-10-05'
+const DATE_MODIFIED = '2026-12-25'
 
 const FAQS = [
   {
@@ -92,13 +92,13 @@ export default function Page() {
       >
         <QuickAnswer
           tldr="Buy a kid-sized bag rated 10 to 15°F below your coldest forecast night. For most kids, a 20°F bag covers spring through fall."
-          summary="The best all-round kids sleeping bag is the TETON Junior 20°F: it fits kids up to 5 feet 5 inches, weighs about 3 pounds, and is warm enough for spring, fall, and mountain summer nights for around $60. For warm summer trips and sleepovers, the REDCAMP Kids Mummy costs about $30, and the Coleman Kids 45°F is a washable rectangular option. If you want one bag that grows with your child, the Retrospec Dream 25 has an adjustable length. Toddlers from 2T to 4T do best in an arms-out bag like the Kelty Space Cadet, which stays on all night. Whichever you choose, rate the bag 10 to 15°F below the coldest forecast night, put a pad under it, and skip adult bags for small kids, because the empty space at the foot makes them sleep cold."
+          summary="The best all-round kids sleeping bag is the TETON Junior 20°F: it fits kids up to 5 feet 5 inches, weighs about 3 pounds, and is warm enough for spring, fall, and mountain summer nights for around $60. For warm summer trips and sleepovers, the REDCAMP Kids Mummy costs about $30, and the Coleman Kids 50°F is a washable glow-in-the-dark option. If you want one bag that grows with your child, the Retrospec Dream 25 has an adjustable length. Toddlers from 2T to 4T do best in an arms-out bag like the Kelty Space Cadet, which stays on all night. Whichever you choose, rate the bag 10 to 15°F below the coldest forecast night, put a pad under it, and skip adult bags for small kids, because the empty space at the foot makes them sleep cold."
         />
 
         <h2>Top picks at a glance</h2>
         <TopPicksTable
           itemHeader="Sleeping bag"
-          note="Prices and specs checked on Amazon on October 5, 2026. Prices change often."
+          note="Prices and specs checked on Amazon on October 5, 2026, and the Coleman bag on December 25, 2026. Prices change often."
           columns={[
             { key: 'rating', header: 'Rated to' },
             { key: 'fits', header: 'Fits' },
@@ -117,8 +117,8 @@ export default function Page() {
             },
             {
               label: 'Best for sleepovers',
-              productId: 'coleman-kids-45',
-              values: { rating: '45°F', fits: 'Up to 5 ft 5 in', bestFor: 'Sleepovers, cabins, and warm campgrounds' },
+              productId: 'coleman-kids-50-glow',
+              values: { rating: '50°F', fits: 'Up to 5 ft', bestFor: 'Sleepovers, cabins, and warm campgrounds' },
             },
             {
               label: 'Best to grow into',
@@ -210,9 +210,9 @@ export default function Page() {
           <strong>Best for:</strong> summer trips, backyard campouts, and families testing whether camping sticks. <strong>Skip it if:</strong> nights will drop below the mid-40s.
         </p>
 
-        <h3>Best for sleepovers: Coleman Kids 45&deg;F</h3>
+        <h3>Best for sleepovers: Coleman Kids 50&deg;F</h3>
         <p>
-          A simple rectangular bag rated to 45&deg;F for kids up to 5 feet 5 inches. It is machine washable, has a snag-resistant zipper, and two bags can zip together. That makes it a good fit for sleepovers, cabin trips, warm campgrounds, and school trips where kids sleep indoors.
+          A simple glow-in-the-dark bag rated to 50&deg;F for ages 6 and up, to 5 feet tall. It is machine washable, with a no-snag zipper and an inside pocket for a flashlight. That makes it a good fit for sleepovers, cabin trips, warm campgrounds, and school trips where kids sleep indoors.
         </p>
         <p>
           <strong>Best for:</strong> sleepovers and warm nights. <strong>Skip it if:</strong> you are tent camping in spring or fall. Pair it with a liner and warm layers, or step up to a 20 to 25&deg;F bag.
@@ -259,7 +259,7 @@ export default function Page() {
 
         <h2>How we picked</h2>
         <p>
-          We looked for kid-sized bags that are easy to buy on Amazon, in stock, and well reviewed, and that each solve a specific problem: cold nights, a tight budget, sleepovers, growing kids, or toddlers. We checked every listing on October 5, 2026 and only list the ratings, sizes, and features the makers publish.
+          We looked for kid-sized bags that are easy to buy on Amazon, in stock, and well reviewed, and that each solve a specific problem: cold nights, a tight budget, sleepovers, growing kids, or toddlers. We checked every listing on October 5, 2026, replaced the sold-out Coleman 45&deg;F bag with the 50&deg;F version on December 25, 2026, and only list the ratings, sizes, and features the makers publish.
         </p>
 
         <h2>Frequently asked</h2>
