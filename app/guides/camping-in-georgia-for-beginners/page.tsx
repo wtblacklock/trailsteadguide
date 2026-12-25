@@ -285,6 +285,11 @@ export default function Page() {
         <a href="#recommended-gear" className="font-medium underline underline-offset-4">Jump to recommended gear ↓</a>
       </p>
 
+      <p>
+        Heading west? <Link href="/guides/camping-in-alabama-for-beginners">Camping in Alabama</Link> covers the
+        Gulf Coast parks, which are milder in winter than the North Georgia mountains.
+      </p>
+
       <h2>Frequently asked</h2>
       <h3>When is the best time to camp in Georgia?</h3>
       <p>

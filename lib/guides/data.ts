@@ -199,7 +199,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Florida',
     description: 'Why winter is the season, how to manage the bug load, and where the springs are.',
     eyebrow: 'Florida',
-    relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-a-heatwave', 'camping-in-louisiana-for-beginners'],
+    relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-a-heatwave', 'camping-in-louisiana-for-beginners', 'camping-in-alabama-for-beginners'],
   },
   {
     slug: 'camping-in-the-pacific-northwest-for-beginners',
@@ -283,7 +283,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Georgia Camping for Beginners (Heat)',
     metaDescription:
       'Camping in Georgia for beginners: North Georgia mountain parks, Cumberland Island, heat and humidity, bugs, snakes, and the setup that handles it.',
-    relatedGuides: ['camping-in-florida-for-beginners', 'camping-in-a-heatwave', 'camping-in-south-carolina-for-beginners'],
+    relatedGuides: ['camping-in-florida-for-beginners', 'camping-in-a-heatwave', 'camping-in-south-carolina-for-beginners', 'camping-in-alabama-for-beginners'],
   },
   {
     slug: 'camping-in-north-carolina-for-beginners',
@@ -1517,5 +1517,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in Louisiana for beginners: why fall through spring is the season, bayou state parks with cabins, bugs and humidity, and alligator sense.',
     relatedGuides: ['camping-in-texas-for-beginners', 'camping-in-florida-for-beginners', 'state-park-cabin-camping-with-kids'],
+  },
+  {
+    slug: 'camping-in-alabama-for-beginners',
+    category: 'location',
+    title: 'Camping in Alabama for Beginners',
+    description: 'Mild Gulf Coast parks in winter, north Alabama mountain parks in fall and spring, fire ants, and cold fronts.',
+    eyebrow: 'Alabama',
+    shortLabel: 'Alabama',
+    metaTitle: 'Alabama Camping for Beginners (Winter)',
+    metaDescription:
+      'Camping in Alabama for beginners: Gulf Coast parks in winter, north Alabama mountain parks, what to book, and a setup for cool, damp nights.',
+    relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-florida-for-beginners', 'warm-winter-camping-destinations'],
   },
 ]

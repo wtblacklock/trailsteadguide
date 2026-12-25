@@ -287,7 +287,8 @@ export default function Page() {
       <p>
         Camping farther west along the Gulf? Our{' '}
         <Link href="/guides/camping-in-louisiana-for-beginners">Louisiana camping guide</Link> covers the bayou
-        state parks, which share the same cool-season calendar.
+        state parks, and <Link href="/guides/camping-in-alabama-for-beginners">camping in Alabama</Link> covers
+        Gulf State Park. Both share the same cool-season calendar.
       </p>
 
       <h2>Frequently asked</h2>

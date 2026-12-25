@@ -1742,4 +1742,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'thriad-first-aid-430' },
     { slot: 'COOLER', productId: 'coleman-classic-rolling-cooler' },
   ],
+  'camping-in-alabama-for-beginners': [
+    { slot: 'TENT', productId: 'coleman-sundome-4p' },
+    { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'RAIN_GEAR', productId: 'tesorrio-sand-stakes-6pk' },
+    { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
+    { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
+  ],
 }
