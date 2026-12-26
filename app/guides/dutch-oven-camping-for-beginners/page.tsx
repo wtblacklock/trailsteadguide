@@ -75,7 +75,7 @@ export default function Page() {
         lede="A cast iron camp Dutch oven turns a bag of charcoal into an oven, a stew pot, and a dessert maker. If one turned up under the tree this year, here is how to care for it, get the coal count right, and cook four easy first meals with your kids."
         heroImage={{
           src: HERO_IMAGE,
-          alt: 'Heavy lidded cooking pot on a round metal grate over a small wood fire',
+          alt: 'Heavy lidded metal cooking pot outdoors, seen from above',
         }}
         dateModified="2026-12-26"
       >

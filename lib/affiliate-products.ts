@@ -1103,7 +1103,7 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description:
       'Long steel lifter made for loop-handle camp oven lids - keeps hands away from the coals and holds the lid steady so ash stays out of dinner.',
     amazonAsin: 'B00D89IQR4',
-    imageUrl: 'https://m.media-amazon.com/images/I/5180YGieJIL._AC_SL1500_.jpg',
+    imageUrl: 'https://m.media-amazon.com/images/I/61UlzVqsMGL._AC_SL1500_.jpg',
     category: 'comfort',
     templateSlugs: [],
     priceRange: '~$20',
