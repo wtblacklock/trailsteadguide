@@ -1752,4 +1752,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'LIGHTING', productId: 'everbrite-headlamp-5-pack' },
   ],
+  'dutch-oven-camping-for-beginners': [
+    { slot: 'COOKWARE', productId: 'lodge-camp-dutch-oven-12' },
+    { slot: 'COOKWARE', productId: 'lodge-dutch-oven' },
+    { slot: 'COOKWARE', productId: 'lodge-dutch-oven-lid-lifter' },
+    { slot: 'COOKWARE', productId: 'camp-grill-tongs' },
+    { slot: 'COOKWARE', productId: 'temppro-instant-read-thermometer' },
+    { slot: 'COOKWARE', productId: 'heavy-duty-aluminum-foil' },
+  ],
 }

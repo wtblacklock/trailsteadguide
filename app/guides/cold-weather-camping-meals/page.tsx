@@ -235,7 +235,9 @@ export default function Page() {
           <Link href="/compare/cast-iron-skillet-vs-dutch-oven">
             cast iron skillet vs. Dutch oven comparison
           </Link>{' '}
-          breaks it down.
+          breaks it down, and{' '}
+          <Link href="/guides/dutch-oven-camping-for-beginners">Dutch oven camping for beginners</Link> covers
+          the coal count and four easy first recipes.
         </p>
 
         <h2>Keep the food hot once it is cooked</h2>

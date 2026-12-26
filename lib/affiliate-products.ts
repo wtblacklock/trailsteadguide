@@ -1087,6 +1087,28 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     priceRange: '~$70',
   },
   {
+    id: 'lodge-camp-dutch-oven-12',
+    name: 'Lodge 12-inch Camp Dutch Oven, 6 Quart',
+    description:
+      'The family-size camp oven: 12 inches across and 4 inches deep, pre-seasoned cast iron, with legs to sit over coals and a flanged lid that holds them on top. Heavy at about 18 pounds.',
+    amazonAsin: 'B00006JSUH',
+    imageUrl: 'https://m.media-amazon.com/images/I/61MQA-tjSJL._AC_SL1500_.jpg',
+    category: 'comfort',
+    templateSlugs: [],
+    priceRange: '~$80',
+  },
+  {
+    id: 'lodge-dutch-oven-lid-lifter',
+    name: 'Lodge 16-inch Camp Dutch Oven Lid Lifter',
+    description:
+      'Long steel lifter made for loop-handle camp oven lids - keeps hands away from the coals and holds the lid steady so ash stays out of dinner.',
+    amazonAsin: 'B00D89IQR4',
+    imageUrl: 'https://m.media-amazon.com/images/I/61UlzVqsMGL._AC_SL1500_.jpg',
+    category: 'comfort',
+    templateSlugs: [],
+    priceRange: '~$20',
+  },
+  {
     id: 'monofilament-fishing-line-8lb',
     name: 'Berkley Trilene XL Monofilament, 8 lb Test',
     description:
