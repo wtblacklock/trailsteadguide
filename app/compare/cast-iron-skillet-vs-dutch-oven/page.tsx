@@ -231,7 +231,9 @@ export default function Page() {
               The Dutch oven. A dump cake, which is canned fruit, a box of cake mix, and pats of
               butter, bakes under coals in about 45 minutes and is the dessert kids talk about on
               the drive home. The skillet makes a decent giant cookie over a low fire, but it is
-              easier to scorch.
+              easier to scorch. See{' '}
+              <Link href="/guides/dutch-oven-camping-for-beginners">Dutch oven camping for beginners</Link>{' '}
+              for the steps.
             </p>
           </div>
           <div>

@@ -133,6 +133,11 @@ export default function Page() {
           option for a group of kids who each want their own.
         </p>
 
+        <p>
+          Ready for a real baked dessert? A fruit cobbler is the classic first recipe in{' '}
+          <Link href="/guides/dutch-oven-camping-for-beginners">Dutch oven camping for beginners</Link>.
+        </p>
+
         <h2>Keeping kids safe around the coals</h2>
         <ul>
           <li>

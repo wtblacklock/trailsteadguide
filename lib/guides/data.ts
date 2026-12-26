@@ -574,7 +574,7 @@ export const GUIDES: Guide[] = [
     title: 'Campfire Recipes for Kids',
     description: 'Beyond s\'mores: build-your-own foil packets, pie iron sandwiches, and roasting stick foods kids can help make.',
     eyebrow: 'Camp food',
-    relatedGuides: ['how-to-start-a-campfire', 'easy-family-camping-meals', 'camping-meal-plan-family'],
+    relatedGuides: ['how-to-start-a-campfire', 'easy-family-camping-meals', 'camping-meal-plan-family', 'dutch-oven-camping-for-beginners'],
   },
   {
     slug: 'cold-weather-camping-meals',
@@ -585,7 +585,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Cold-Weather Camping Meals for Families',
     metaDescription:
       'Cold-weather camping meals for families: one-pot dinners made at home, a hot-drink station that runs all day, and the bedtime snack that keeps kids warm.',
-    relatedGuides: ['how-to-keep-kids-warm-camping', 'easy-family-camping-meals', 'fall-camping-for-beginners'],
+    relatedGuides: ['how-to-keep-kids-warm-camping', 'easy-family-camping-meals', 'fall-camping-for-beginners', 'dutch-oven-camping-for-beginners'],
   },
   {
     slug: 'how-to-start-a-campfire',
@@ -895,7 +895,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Thanksgiving Camping With Kids: Menu',
     metaDescription:
       'Thanksgiving camping with kids: which campgrounds are still open in late November, a turkey plan that works over coals, and food safety in a cooler.',
-    relatedGuides: ['winter-break-camping-with-kids', 'halloween-camping-with-kids', 'how-to-keep-kids-warm-camping'],
+    relatedGuides: ['winter-break-camping-with-kids', 'halloween-camping-with-kids', 'how-to-keep-kids-warm-camping', 'dutch-oven-camping-for-beginners'],
   },
   {
     slug: 'winter-break-camping-with-kids',
@@ -1529,5 +1529,16 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in Alabama for beginners: Gulf Coast parks in winter, north Alabama mountain parks, what to book, and a setup for cool, damp nights.',
     relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-florida-for-beginners', 'warm-winter-camping-destinations'],
+  },
+  {
+    slug: 'dutch-oven-camping-for-beginners',
+    category: 'basics',
+    title: 'Dutch Oven Camping for Beginners',
+    description: 'Choosing a camp Dutch oven, seasoning and cleanup, the charcoal coal math, and four easy first recipes for a family.',
+    eyebrow: 'Camp food',
+    metaTitle: 'Dutch Oven Camping for Beginners',
+    metaDescription:
+      'Dutch oven camping for beginners: choosing a camp oven, seasoning and cleanup, how many charcoal briquettes go on top and bottom, and four easy recipes.',
+    relatedGuides: ['cold-weather-camping-meals', 'campfire-recipes-for-kids', 'thanksgiving-camping-with-kids'],
   },
 ]

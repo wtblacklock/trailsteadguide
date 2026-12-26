@@ -141,7 +141,8 @@ export default function Page() {
           <Link href="/compare/cast-iron-skillet-vs-dutch-oven">
             cast iron skillet vs. Dutch oven comparison
           </Link>{' '}
-          covers which pan does which job.
+          covers which pan does which job. New to cooking with coals? Start with{' '}
+          <Link href="/guides/dutch-oven-camping-for-beginners">Dutch oven camping for beginners</Link>.
         </p>
         <ul>
           <li>
