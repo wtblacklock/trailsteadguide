@@ -136,7 +136,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Spring',
     description: 'Mud, swing temperatures, and the season opener - what to expect and pack.',
     eyebrow: 'Spring',
-    relatedGuides: ['fall-camping-for-beginners', 'rainy-camping-trips', 'spring-camping-gear-check'],
+    relatedGuides: ['fall-camping-for-beginners', 'rainy-camping-trips', 'spring-camping-gear-check', 'spring-break-camping-with-kids'],
   },
   {
     slug: 'summer-camping-for-beginners',
@@ -657,7 +657,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Recreation.gov Reservation Strategy',
     metaDescription:
       'How recreation.gov actually works: the 6-month rolling window, the 10am ET drop, and what to do when nothing is available. A playbook for beginners.',
-    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'memorial-day-weekend-camping'],
+    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'memorial-day-weekend-camping', 'spring-break-camping-with-kids'],
   },
   {
     slug: 'labor-day-weekend-camping',
@@ -691,7 +691,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Presidents Day Weekend Camping Guide',
     metaDescription:
       'Presidents Day weekend camping with kids: why warm-region sites book first, what is closed up north, a cold-weather fallback plan, and what to pack.',
-    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy', 'mlk-day-weekend-camping'],
+    relatedGuides: ['warm-winter-camping-destinations', 'camping-in-the-snow-with-kids', 'when-do-campgrounds-close', 'recreation-gov-reservation-strategy', 'mlk-day-weekend-camping', 'spring-break-camping-with-kids'],
   },
   {
     slug: 'mlk-day-weekend-camping',
@@ -929,7 +929,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Warm Winter Camping Spots for Families',
     metaDescription:
       'Where to tent camp warm this winter with kids: Florida, the Gulf Coast, south Texas, southern Arizona, and the California deserts, plus when to book.',
-    relatedGuides: ['winter-break-camping-with-kids', 'presidents-day-weekend-camping', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners'],
+    relatedGuides: ['winter-break-camping-with-kids', 'presidents-day-weekend-camping', 'camping-in-florida-for-beginners', 'camping-in-the-desert-southwest-for-beginners', 'spring-break-camping-with-kids'],
   },
   {
     slug: 'camping-in-40-degree-weather',
@@ -1540,5 +1540,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Dutch oven camping for beginners: choosing a camp oven, seasoning and cleanup, how many charcoal briquettes go on top and bottom, and four easy recipes.',
     relatedGuides: ['cold-weather-camping-meals', 'campfire-recipes-for-kids', 'thanksgiving-camping-with-kids'],
+  },
+  {
+    slug: 'spring-break-camping-with-kids',
+    category: 'scenario',
+    title: 'Spring Break Camping With Kids',
+    description: 'Where March is warm enough for a tent, what is still bookable for 2027, and what to do when the campground is full.',
+    eyebrow: 'School break',
+    shortLabel: 'Spring break',
+    metaTitle: 'Spring Break Camping With Kids 2027',
+    metaDescription:
+      'Spring break 2027 camping with kids: where March is warm enough for a tent, how far ahead each state books, and what to do if the campground is full.',
+    relatedGuides: ['spring-camping-for-beginners', 'warm-winter-camping-destinations', 'recreation-gov-reservation-strategy', 'presidents-day-weekend-camping'],
   },
 ]

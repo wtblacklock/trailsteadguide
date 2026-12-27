@@ -100,6 +100,8 @@ export default function Page() {
           <Link href="/guides/winter-break-camping-with-kids">winter break camping with kids</Link>{' '}
           guide covers how to plan a trip around Christmas and New Year&apos;s. Planning the long weekend in February instead? See{' '}
           <Link href="/guides/presidents-day-weekend-camping">Presidents Day weekend camping</Link>.
+          Waiting for March? Read{' '}
+          <Link href="/guides/spring-break-camping-with-kids">spring break camping with kids</Link>.
         </p>
 
         <h2>Florida: the easiest warm winter trip</h2>
