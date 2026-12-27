@@ -1760,4 +1760,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'COOKWARE', productId: 'temppro-instant-read-thermometer' },
     { slot: 'COOKWARE', productId: 'heavy-duty-aluminum-foil' },
   ],
+  'spring-break-camping-with-kids': [
+    { slot: 'SLEEP_BAG', productId: 'teton-junior-20' },
+    { slot: 'SLEEP_SURFACE', productId: 'therm-a-rest-z-lite-sol' },
+    { slot: 'SAFETY', productId: 'aveeno-kids-sunscreen-lotion' },
+    { slot: 'CANOPY', productId: 'crown-shades-10x10-canopy' },
+    { slot: 'RAIN_GEAR', productId: 'tesorrio-sand-stakes-6pk' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+  ],
 }

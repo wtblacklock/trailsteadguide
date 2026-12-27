@@ -100,6 +100,11 @@ export default function Page() {
         <li><strong>Beginner focus:</strong> pick a low-elevation site with a gravel pad, pack as if it&apos;ll rain even when the forecast is clear, bring a 20°F sleeping bag, and check the access-road status before you drive in.</li>
       </ul>
 
+      <p>
+        The exception to empty campgrounds is spring break. Warm-weather parks are packed in March, so see{' '}
+        <Link href="/guides/spring-break-camping-with-kids">spring break camping with kids</Link> if you are heading south that week.
+      </p>
+
       <h2>What makes spring different</h2>
       <h3>Weather</h3>
       <ul>
