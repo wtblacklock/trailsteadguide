@@ -40,7 +40,7 @@ Missing:
 - **National-park-specific plan template** (e.g. "Great Smoky Mountains weekend with kids") — captures one of the fattest beginner intent buckets and slots cleanly under the existing location guides.
 - **Cold-weather plan** — paired naturally with `winter-camping-for-beginners` guide; current plans assume 3-season.
 
-### Guides - Basics (43)
+### Guides - Basics (47)
 Coverage is dense. Most gaps are tactical micro-topics, not whole guides.
 
 Missing (5–8 high-intent titles):
@@ -53,7 +53,7 @@ Missing (5–8 high-intent titles):
 - **Camping on a budget** (separate from the family-budget guide) — single + couple version with annual cost breakdown.
 - ~~**Tent setup intermediate: pitching in wind/slope/uneven ground**~~ - **SHIPPED** 2026-11-17 as `how-to-pitch-a-tent-on-uneven-ground`. The wind half is also covered by `camping-in-high-wind`.
 
-### Guides - Scenario (41)
+### Guides - Scenario (48)
 Family-specific scenarios are well-covered. Broader life-situation scenarios are missing.
 
 Missing (5–8 titles):
@@ -66,7 +66,7 @@ Missing (5–8 titles):
 - **Last-minute / impromptu camping** — what you can pull off with 24-hour notice.
 - **Gear-failure recovery** — what to do when the tent leaks / stove won't light / cooler fails — this is a research-piece topic too.
 
-### Guides - Seasonal (23)
+### Guides - Seasonal (29)
 Four broad seasons plus hunting season, 40-degree weather, eight commercial gift and deal pages, and a nine-guide winter how-to set added this cycle. Sub-seasonal scenarios are no longer thin for winter; they are thin for every other season.
 
 Missing (3–5 titles):
@@ -75,7 +75,7 @@ Missing (3–5 titles):
 - ~~**Pre-season prep / off-season teardown**~~ - **SHIPPED** as `how-to-store-camping-gear` (filed under basics, not seasonal).
 - **First warm-weekend camping** — for family audience emerging from winter, distinct from "spring camping for beginners."
 
-### Guides - Location (21)
+### Guides - Location (23)
 US regions are 70% covered; specific high-traffic states are missing.
 
 Missing (5–8 titles):
