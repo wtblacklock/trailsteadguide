@@ -87,7 +87,7 @@ export const GUIDES: Guide[] = [
     title: 'Summer Camping With Kids',
     description: 'Heat signs kids won’t tell you about, sunscreen logistics, and water play as the daily centerpiece.',
     eyebrow: 'With kids',
-    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'mosquito-safety-at-camp-with-kids'],
+    relatedGuides: ['camping-in-a-heatwave', 'summer-camping-for-beginners', 'mosquito-safety-at-camp-with-kids', 'fourth-of-july-weekend-camping'],
   },
   {
     slug: 'first-night-camping-guide',
@@ -145,7 +145,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Summer',
     description: 'What to expect, what to bring, and how to avoid common mistakes.',
     eyebrow: 'Summer',
-    relatedGuides: ['summer-camping-with-kids', 'camping-in-a-heatwave', 'camping-in-florida-for-beginners'],
+    relatedGuides: ['summer-camping-with-kids', 'camping-in-a-heatwave', 'camping-in-florida-for-beginners', 'fourth-of-july-weekend-camping'],
   },
   {
     slug: 'fall-camping-for-beginners',
@@ -657,7 +657,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Recreation.gov Reservation Strategy',
     metaDescription:
       'How recreation.gov actually works: the 6-month rolling window, the 10am ET drop, and what to do when nothing is available. A playbook for beginners.',
-    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'memorial-day-weekend-camping', 'spring-break-camping-with-kids'],
+    relatedGuides: ['when-do-campgrounds-close', 'labor-day-weekend-camping', 'memorial-day-weekend-camping', 'spring-break-camping-with-kids', 'fourth-of-july-weekend-camping'],
   },
   {
     slug: 'labor-day-weekend-camping',
@@ -668,7 +668,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Labor Day Weekend Camping: What to Expect',
     metaDescription:
       'Labor Day camping: why the good spots filled up months ago, what still has openings, holiday crowd etiquette, and packing for the summer-to-fall turn.',
-    relatedGuides: ['recreation-gov-reservation-strategy', 'columbus-day-weekend-camping', 'memorial-day-weekend-camping'],
+    relatedGuides: ['recreation-gov-reservation-strategy', 'columbus-day-weekend-camping', 'memorial-day-weekend-camping', 'fourth-of-july-weekend-camping'],
   },
   {
     slug: 'columbus-day-weekend-camping',
@@ -1446,7 +1446,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Memorial Day Weekend Camping 2027',
     metaDescription:
       'Memorial Day 2027 camping with kids: when reservations open, what still has openings, early-season closures and bugs, and packing for rain and cold nights.',
-    relatedGuides: ['recreation-gov-reservation-strategy', 'spring-camping-for-beginners', 'labor-day-weekend-camping'],
+    relatedGuides: ['recreation-gov-reservation-strategy', 'spring-camping-for-beginners', 'labor-day-weekend-camping', 'fourth-of-july-weekend-camping'],
   },
   {
     slug: 'spring-camping-gear-check',
@@ -1552,5 +1552,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Spring break 2027 camping with kids: where March is warm enough for a tent, how far ahead each state books, and what to do if the campground is full.',
     relatedGuides: ['spring-camping-for-beginners', 'warm-winter-camping-destinations', 'recreation-gov-reservation-strategy', 'presidents-day-weekend-camping'],
+  },
+  {
+    slug: 'fourth-of-july-weekend-camping',
+    category: 'scenario',
+    title: 'Fourth of July Weekend Camping With Kids',
+    description: 'When to book for 2027, holiday minimum stays, the campground fireworks ban, and seeing a show without wrecking bedtime.',
+    eyebrow: 'Holiday weekend',
+    shortLabel: 'Fourth of July',
+    metaTitle: 'Fourth of July Weekend Camping 2027',
+    metaDescription:
+      'July 4 camping with kids in 2027: the exact day sites open, holiday minimum stays, the campground fireworks ban, and how to see a show and still sleep.',
+    relatedGuides: ['recreation-gov-reservation-strategy', 'summer-camping-with-kids', 'memorial-day-weekend-camping', 'labor-day-weekend-camping'],
   },
 ]

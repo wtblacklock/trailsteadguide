@@ -179,7 +179,8 @@ export default function Page() {
           Monday. Kids do better when they know that ahead of time. Keep them on your own site and off
           neighbors&apos; sites, and keep quiet hours even if the next site does not. If solitude matters
           more than the date, the weekend after Memorial Day is often much quieter. For the other big
-          summer holiday weekend, see{' '}
+          summer holiday weekends, see{' '}
+          <Link href="/guides/fourth-of-july-weekend-camping">Fourth of July weekend camping</Link> and{' '}
           <Link href="/guides/labor-day-weekend-camping">Labor Day weekend camping</Link>.
         </p>
 
