@@ -6,7 +6,7 @@
 export type GuideDates = { datePublished: string; dateModified: string }
 
 export const GUIDE_DATES: Record<string, GuideDates> = {
-  'camping-in-alabama-for-beginners': { datePublished: '2026-12-25', dateModified: '2026-12-25' },
+  'camping-in-alabama-for-beginners': { datePublished: '2026-12-25', dateModified: '2026-12-28' },
   'camping-in-louisiana-for-beginners': { datePublished: '2026-12-24', dateModified: '2026-12-24' },
   'dutch-oven-camping-for-beginners': { datePublished: '2026-12-26', dateModified: '2026-12-26' },
   'spring-break-camping-with-kids': { datePublished: '2026-12-27', dateModified: '2026-12-27' },
@@ -43,7 +43,7 @@ export const GUIDE_DATES: Record<string, GuideDates> = {
   'camping-in-georgia-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-10-05' },
   'camping-in-high-wind': { datePublished: '2026-10-05', dateModified: '2026-10-26' },
   'camping-in-michigan-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-09-02' },
-  'camping-in-montana-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-10-05' },
+  'camping-in-montana-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-12-28' },
   'camping-in-new-york-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-09-02' },
   'camping-in-north-carolina-for-beginners': { datePublished: '2026-10-05', dateModified: '2026-10-05' },
   'camping-in-pennsylvania-for-beginners': { datePublished: '2026-09-02', dateModified: '2026-10-06' },

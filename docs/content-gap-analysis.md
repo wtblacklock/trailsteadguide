@@ -1,6 +1,6 @@
 # Content Gap Analysis — Trailstead Guide
 
-A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-12-14 against `main` at `60a162d` (previous baseline: 2026-11-02). Counts refreshed 2026-12-21 against `main` at `d3ca4fb`: 12 guides landed in the week (128 to 140), detail below.
+A backlog-shaped audit of the current content surface, what's missing, and what's worth shipping next. Snapshot re-baselined 2026-12-14 against `main` at `60a162d` (previous baseline: 2026-11-02). Counts refreshed 2026-12-21 against `main` at `d3ca4fb`: 12 guides landed in the week (128 to 140), detail below. Refreshed again 2026-12-28 against `main` at `d686fd2`: 7 more guides (140 to 147).
 
 ---
 
@@ -9,11 +9,11 @@ A backlog-shaped audit of the current content surface, what's missing, and what'
 | Area | Count | Status |
 |---|---|---|
 | Plans | 4 | Foundation set, all introductory (backyard / first night / first weekend / family basecamp). No intermediate or activity-specific. Unchanged for three baselines. |
-| Guides - total | 140 | 2026-12-21: up 12 from 128. New: `how-to-insulate-a-tent-for-winter`, `winter-camping-packing-list`, `snowshoeing-with-kids`, `new-years-eve-camping-with-kids`, `mlk-day-weekend-camping`, `memorial-day-weekend-camping`, `spring-camping-gear-check`, `propane-fire-pit-vs-wood-campfire-camping` and four health guides (snakes, mosquitoes, giardia, bee and wasp stings). Previous note:  Up from 98 on 2026-11-02. Thirty more guides in six weeks, the largest absolute jump in the series. The cycle is almost entirely one theme: **winter**. Fourteen of the thirty are cold-weather how-tos (feet, water, batteries, tent warmth, winter campsite choice, frozen ground, snow with kids, hypothermia, winter activities, wet-wood fire, drying gear, waterproofing, sleeping-bag washing, liners). The rest are three health-and-safety guides (ticks, poison ivy, water safety), two compares, one state guide (SC), one holiday (Presidents Day), one event (First Day Hikes) and one permit guide (national forest Christmas tree). |
-| Guides - Basics | 45 | 2026-12-21: +2 (tent insulation, propane vs wood). Previous note:  Up from 33. Ten added, mostly gear-care and fire micro-topics: `how-to-pitch-a-tent-on-uneven-ground` (closes a named backlog gap), `how-to-put-out-a-campfire`, `how-to-start-a-fire-with-wet-wood`, `how-to-set-up-a-camping-tarp`, `how-to-dry-wet-gear-camping`, `how-to-waterproof-a-tent`, `how-to-wash-a-sleeping-bag`, `how-to-stake-a-tent-in-frozen-ground`, `are-sleeping-bag-liners-worth-it`, `sleeping-bag-temperature-ratings-explained`. Still the densest category. |
-| Guides - Scenario | 47 | 2026-12-21: +6 (four health guides, MLK Day, Memorial Day). Previous note:  Up from 32. Nine added: `hypothermia-and-frostbite-in-kids`, `ticks-and-lyme-disease-in-kids`, `poison-ivy-oak-and-sumac-in-kids`, `water-safety-at-camp-with-kids`, `nighttime-bathroom-trips-camping-with-kids`, `how-to-get-kids-to-sleep-camping`, `winter-camping-activities-for-kids`, `camping-with-another-family`, `presidents-day-weekend-camping`. A coherent new child-health-and-safety cluster of four is the real story here. Broader life-situation scenarios (group of 10+, mobility, allergy, pregnancy, sober) are still absent after five baselines. |
-| Guides - Seasonal | 27 | 2026-12-21: +4 (winter packing list, snowshoeing, New Year's Eve, spring gear check). Previous note:  Up from 13, the fastest-growing category for a third baseline. Ten added, and this time only one is commercial (`camping-gifts-for-teens`). The other nine are genuinely seasonal: `how-to-keep-feet-warm-camping`, `how-to-stay-warm-in-a-tent-at-night`, `how-to-choose-a-winter-campsite`, `how-to-keep-water-from-freezing-camping`, `how-to-keep-batteries-warm-camping`, `camping-in-the-snow-with-kids`, `warm-winter-camping-destinations`, `first-day-hikes-with-kids`, `national-forest-christmas-tree-permit`. The commercial share therefore improved, from 7/13 to 8/23. But the taxonomy problem did not go away, it changed shape: see the cold-weather routing note below. |
-| Guides - Location | 21 | Up from 20. `camping-in-south-carolina-for-beginners` shipped. 8 US regions + best-state-parks roundup + 12 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, SC, plus the Ozarks as a cross-state region; TX, CA, CO and FL also have their own). WA, OR and TN remain the named second-wave gaps for a third baseline. |
+| Guides - total | 147 | 2026-12-28: up 7 from 140. New: `winter-hiking-with-kids`, `how-to-warm-up-a-sleeping-bag`, `how-to-use-a-propane-camp-stove`, `camping-in-louisiana-for-beginners`, `camping-in-alabama-for-beginners`, `dutch-oven-camping-for-beginners`, `spring-break-camping-with-kids`. Previous note: 2026-12-21: up 12 from 128. New: `how-to-insulate-a-tent-for-winter`, `winter-camping-packing-list`, `snowshoeing-with-kids`, `new-years-eve-camping-with-kids`, `mlk-day-weekend-camping`, `memorial-day-weekend-camping`, `spring-camping-gear-check`, `propane-fire-pit-vs-wood-campfire-camping` and four health guides (snakes, mosquitoes, giardia, bee and wasp stings). Previous note:  Up from 98 on 2026-11-02. Thirty more guides in six weeks, the largest absolute jump in the series. The cycle is almost entirely one theme: **winter**. Fourteen of the thirty are cold-weather how-tos (feet, water, batteries, tent warmth, winter campsite choice, frozen ground, snow with kids, hypothermia, winter activities, wet-wood fire, drying gear, waterproofing, sleeping-bag washing, liners). The rest are three health-and-safety guides (ticks, poison ivy, water safety), two compares, one state guide (SC), one holiday (Presidents Day), one event (First Day Hikes) and one permit guide (national forest Christmas tree). |
+| Guides - Basics | 47 | 2026-12-28: +2. Previous note: 2026-12-21: +2 (tent insulation, propane vs wood). Previous note:  Up from 33. Ten added, mostly gear-care and fire micro-topics: `how-to-pitch-a-tent-on-uneven-ground` (closes a named backlog gap), `how-to-put-out-a-campfire`, `how-to-start-a-fire-with-wet-wood`, `how-to-set-up-a-camping-tarp`, `how-to-dry-wet-gear-camping`, `how-to-waterproof-a-tent`, `how-to-wash-a-sleeping-bag`, `how-to-stake-a-tent-in-frozen-ground`, `are-sleeping-bag-liners-worth-it`, `sleeping-bag-temperature-ratings-explained`. Still the densest category. |
+| Guides - Scenario | 48 | 2026-12-28: +1. Previous note: 2026-12-21: +6 (four health guides, MLK Day, Memorial Day). Previous note:  Up from 32. Nine added: `hypothermia-and-frostbite-in-kids`, `ticks-and-lyme-disease-in-kids`, `poison-ivy-oak-and-sumac-in-kids`, `water-safety-at-camp-with-kids`, `nighttime-bathroom-trips-camping-with-kids`, `how-to-get-kids-to-sleep-camping`, `winter-camping-activities-for-kids`, `camping-with-another-family`, `presidents-day-weekend-camping`. A coherent new child-health-and-safety cluster of four is the real story here. Broader life-situation scenarios (group of 10+, mobility, allergy, pregnancy, sober) are still absent after five baselines. |
+| Guides - Seasonal | 29 | 2026-12-28: +2. Previous note: 2026-12-21: +4 (winter packing list, snowshoeing, New Year's Eve, spring gear check). Previous note:  Up from 13, the fastest-growing category for a third baseline. Ten added, and this time only one is commercial (`camping-gifts-for-teens`). The other nine are genuinely seasonal: `how-to-keep-feet-warm-camping`, `how-to-stay-warm-in-a-tent-at-night`, `how-to-choose-a-winter-campsite`, `how-to-keep-water-from-freezing-camping`, `how-to-keep-batteries-warm-camping`, `camping-in-the-snow-with-kids`, `warm-winter-camping-destinations`, `first-day-hikes-with-kids`, `national-forest-christmas-tree-permit`. The commercial share therefore improved, from 7/13 to 8/23. But the taxonomy problem did not go away, it changed shape: see the cold-weather routing note below. |
+| Guides - Location | 23 | 2026-12-28: +2 (Louisiana, Alabama). WA, OR and TN are still open. Previous note: Up from 20. `camping-in-south-carolina-for-beginners` shipped. 8 US regions + best-state-parks roundup + 12 single-state guides (NY, MI, PA, GA, WI, WY, MT, UT, AZ, NC, SC, plus the Ozarks as a cross-state region; TX, CA, CO and FL also have their own). WA, OR and TN remain the named second-wave gaps for a third baseline. |
 | Skills | 68 / 12 categories | Unchanged for a **fourth** baseline. Foundational and intermediate layers are solid; Leave No Trace and Camp Hygiene (backlog #10, #11) still absent. The skills surface has now been static while the guide catalogue grew from 66 to 128. |
 | Activities | 37 / 8 categories | Unchanged for a second baseline, landing pages included. Water-based category still missing (backlog #15). |
 | Comparison pages | 20 | Up from 18. `foam-vs-inflatable-sleeping-pad` and `cast-iron-skillet-vs-dutch-oven` added. Note that `lantern-vs-headlamp-vs-flashlight` has been live since before the last baseline and was still listed as missing; it is marked shipped below. |
@@ -40,7 +40,7 @@ Missing:
 - **National-park-specific plan template** (e.g. "Great Smoky Mountains weekend with kids") — captures one of the fattest beginner intent buckets and slots cleanly under the existing location guides.
 - **Cold-weather plan** — paired naturally with `winter-camping-for-beginners` guide; current plans assume 3-season.
 
-### Guides - Basics (43)
+### Guides - Basics (47)
 Coverage is dense. Most gaps are tactical micro-topics, not whole guides.
 
 Missing (5–8 high-intent titles):
@@ -53,7 +53,7 @@ Missing (5–8 high-intent titles):
 - **Camping on a budget** (separate from the family-budget guide) — single + couple version with annual cost breakdown.
 - ~~**Tent setup intermediate: pitching in wind/slope/uneven ground**~~ - **SHIPPED** 2026-11-17 as `how-to-pitch-a-tent-on-uneven-ground`. The wind half is also covered by `camping-in-high-wind`.
 
-### Guides - Scenario (41)
+### Guides - Scenario (48)
 Family-specific scenarios are well-covered. Broader life-situation scenarios are missing.
 
 Missing (5–8 titles):
@@ -66,7 +66,7 @@ Missing (5–8 titles):
 - **Last-minute / impromptu camping** — what you can pull off with 24-hour notice.
 - **Gear-failure recovery** — what to do when the tent leaks / stove won't light / cooler fails — this is a research-piece topic too.
 
-### Guides - Seasonal (23)
+### Guides - Seasonal (29)
 Four broad seasons plus hunting season, 40-degree weather, eight commercial gift and deal pages, and a nine-guide winter how-to set added this cycle. Sub-seasonal scenarios are no longer thin for winter; they are thin for every other season.
 
 Missing (3–5 titles):
@@ -75,7 +75,7 @@ Missing (3–5 titles):
 - ~~**Pre-season prep / off-season teardown**~~ - **SHIPPED** as `how-to-store-camping-gear` (filed under basics, not seasonal).
 - **First warm-weekend camping** — for family audience emerging from winter, distinct from "spring camping for beginners."
 
-### Guides - Location (21)
+### Guides - Location (23)
 US regions are 70% covered; specific high-traffic states are missing.
 
 Missing (5–8 titles):

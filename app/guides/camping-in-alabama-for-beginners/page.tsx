@@ -51,7 +51,7 @@ export default function Page() {
           },
           {
             q: 'Where should a beginner camp in Alabama?',
-            a: 'An Alabama State Parks campground close to home. On the coast, Gulf State Park in Gulf Shores has a large full-hookup campground about 1.5 miles from the beach, and tents are allowed on every site. In the north, Oak Mountain near Birmingham, Monte Sano near Huntsville, DeSoto near Fort Payne, Cheaha at the highest point in the state, and Lake Guntersville all have developed campgrounds. Reserve through the Alabama State Parks site, up to a year ahead.',
+            a: 'An Alabama State Parks campground close to home. On the coast, Gulf State Park in Gulf Shores has a large full-hookup campground about 1.5 miles from the beach, and tents are allowed on every site. In the north, Oak Mountain near Birmingham, Monte Sano near Huntsville, DeSoto near Fort Payne, Cheaha at the highest point in the state, and Lake Guntersville all have developed campgrounds. Reserve through the Alabama State Parks site, up to 13 months ahead if you live in Alabama and 12 months ahead if you do not.',
           },
           {
             q: 'Can you camp on the beach in Alabama?',
@@ -84,7 +84,7 @@ export default function Page() {
       >
         <QuickAnswer
           tldr="Camp October through April. Pick Gulf State Park for a mild winter beach trip, or a north Alabama mountain park for fall or spring. Pack for the low, not the high."
-          summary="Alabama camping works best from October through April, when the summer heat, humidity, and bugs have backed off. The state splits into two beginner trips. On the Gulf Coast, Gulf State Park in Gulf Shores has a large full-hookup campground about 1.5 miles from the beach, with tents allowed on every site. Winter highs there average in the 60s and lows in the 40s, though a cold front can bring a much colder night. In north Alabama, Oak Mountain, Monte Sano, DeSoto, Cheaha, and Lake Guntersville state parks offer wooded campgrounds and trails, but January nights there average close to freezing. Book through the Alabama State Parks site, up to a year ahead, and expect a two-night weekend minimum at many parks. Bring a sleeping bag rated well below the forecast low, an insulated pad, and a storm plan, and check the ground for fire ants before you pitch."
+          summary="Alabama camping works best from October through April, when the summer heat, humidity, and bugs have backed off. The state splits into two beginner trips. On the Gulf Coast, Gulf State Park in Gulf Shores has a large full-hookup campground about 1.5 miles from the beach, with tents allowed on every site. Winter highs there average in the 60s and lows in the 40s, though a cold front can bring a much colder night. In north Alabama, Oak Mountain, Monte Sano, DeSoto, Cheaha, and Lake Guntersville state parks offer wooded campgrounds and trails, but January nights there average close to freezing. Book through the Alabama State Parks site, up to 13 months ahead for Alabama residents and 12 for everyone else, and expect a two-night weekend minimum at many parks. Bring a sleeping bag rated well below the forecast low, an insulated pad, and a storm plan, and check the ground for fire ants before you pitch."
         />
 
         <h2>What camping in Alabama is actually like</h2>
@@ -248,7 +248,8 @@ export default function Page() {
         <ul>
           <li>
             <strong>Alabama State Parks.</strong> The default first-trip choice. Reserve online
-            through the Alabama State Parks site up to a year ahead. Many parks require two nights on
+            through the Alabama State Parks site up to 13 months ahead if you live in Alabama, or 12
+            months ahead from out of state. Many parks require two nights on
             weekends and three on major holidays. Cancel more than 72 hours before arrival and you get
             everything back except a small booking fee ($5.25 when we checked).
           </li>
