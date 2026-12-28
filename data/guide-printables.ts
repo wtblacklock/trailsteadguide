@@ -92,4 +92,8 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'propane-fire-pit-vs-wood-campfire-camping': ['fire-starting-checklist'],
   'winter-hiking-with-kids': ['nature-scavenger-hunt-card', 'camp-first-aid-quick-reference'],
   'how-to-warm-up-a-sleeping-bag': ['camp-first-aid-quick-reference'],
+  'dutch-oven-camping-for-beginners': ['camp-cooking-conversion-card', 'fire-starting-checklist'],
+  'spring-break-camping-with-kids': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
+  'camping-in-louisiana-for-beginners': ['weather-signs-field-card', 'animal-track-id-card'],
+  'camping-in-alabama-for-beginners': ['weather-signs-field-card', 'animal-track-id-card'],
 }

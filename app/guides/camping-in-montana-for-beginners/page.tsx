@@ -51,7 +51,7 @@ export default function Page() {
           },
           {
             q: 'Do I need a vehicle reservation for Glacier National Park?',
-            a: 'Not in 2026. Glacier suspended its vehicle reservation system for the 2026 season, the first time in five years that no advance vehicle reservation is needed to drive Going-to-the-Sun Road. You still need a valid park entrance pass. The park added other congestion measures instead, including a three-hour parking limit at Logan Pass and a reservation-only shuttle on Going-to-the-Sun Road, with next-day shuttle reservations released daily on recreation.gov. This system has changed nearly every year, so confirm the current rules at nps.gov/glac before you travel.',
+            a: 'Not in 2027. Glacier has announced that no vehicle reservation is required anywhere in the park for summer 2027, the second summer in a row without one. You still need a valid park entrance pass. Logan Pass parking for private vehicles is limited to three hours from July 7 through September 12, 2027, and the Logan Pass shuttle is ticket-only. Shuttle tickets go on sale at recreation.gov on June 7, up to 30 days ahead, with next-day tickets released each evening starting July 6. These rules have changed nearly every year, so confirm the current rules at nps.gov/glac before you travel.',
           },
           {
             q: 'Is Montana grizzly country?',
@@ -90,8 +90,8 @@ export default function Page() {
       }}
     >
       <QuickAnswer
-        tldr="Season is late June to mid-September. No Glacier vehicle reservation in 2026, but check nps.gov/glac. Bear spray on your hip, and watch the smoke forecast in August."
-        summary="Montana&apos;s mountain camping season runs late June through mid-September, with snow closing the high country on both ends. Glacier suspended its vehicle reservation requirement for 2026, so you only need an entrance pass to drive Going-to-the-Sun Road, though Logan Pass now has a three-hour parking limit and the shuttle is reservation-only. That system has changed almost every year, so verify before you go. Glacier campgrounds book through recreation.gov and Many Glacier is the hardest. Western Montana is grizzly country: bear spray on your body, everything scented in a bear box or the car. The underrated planning factor is wildfire smoke, which can settle into valleys through August and September, so check airnow.gov before you leave and expect fire restrictions."
+        tldr="Season is late June to mid-September. No Glacier vehicle reservation in 2027, but check nps.gov/glac. Bear spray on your hip, and watch the smoke forecast in August."
+        summary="Montana&apos;s mountain camping season runs late June through mid-September, with snow closing the high country on both ends. Glacier will not require vehicle reservations in summer 2027, so you only need an entrance pass to drive Going-to-the-Sun Road, though Logan Pass has a three-hour parking limit in peak season and the shuttle is ticket-only. That system has changed almost every year, so verify before you go. Glacier campgrounds book through recreation.gov and Many Glacier is the hardest. Western Montana is grizzly country: bear spray on your body, everything scented in a bear box or the car. The underrated planning factor is wildfire smoke, which can settle into valleys through August and September, so check airnow.gov before you leave and expect fire restrictions."
       />
       <h2>What camping in Montana is actually like</h2>
       <ul>
@@ -104,8 +104,8 @@ export default function Page() {
       <h2>What&apos;s different about camping in Montana</h2>
       <h3>Glacier access rules change almost every year</h3>
       <ul>
-        <li>For 2026, no vehicle reservation is required to drive Going-to-the-Sun Road. You still need a park entrance pass.</li>
-        <li>Logan Pass parking is limited to three hours, and the Going-to-the-Sun shuttle runs reservation-only, with next-day reservations released daily on recreation.gov.</li>
+        <li>For summer 2027, no vehicle reservation is required anywhere in the park, including Going-to-the-Sun Road. You still need a park entrance pass.</li>
+        <li>Logan Pass parking is limited to three hours from July 7 through September 12, 2027, and the Logan Pass shuttle is ticket-only. Tickets open on recreation.gov on June 7 at 8 a.m. Mountain time, up to 30 days ahead, and next-day tickets are released at 7 p.m. daily starting July 6.</li>
         <li>Going-to-the-Sun Road opens in full only after the alpine section is cleared, usually late June or early July. Do not plan a June trip around driving it end to end.</li>
         <li>Because this has changed nearly every season, check <a href="https://www.nps.gov/glac/" rel="noopener" target="_blank">nps.gov/glac</a> in the week before you travel rather than trusting an article, including this one.</li>
       </ul>
@@ -222,7 +222,7 @@ export default function Page() {
           <strong>Planning a June trip around Going-to-the-Sun Road.</strong> The alpine section usually does not open until late June or early July. People book the trip, arrive, and find the road closed at Avalanche Creek.
         </li>
         <li>
-          <strong>Assuming last year&apos;s Glacier entry rules still apply.</strong> They have changed nearly every season. In 2026 there is no vehicle reservation, but Logan Pass parking is capped and the shuttle needs a reservation. Check the park site the week you travel.
+          <strong>Assuming last year&apos;s Glacier entry rules still apply.</strong> They have changed nearly every season. In 2027 there is no vehicle reservation, but Logan Pass parking is capped and the shuttle needs a ticket. Check the park site the week you travel.
         </li>
         <li>
           <strong>Ignoring the smoke forecast.</strong> August and September trips can land in genuinely unhealthy air. Check airnow.gov before you leave and keep a backup destination in mind.
@@ -290,7 +290,7 @@ export default function Page() {
       </p>
       <h3>Do I need a vehicle reservation for Glacier?</h3>
       <p>
-        Not in 2026 - the park suspended the requirement, though you still need an entrance pass. Logan Pass parking is capped at three hours and the shuttle is reservation-only. Confirm at nps.gov/glac, because this changes almost every year.
+        Not in 2027. The park is not requiring them anywhere in summer 2027, though you still need an entrance pass. Logan Pass parking is capped at three hours from July 7 through September 12, and the shuttle is ticket-only, with tickets on sale from June 7. Confirm at nps.gov/glac, because this changes almost every year.
       </p>
       <h3>Is Montana grizzly country?</h3>
       <p>
