@@ -1768,4 +1768,13 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'RAIN_GEAR', productId: 'tesorrio-sand-stakes-6pk' },
     { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
   ],
+  'fourth-of-july-weekend-camping': [
+    { slot: 'CANOPY', productId: 'crown-shades-10x10-canopy' },
+    { slot: 'HOT_GEAR', productId: 'vosfeel-camping-fan' },
+    { slot: 'KID_GEAR', productId: 'glow-stick-necklaces-bulk' },
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'COOLER', productId: 'coleman-classic-rolling-cooler' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'SAFETY', productId: 'aveeno-kids-sunscreen-lotion' },
+  ],
 }
