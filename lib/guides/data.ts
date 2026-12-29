@@ -226,7 +226,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Appalachians',
     description: 'Smokies, Blue Ridge, fall foliage rush, ticks, and the densest bear country in the country.',
     eyebrow: 'Appalachia',
-    relatedGuides: ['fall-foliage-camping-with-kids', 'camping-in-the-northeast-for-beginners', 'fall-camping-for-beginners'],
+    relatedGuides: ['fall-foliage-camping-with-kids', 'camping-in-the-northeast-for-beginners', 'fall-camping-for-beginners', 'camping-in-tennessee-for-beginners'],
   },
   {
     slug: 'camping-in-the-northeast-for-beginners',
@@ -295,7 +295,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'North Carolina Camping for Beginners',
     metaDescription:
       'Camping in North Carolina for beginners: Blue Ridge state parks, fall color, cold mountain nights, bears, the Outer Banks, and the setup that handles it.',
-    relatedGuides: ['camping-in-the-appalachians-for-beginners', 'camping-in-south-carolina-for-beginners', 'camping-in-bear-country-with-kids'],
+    relatedGuides: ['camping-in-the-appalachians-for-beginners', 'camping-in-south-carolina-for-beginners', 'camping-in-bear-country-with-kids', 'camping-in-tennessee-for-beginners'],
   },
   {
     slug: 'camping-in-wisconsin-for-beginners',
@@ -1528,7 +1528,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Alabama Camping for Beginners (Winter)',
     metaDescription:
       'Camping in Alabama for beginners: Gulf Coast parks in winter, north Alabama mountain parks, what to book, and a setup for cool, damp nights.',
-    relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-florida-for-beginners', 'warm-winter-camping-destinations'],
+    relatedGuides: ['camping-in-georgia-for-beginners', 'camping-in-florida-for-beginners', 'warm-winter-camping-destinations', 'camping-in-tennessee-for-beginners'],
   },
   {
     slug: 'dutch-oven-camping-for-beginners',
@@ -1564,5 +1564,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'July 4 camping with kids in 2027: the exact day sites open, holiday minimum stays, the campground fireworks ban, and how to see a show and still sleep.',
     relatedGuides: ['recreation-gov-reservation-strategy', 'summer-camping-with-kids', 'memorial-day-weekend-camping', 'labor-day-weekend-camping'],
+  },
+  {
+    slug: 'camping-in-tennessee-for-beginners',
+    category: 'location',
+    title: 'Camping in Tennessee for Beginners',
+    description: 'Free-entry state parks, the waterfall-cut Cumberland Plateau, Smokies basics, what to book for 2027, and the seasons that work for a first family trip.',
+    eyebrow: 'Tennessee',
+    shortLabel: 'Tennessee',
+    metaTitle: 'Tennessee Camping for Beginners',
+    metaDescription:
+      'Camping in Tennessee for beginners: free-entry state parks, Smokies campgrounds, when to book for 2027, spring storms, and what cold nights call for.',
+    relatedGuides: ['camping-in-the-appalachians-for-beginners', 'camping-in-north-carolina-for-beginners', 'best-state-parks-for-families'],
   },
 ]

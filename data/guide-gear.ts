@@ -1777,4 +1777,15 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
     { slot: 'SAFETY', productId: 'aveeno-kids-sunscreen-lotion' },
   ],
+  'camping-in-tennessee-for-beginners': [
+    { slot: 'TENT', productId: 'coleman-sundome-4p' },
+    { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
+    { slot: 'SLEEP_BAG', productId: 'coleman-brazos-bag' },
+    { slot: 'SLEEP_SURFACE', productId: 'mondoking-3d-pad' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'HEADLAMP', productId: 'black-diamond-spot-400' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
+  ],
 }

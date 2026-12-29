@@ -97,4 +97,5 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'spring-break-camping-with-kids': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
   'camping-in-louisiana-for-beginners': ['weather-signs-field-card', 'animal-track-id-card'],
   'camping-in-alabama-for-beginners': ['weather-signs-field-card', 'animal-track-id-card'],
+  'camping-in-tennessee-for-beginners': ['weather-signs-field-card', 'animal-track-id-card'],
 }

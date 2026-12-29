@@ -8,6 +8,7 @@ export type GuideDates = { datePublished: string; dateModified: string }
 export const GUIDE_DATES: Record<string, GuideDates> = {
   'camping-in-alabama-for-beginners': { datePublished: '2026-12-25', dateModified: '2026-12-28' },
   'camping-in-louisiana-for-beginners': { datePublished: '2026-12-24', dateModified: '2026-12-24' },
+  'camping-in-tennessee-for-beginners': { datePublished: '2026-12-29', dateModified: '2026-12-29' },
   'dutch-oven-camping-for-beginners': { datePublished: '2026-12-26', dateModified: '2026-12-26' },
   'fourth-of-july-weekend-camping': { datePublished: '2026-12-28', dateModified: '2026-12-28' },
   'spring-break-camping-with-kids': { datePublished: '2026-12-27', dateModified: '2026-12-27' },
