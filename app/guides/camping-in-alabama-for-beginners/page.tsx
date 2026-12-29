@@ -345,7 +345,8 @@ export default function Page() {
         </ol>
         <p>
           If you are planning a regional trip, the neighboring guides to{' '}
-          <Link href="/guides/camping-in-georgia-for-beginners">camping in Georgia</Link> and{' '}
+          <Link href="/guides/camping-in-georgia-for-beginners">camping in Georgia</Link>,{' '}
+          <Link href="/guides/camping-in-tennessee-for-beginners">camping in Tennessee</Link>, and{' '}
           <Link href="/guides/camping-in-florida-for-beginners">camping in Florida</Link> cover
           similar seasons and wildlife, and{' '}
           <Link href="/guides/warm-winter-camping-destinations">warm winter camping destinations</Link>{' '}
