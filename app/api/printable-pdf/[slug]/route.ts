@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import type { Page } from 'puppeteer-core'
 import { getPrintableBySlug } from '@/lib/printables'
 import { launchBrowser } from '@/lib/pdf/render'
 import { SITE_URL } from '@/lib/seo'
@@ -26,16 +27,16 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
     const browser = await launchBrowser()
     try {
       const page = await browser.newPage()
+      // Wikimedia throttles anonymous bots, so say who is asking.
+      await page.setUserAgent({
+        userAgent: `${await browser.userAgent()} TrailsteadGuidePDF/1.0 (+${SITE_URL})`,
+      })
       const res = await page.goto(`${origin}${printPath}`, { waitUntil: 'load', timeout: 30_000 })
       if (!res?.ok()) throw new Error(`print page answered ${res?.status()}`)
+      await addEmojiWebFont(page)
+      const missing = await retryBrokenImages(page)
+      if (missing.length > 0) throw new Error(`images did not load: ${missing.join(', ')}`)
       await page.evaluate(() => document.fonts.ready.then(() => undefined))
-      const missing = await page.evaluate(
-        () =>
-          Array.from(document.querySelectorAll<HTMLImageElement>('.printable-print img')).filter(
-            (img) => !(img.complete && img.naturalWidth > 0),
-          ).length,
-      )
-      if (missing > 0) throw new Error(`${missing} image(s) did not load`)
       const pdf = await page.pdf({ printBackground: true, preferCSSPageSize: true })
       return new NextResponse(new Uint8Array(pdf), {
         headers: {
@@ -55,4 +56,41 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
       headers: { 'Cache-Control': 'no-store' },
     })
   }
+}
+
+/** The serverless Chromium ships no emoji font, so emoji would print as empty boxes. */
+async function addEmojiWebFont(page: Page) {
+  await page.addStyleTag({ url: 'https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=block' })
+  await page.evaluate(async () => {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    const loads: Promise<unknown>[] = []
+    while (walker.nextNode()) {
+      const text = walker.currentNode.nodeValue ?? ''
+      const el = walker.currentNode.parentElement
+      if (!el || !/\p{Extended_Pictographic}/u.test(text)) continue
+      el.style.fontFamily = `${getComputedStyle(el).fontFamily}, "Noto Color Emoji"`
+      loads.push(document.fonts.load('16px "Noto Color Emoji"', text))
+    }
+    await Promise.all(loads)
+  })
+}
+
+/** Reloads images that failed, waiting longer each round. Returns the ones that never loaded. */
+async function retryBrokenImages(page: Page): Promise<string[]> {
+  return page.evaluate(async () => {
+    const broken = () =>
+      Array.from(document.querySelectorAll<HTMLImageElement>('.printable-print img')).filter(
+        (img) => !(img.complete && img.naturalWidth > 0),
+      )
+    for (let round = 1; round <= 4 && broken().length > 0; round++) {
+      await new Promise((r) => setTimeout(r, round * 1500))
+      for (const img of broken()) {
+        const src = img.src
+        img.src = ''
+        img.src = src
+        await img.decode().catch(() => undefined)
+      }
+    }
+    return broken().map((img) => img.src)
+  })
 }
