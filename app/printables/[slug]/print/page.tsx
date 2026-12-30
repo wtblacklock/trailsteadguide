@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { PRINTABLES, getPrintableBySlug } from '@/lib/printables'
 import { pageMetadata, titleWithQualifier } from '@/lib/seo'
 import { ARTWORK_RENDERERS } from '@/lib/printables/artwork-renderers'
+import { getNextPicks } from '@/lib/printables/next-picks'
+import PrintableCardGrid from '@/components/printables/PrintableCardGrid'
+import PrintableDownloadButton from '@/components/printables/PrintableDownloadButton'
 import PrintTrigger from '@/components/printables/PrintTrigger'
 
 export function generateStaticParams() {
@@ -41,9 +44,11 @@ export default async function PrintablePrintPage({
 }) {
   const { slug } = await params
   const printable = getPrintableBySlug(slug)
-  if (!printable) notFound()
+  const picks = getNextPicks(slug)
+  if (!printable || !picks) notFound()
 
   return (
+    <>
     <main className="printable-print">
       <style>{`
         /* Screen styles - quiet, paper-like preview. */
@@ -61,6 +66,7 @@ export default async function PrintablePrintPage({
           max-width: 8.5in;
           display: flex;
           justify-content: flex-end;
+          gap: 10px;
         }
         .printable-print .print-button {
           padding: 8px 14px;
@@ -144,6 +150,8 @@ export default async function PrintablePrintPage({
             max-width: none;
           }
           .printable-print .print-toolbar { display: none; }
+          /* @page has no margin, so the back side needs its own top gap. */
+          .printable-print .print-side-2 { padding-top: 0.4in; }
           @page { size: letter; margin: 0; }
         }
       `}</style>
@@ -156,6 +164,7 @@ export default async function PrintablePrintPage({
         return (
           <>
             <div className="print-toolbar">
+              <PrintableDownloadButton picks={picks} source="print_view" variant="compact" />
               <PrintTrigger />
             </div>
             <div className="header-strip">
@@ -176,5 +185,16 @@ export default async function PrintablePrintPage({
         )
       })()}
     </main>
+    {picks.printables.length > 0 && (
+      <aside data-site-chrome className="max-w-[8.5in] mx-auto px-4 pt-6 pb-16">
+        <h2 className="font-serif text-2xl font-semibold text-stone-950 mb-4">Goes well with this one</h2>
+        <PrintableCardGrid
+          source="print_view_next"
+          className="grid grid-cols-1 md:grid-cols-3 gap-4"
+          items={picks.printables.map((p) => ({ slug: p.slug, title: p.title, text: p.why }))}
+        />
+      </aside>
+    )}
+    </>
   )
 }

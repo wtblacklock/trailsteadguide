@@ -57,6 +57,8 @@ export default function PageTransition({ children }: { children: React.ReactNode
         return
       }
       if (url.origin !== window.location.origin) return
+      // A file download never changes the page, so fading out would leave it blank.
+      if (url.pathname.endsWith('.pdf')) return
       if (url.pathname === window.location.pathname && url.search === window.location.search) {
         return
       }

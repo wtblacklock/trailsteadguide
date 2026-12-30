@@ -147,7 +147,7 @@ function baseEntries(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/trip-pack/first-weekend-camp`, lastModified: FRESH, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE_URL}/trip-pack/easy-family-basecamp`, lastModified: FRESH, changeFrequency: 'monthly', priority: 0.8 },
 
-    // Printables - free, email-gated analog reference cards. Index +
+    // Printables - free analog reference cards. Index +
     // landing page per printable. Print-only views are noindex'd.
     { url: `${BASE_URL}/printables`, lastModified: FRESH, changeFrequency: 'monthly', priority: 0.7 },
     ...PRINTABLES.map((p) => ({

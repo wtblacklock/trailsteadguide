@@ -4,6 +4,10 @@
     "app/api/generate-pdf/route.ts": {
       "memory": 2048,
       "maxDuration": 60
+    },
+    "app/api/printable-pdf/[slug]/route.ts": {
+      "memory": 2048,
+      "maxDuration": 60
     }
   }
 }

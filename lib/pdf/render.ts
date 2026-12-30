@@ -70,7 +70,7 @@ async function localExecutablePath(): Promise<string> {
   return defaultPath
 }
 
-async function launchBrowser(): Promise<Browser> {
+export async function launchBrowser(): Promise<Browser> {
   if (isVercel) {
     const chromium = (await import('@sparticuz/chromium')).default
     return puppeteer.launch({

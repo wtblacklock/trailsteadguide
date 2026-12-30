@@ -93,7 +93,7 @@ export default function BearBagFoodStorageCard() {
         }
         .bear-card ol li {
           display: grid;
-          grid-template-columns: 90px 1fr;
+          grid-template-columns: 20px 120px 1fr;
           gap: 8px;
           font-size: 11.5px;
           padding: 5px 0;

@@ -3,7 +3,7 @@
 /**
  * PrintablePreview - renders the actual print artwork at reduced scale
  * inside a paper-style frame. Used on the /printables/[slug] landing
- * page so visitors see what they'll get before they email-gate it.
+ * page so visitors see what they'll get before they download it.
  *
  * The same artwork components power the full-size print pages, so the
  * preview is always 1:1 with what gets printed (no separate asset to
@@ -132,11 +132,11 @@ export default function PrintablePreview({ slug, printHref }: Props) {
       `}</style>
       <Renderer />
       <figcaption className="sr-only">
-        A reduced-scale preview of the {slug.replace(/-/g, ' ')} printable. Print-quality version is delivered after email signup.
+        A reduced-scale preview of the {slug.replace(/-/g, ' ')} printable. The PDF is the print-quality version.
       </figcaption>
       {/*
         Hidden link for crawlers + screen-reader users; visually the
-        preview just scrolls users toward the email gate. We keep the
+        preview sits next to the download button. We keep the
         href so the markup is semantically connected to the full version.
       */}
       <a href={printHref} className="sr-only">

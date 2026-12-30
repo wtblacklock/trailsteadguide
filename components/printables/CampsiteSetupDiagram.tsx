@@ -110,6 +110,7 @@ export default function CampsiteSetupDiagram() {
           margin-bottom: 2px;
         }
         .site-card .zone .zone-detail {
+          display: block;
           font-size: 11px;
           color: #44403C;
           line-height: 1.4;
@@ -120,6 +121,10 @@ export default function CampsiteSetupDiagram() {
           font-size: 10.5px;
           color: #78716C;
           font-style: italic;
+        }
+        /* Keeps the card, footer included, on one Letter page. */
+        @media print {
+          .site-card .diagram-frame svg { width: 90%; margin: 0 auto; }
         }
       `}</style>
 
