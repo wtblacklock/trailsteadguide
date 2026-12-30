@@ -87,6 +87,7 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'mlk-day-weekend-camping': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
   'new-years-eve-camping-with-kids': ['weather-signs-field-card', 'camp-first-aid-quick-reference'],
   'how-to-insulate-a-tent-for-winter': ['camp-first-aid-quick-reference'],
+  'yurt-camping-with-kids': ['fire-starting-checklist', 'camp-first-aid-quick-reference'],
   'winter-camping-packing-list': ['fire-starting-checklist', 'camp-first-aid-quick-reference'],
   'snowshoeing-with-kids': ['animal-track-id-card', 'leave-no-trace-quick-reference'],
   'spring-camping-gear-check': ['backyard-test-checklist'],

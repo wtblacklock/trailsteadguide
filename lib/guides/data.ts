@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Winter',
     description: 'When tenting works, when it doesn’t, and the cabin-first beginner path.',
     eyebrow: 'Winter',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'snowshoeing-with-kids', 'winter-camping-packing-list', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'yurt-camping-with-kids', 'snowshoeing-with-kids', 'winter-camping-packing-list', 'camping-in-the-snow-with-kids', 'how-to-choose-a-winter-campsite', 'how-to-stay-warm-in-a-tent-at-night'],
   },
   {
     slug: 'camping-in-texas-for-beginners',
@@ -1180,7 +1180,18 @@ export const GUIDES: Guide[] = [
     metaTitle: 'State Park Cabin Camping With Kids',
     metaDescription:
       'State park cabin camping with kids: what camper cabins and yurts include, what they leave out, the packing list, and how to book a cold-season stay.',
-    relatedGuides: ['winter-camping-for-beginners', 'winter-break-camping-with-kids', 'tent-heater-safety'],
+    relatedGuides: ['yurt-camping-with-kids', 'winter-camping-for-beginners', 'winter-break-camping-with-kids', 'tent-heater-safety'],
+  },
+  {
+    slug: 'yurt-camping-with-kids',
+    category: 'scenario',
+    title: 'Yurt Camping With Kids',
+    description: 'Which state park yurts have heat, wood stove rules for kids, what to pack, and how far ahead to book.',
+    eyebrow: 'Cold-season stays',
+    metaTitle: 'Yurt Camping With Kids: What to Know',
+    metaDescription:
+      'Yurt camping with kids: which state park yurts have heat and power, wood stove safety, what to pack, and how far ahead to book a winter or spring stay.',
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'winter-camping-for-beginners', 'tent-heater-safety'],
   },
   {
     slug: 'winter-camping-with-dogs',
