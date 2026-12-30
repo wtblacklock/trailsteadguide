@@ -2,6 +2,7 @@
 // Keep emails short and warm - the site is the source of truth.
 
 import { getPrintableBySlug } from './printables'
+import { getNextPicks, printablePdfHref } from './printables/next-picks'
 
 type PlanEmail = {
   subject: string
@@ -185,18 +186,36 @@ William - Trailstead Guide`
 
 /**
  * Email template for a free printable download. Sent immediately by
- * /api/subscribe when the visitor submits the printable email-gate.
- * Body links straight to the print-optimized view so the user can hit
- * Cmd/Ctrl+P (or save as PDF) without bouncing back to the site.
+ * /api/subscribe when the visitor asks for a copy by email.
+ * Links straight to the PDF, then suggests what goes well with it.
  */
 export function getPrintableEmail(printableSlug: string): PlanEmail | null {
   const printable = getPrintableBySlug(printableSlug)
   if (!printable) return null
 
   const printUrl = `${SITE_URL}/printables/${printable.slug}/print`
+  const pdfUrl = `${SITE_URL}${printablePdfHref(printable.slug)}`
+  const picks = getNextPicks(printable.slug)
   const landingUrl = `${SITE_URL}/printables/${printable.slug}`
 
-  const subject = `Your ${printable.title} is ready to print`
+  const subject = `Your ${printable.title} PDF`
+
+  // Printables and a guide only. Amazon doesn't allow affiliate links in email.
+  const nextLinks = [
+    ...(picks?.printables ?? []).map((p) => ({ title: `${p.title} (PDF)`, why: p.why, url: `${SITE_URL}${p.pdfHref}` })),
+    ...(picks?.guide ? [{ title: picks.guide.title, why: picks.guide.why, url: `${SITE_URL}${picks.guide.href}` }] : []),
+  ]
+  const nextHtml =
+    nextLinks.length === 0
+      ? ''
+      : `<h2 style="margin:36px 0 12px 0; font-family:Georgia,serif; font-size:20px; line-height:1.3; font-weight:600; color:#0c0a09;">You&rsquo;ll probably want these too</h2>
+${nextLinks
+  .map(
+    (l) => `              <p style="margin:0 0 14px 0; font-size:15px; line-height:1.5; color:#44403c;">
+                <a href="${l.url}" style="color:#1c1917; font-weight:600; text-decoration:underline;">${l.title}</a><br>${l.why}
+              </p>`,
+  )
+  .join('\n')}`
 
   const html = `<!DOCTYPE html>
 <html>
@@ -222,18 +241,19 @@ export function getPrintableEmail(printableSlug: string): PlanEmail | null {
               <table role="presentation" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td style="background:#1c1917; border-radius:8px;">
-                    <a href="${printUrl}" style="display:inline-block; padding:14px 28px; font-size:15px; font-weight:500; color:#ffffff; text-decoration:none;">
-                      Open the print view &rarr;
+                    <a href="${pdfUrl}" style="display:inline-block; padding:14px 28px; font-size:15px; font-weight:500; color:#ffffff; text-decoration:none;">
+                      Download the PDF
                     </a>
                   </td>
                 </tr>
               </table>
               <p style="margin:32px 0 0 0; font-size:14px; line-height:1.6; color:#78716c;">
-                Hit &#8984;/Ctrl+P from the print view to print on a single sheet, or save it as a PDF for later. Letter or A4 both work.
+                Rather print it straight away? <a href="${printUrl}" style="color:#1c1917; text-decoration:underline;">Open the print view</a>. Letter or A4 both work.
               </p>
               <p style="margin:20px 0 0 0; font-size:14px; line-height:1.6; color:#78716c;">
-                Bookmark the <a href="${landingUrl}" style="color:#1c1917; text-decoration:underline;">printable page</a> if you want to come back later - and the rest of the analog guides will land here as we build them.
+                Bookmark the <a href="${landingUrl}" style="color:#1c1917; text-decoration:underline;">printable page</a> if you want to come back later.
               </p>
+              ${nextHtml}
             </td>
           </tr>
           <tr>
@@ -258,12 +278,12 @@ export function getPrintableEmail(printableSlug: string): PlanEmail | null {
 
 ${printable.tagline}
 
-Open the print view: ${printUrl}
+Download the PDF: ${pdfUrl}
 
-Hit Cmd/Ctrl+P from that page to print on a single sheet, or save it as a PDF for later.
+Rather print it straight away? ${printUrl}
 
 Landing page (bookmark if you want to come back): ${landingUrl}
-
+${nextLinks.length ? `\nYou'll probably want these too:\n\n${nextLinks.map((l) => `${l.title}: ${l.url}\n${l.why}`).join('\n\n')}\n` : ''}
 Happy camping,
 Trailstead Guide`
 

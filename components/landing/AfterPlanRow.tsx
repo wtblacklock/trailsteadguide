@@ -18,7 +18,7 @@ const CARDS = [
   {
     eyebrow: 'Printables',
     title: 'Free Analog Reference Cards',
-    description: 'Single-page printables for the campsite - star charts, knot cards, fire-starting checklist, cooking conversions. Free with email signup.',
+    description: 'Single-page printables for the campsite - star charts, knot cards, fire-starting checklist, cooking conversions. Free PDFs, no email needed.',
     href: '/printables',
     cta: 'Browse printables',
   },

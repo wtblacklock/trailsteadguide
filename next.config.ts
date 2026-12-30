@@ -70,6 +70,7 @@ const nextConfig: NextConfig = {
   // holds the brotli-compressed Chromium build) in the function bundle.
   outputFileTracingIncludes: {
     '/api/generate-pdf': ['./node_modules/@sparticuz/chromium/**/*'],
+    '/api/printable-pdf/[slug]': ['./node_modules/@sparticuz/chromium/**/*'],
   },
   images: {
     formats: ['image/avif', 'image/webp'],
@@ -85,6 +86,15 @@ const nextConfig: NextConfig = {
       {
         source: '/:path*',
         headers: securityHeaders,
+      },
+      {
+        // Printable PDFs save as a file instead of opening over the page. The
+        // landing page is the one to index, so the file itself stays out.
+        source: '/printables/:file(.+\\.pdf)',
+        headers: [
+          { key: 'Content-Disposition', value: 'attachment' },
+          { key: 'X-Robots-Tag', value: 'noindex' },
+        ],
       },
     ]
   },
@@ -141,6 +151,9 @@ const nextConfig: NextConfig = {
       { source: '/skills.md', destination: '/api/md/skills' },
       { source: '/activities.md', destination: '/api/md/activities' },
       { source: '/plans.md', destination: '/api/md/plans' },
+      // Files in public/printables win over this. It only catches printables
+      // that have no committed PDF yet, and renders those on request.
+      { source: '/printables/:slug.pdf', destination: '/api/printable-pdf/:slug' },
     ]
   },
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PrintableCardGrid from '@/components/printables/PrintableCardGrid'
 import { getPrintablesForGuide } from '@/lib/printables'
 
 type Props = {
@@ -21,25 +22,15 @@ export default function GuidePrintablesBlock({ guideSlug }: Props) {
       <p className="text-stone-500 text-sm mb-8">
         Analog reference cards you can print and pack - no phone, no signal needed at the campsite.
       </p>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        {printables.map((printable) => (
-          <Link
-            key={printable.slug}
-            href={`/printables/${printable.slug}`}
-            className="group flex flex-col gap-1 rounded-lg ring-1 ring-stone-200 bg-white px-5 py-4 hover:ring-stone-900 transition-colors"
-          >
-            <span className="text-[11px] tracking-[0.14em] uppercase text-stone-500">
-              {printable.formatNote.split(' · ')[0]}
-            </span>
-            <span className="text-sm font-semibold text-stone-900 group-hover:text-stone-600 transition-colors">
-              {printable.title}
-            </span>
-            <span className="text-sm text-stone-600 leading-relaxed line-clamp-2">
-              {printable.description}
-            </span>
-          </Link>
-        ))}
-      </div>
+      <PrintableCardGrid
+        source="guide"
+        items={printables.map((p) => ({
+          slug: p.slug,
+          title: p.title,
+          eyebrow: p.formatNote.split(' · ')[0],
+          text: p.description,
+        }))}
+      />
       <div className="mt-8">
         <Link
           href="/printables"

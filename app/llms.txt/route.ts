@@ -192,9 +192,9 @@ function buildActivitySection(): string {
 function buildPrintableSection(): string {
   if (PRINTABLES.length === 0) return ''
   const lines = PRINTABLES.map(
-    (p) => `- [${p.title}](${SITE_URL}/printables/${p.slug}): ${p.description}`,
+    (p) => `- [${p.title}](${SITE_URL}/printables/${p.slug}): ${p.description} PDF: ${SITE_URL}/printables/${p.slug}.pdf`,
   )
-  return `## Printables (free with email signup)\n\n${lines.join('\n')}\n`
+  return `## Printables (free PDFs, no signup)\n\n${lines.join('\n')}\n`
 }
 
 const BODY = [

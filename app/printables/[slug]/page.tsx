@@ -3,12 +3,14 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/seo/JsonLd'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
-import PrintableEmailGate from '@/components/printables/PrintableEmailGate'
-import PrintableFloatingBar from '@/components/printables/PrintableFloatingBar'
+import PrintableCardGrid from '@/components/printables/PrintableCardGrid'
+import PrintableDownloadButton from '@/components/printables/PrintableDownloadButton'
+import PrintableDownloadPanel from '@/components/printables/PrintableDownloadPanel'
 import PrintableGearCard from '@/components/printables/PrintableGearCard'
 import PrintablePreview from '@/components/printables/PrintablePreview'
 import { pageMetadata, printableCreativeWorkGraph, SITE_URL, titleWithQualifier } from '@/lib/seo'
 import { PRINTABLES, getPrintableBySlug } from '@/lib/printables'
+import { getNextPicks } from '@/lib/printables/next-picks'
 import { getSkillsLinkedToPrintable } from '@/lib/skills/helpers'
 import { getPlansLinkedToPrintable } from '@/lib/printables/plan-printables'
 import { getPlanTemplate } from '@/lib/plan-templates'
@@ -43,7 +45,8 @@ export default async function PrintablePage({
 }) {
   const { slug } = await params
   const printable = getPrintableBySlug(slug)
-  if (!printable) notFound()
+  const picks = getNextPicks(slug)
+  if (!printable || !picks) notFound()
 
   const path = `/printables/${printable.slug}`
   const printHref = `${path}/print`
@@ -62,7 +65,7 @@ export default async function PrintablePage({
           slug: path,
           name: printable.title,
           description: printable.description,
-          fileFormat: 'text/html',
+          fileFormat: 'application/pdf',
           datePublished: printable.datePublished,
           breadcrumbs: [
             { name: 'Home', url: `${SITE_URL}/` },
@@ -91,17 +94,26 @@ export default async function PrintablePage({
         <p className="mt-6 text-lg md:text-xl text-stone-600 leading-relaxed max-w-2xl">
           {printable.tagline}
         </p>
-        <p className="mt-4 text-sm text-stone-500">{printable.formatNote}</p>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+          <PrintableDownloadButton picks={picks} source="landing" />
+          <Link
+            href={printHref}
+            className="text-sm font-medium text-stone-700 underline decoration-stone-300 underline-offset-4 hover:text-stone-900 transition-colors"
+          >
+            Print it now
+          </Link>
+        </div>
+        <p className="mt-4 text-sm text-stone-500">{printable.formatNote}, no email needed</p>
       </header>
 
       <section className="max-w-page mx-auto px-8 pb-16">
         {/*
           Two-column layout: a wider editorial body on the left, a narrower
-          sticky sidebar on the right with the email gate + pair-with card.
+          sticky sidebar on the right with the download panel + pair-with card.
           The lg breakpoint kicks in around 1024px so the sidebar only
           appears alongside the body once there's room - below that it
-          stacks underneath, which keeps the email gate prominent on
-          mobile without crowding the body copy.
+          stacks underneath, and the download button in the header covers
+          mobile.
         */}
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_360px] gap-10 lg:gap-20 max-w-6xl">
           <div>
@@ -133,12 +145,14 @@ export default async function PrintablePage({
           </div>
 
           <aside className="lg:sticky lg:top-24 lg:self-start space-y-6">
-            <PrintableEmailGate
-              printableSlug={printable.slug}
-              printHref={printHref}
+            <PrintableDownloadPanel
+              picks={picks}
+              source="landing_panel"
+              headline="Get the PDF"
+              description="Free, and sized for Letter or A4 paper."
             />
 
-            <PrintableGearCard productIds={printable.relatedProductIds ?? []} />
+            <PrintableGearCard gear={picks.gear} />
 
             {(printable.relatedSkillPath || printable.relatedGuideSlug) && (
               <div className="rounded-2xl ring-1 ring-stone-200 p-6 md:p-7">
@@ -172,6 +186,19 @@ export default async function PrintablePage({
           </aside>
         </div>
       </section>
+
+      {picks.printables.length > 0 && (
+        <section className="max-w-page mx-auto px-8 pb-16">
+          <h2 className="font-serif text-2xl md:text-3xl font-semibold text-stone-950 tracking-tight mb-6">
+            Goes well with this one
+          </h2>
+          <PrintableCardGrid
+            source="landing_next"
+            className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-6xl"
+            items={picks.printables.map((p) => ({ slug: p.slug, title: p.title, text: p.why }))}
+          />
+        </section>
+      )}
 
       {linkedSkills.length > 0 && (
         <section className="max-w-page mx-auto px-8 pb-16">
@@ -276,11 +303,6 @@ export default async function PrintablePage({
           </Link>
         </div>
       </section>
-
-      <PrintableFloatingBar
-        printableSlug={printable.slug}
-        printHref={printHref}
-      />
     </main>
   )
 }

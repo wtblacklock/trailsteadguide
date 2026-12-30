@@ -90,7 +90,7 @@ export default function FishingQuickReferenceCard() {
         }
         .fish-card ol li {
           display: grid;
-          grid-template-columns: 96px 1fr;
+          grid-template-columns: 19px 78px 1fr;
           gap: 8px;
           font-size: 11px;
           padding: 4.5px 0;
@@ -163,6 +163,7 @@ export default function FishingQuickReferenceCard() {
           margin-bottom: 4px;
         }
         .fish-card .species .row {
+          display: block;
           font-size: 10.5px;
           color: #44403C;
           line-height: 1.4;

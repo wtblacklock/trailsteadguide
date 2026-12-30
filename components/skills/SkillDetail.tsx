@@ -4,7 +4,8 @@ import type { Skill, SkillCategory } from '@/lib/skills/types'
 import { getRelatedSkillRefs, getSkillByRef } from '@/lib/skills/helpers'
 import { AUTHOR_NAME, AUTHOR_IMAGE } from '@/lib/seo'
 import { getPrintableBySlug } from '@/lib/printables'
-import PrintableEmailGate from '@/components/printables/PrintableEmailGate'
+import { getNextPicks } from '@/lib/printables/next-picks'
+import PrintableDownloadPanel from '@/components/printables/PrintableDownloadPanel'
 import DifficultyBadge from './DifficultyBadge'
 import RelatedGearBlock from '@/components/gear/RelatedGearBlock'
 import { ACTIVE_AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
@@ -228,7 +229,8 @@ export default function SkillDetail({ skill, category, dateModified }: Props) {
 
 function PrintableCompanion({ slug }: { slug: string }) {
   const printable = getPrintableBySlug(slug)
-  if (!printable) return null
+  const picks = getNextPicks(slug)
+  if (!printable || !picks) return null
   return (
     <section aria-labelledby={`printable-companion-${printable.slug}`}>
       <p
@@ -237,17 +239,15 @@ function PrintableCompanion({ slug }: { slug: string }) {
       >
         Analog companion
       </p>
-      <PrintableEmailGate
-        printableSlug={printable.slug}
-        printHref={`/printables/${printable.slug}/print`}
-        eyebrow="Free with email"
+      <PrintableDownloadPanel
+        picks={picks}
+        source="skill"
         headline={printable.title}
         description={printable.tagline}
-        submitLabel="Email it to me"
         showThumbnail
       />
       <p className="mt-3 text-xs text-stone-500">
-        Prefer the full landing page first? <Link href={`/printables/${printable.slug}`} className="underline decoration-stone-300 underline-offset-4 hover:text-stone-900 transition-colors">See the {printable.title.toLowerCase()}</Link>.
+        Want to see it first? <Link href={`/printables/${printable.slug}`} className="underline decoration-stone-300 underline-offset-4 hover:text-stone-900 transition-colors">See the {printable.title.toLowerCase()}</Link>.
       </p>
     </section>
   )
