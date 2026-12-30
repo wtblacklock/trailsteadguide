@@ -1015,6 +1015,15 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'kidde-portable-co-alarm' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
   ],
+  'yurt-camping-with-kids': [
+    { slot: 'SAFETY', productId: 'kidde-portable-co-alarm' },
+    { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
+    { slot: 'HEADLAMP', productId: 'everbrite-headlamp-5-pack' },
+    { slot: 'LIGHTING', productId: 'luminaid-packlite-max' },
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'COOKWARE', productId: 'reliance-aqua-tainer-7gal-2pack' },
+    { slot: 'KID_GEAR', productId: 'family-trivia-cards' },
+  ],
   'tent-camping-at-an-electric-site': [
     { slot: 'POWER', productId: 'powgrn-50ft-12-3-outdoor-cord' },
     { slot: 'POWER', productId: 'camco-powergrip-30m-15f-adapter' },

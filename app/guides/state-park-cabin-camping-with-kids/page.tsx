@@ -120,7 +120,8 @@ export default function Page() {
             <strong>Yurts.</strong> A round fabric-walled structure on a wood platform with a
             similar setup inside: bunks, a futon, a table, and sometimes a heater or wood stove. They
             are bright and fun for kids but hold less heat than wood walls, so pack for a colder
-            night.
+            night. Our <Link href="/guides/yurt-camping-with-kids">yurt camping guide</Link> compares
+            heat, cooking rules, and booking windows state by state.
           </li>
           <li>
             <strong>Modern or deluxe cabins.</strong> A small house: kitchenette, bathroom with a
