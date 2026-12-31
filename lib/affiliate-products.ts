@@ -1521,6 +1521,20 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     slot: 'SLEEP_BAG',
   },
   {
+    id: 'frabill-retractable-ice-picks',
+    name: 'Frabill Retractable Ice Picks',
+    description:
+      'A pair of handheld picks with retractable guards on a cord that runs through your coat sleeves. If you break through, they give you grip to pull yourself back onto solid ice. For adults on a frozen lake, worn and never packed away.',
+    amazonAsin: 'B004D1PUTS',
+    affiliateUrl: 'https://www.amazon.com/dp/B004D1PUTS?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/71pGLfYVM6L._AC_SL1500_.jpg',
+    category: 'essential',
+    templateSlugs: [],
+    priceRange: '~$8',
+    tags: ['cold-ready', 'budget'],
+    slot: 'SAFETY',
+  },
+  {
     id: 'stearns-kids-life-vest-30-50',
     name: 'Stearns Kids Life Vest, 30 to 50 lb',
     description:

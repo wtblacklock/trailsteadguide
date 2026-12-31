@@ -166,7 +166,9 @@ export default function Page() {
           not one. Ice thickness changes across a single pond, and snow cover can hide thin patches
           near inlets, springs, and docks. Park agencies advise staying off frozen water unless local
           authorities have said it is safe. Keep kids and dogs on the shore, and teach them early
-          that the edge of the ice is not a place to explore.
+          that the edge of the ice is not a place to explore. If you want to plan a proper outing on
+          measured ice, start with our{' '}
+          <Link href="/guides/ice-fishing-with-kids">ice fishing with kids guide</Link>.
         </p>
 
         <h2>Keep kids warm while they play</h2>

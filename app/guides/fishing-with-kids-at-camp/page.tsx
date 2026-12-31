@@ -202,6 +202,12 @@ export default function Page() {
           license on the spot.
         </p>
 
+        <p>
+          Some cold-weather states also run free fishing days in January and February. Our{' '}
+          <Link href="/guides/ice-fishing-with-kids">ice fishing with kids guide</Link> lists the 2027
+          dates and what to check before anyone steps on a frozen lake.
+        </p>
+
         <h2>Common first-trip mistakes</h2>
         <ol>
           <li>
