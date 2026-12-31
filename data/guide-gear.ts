@@ -1015,6 +1015,14 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'kidde-portable-co-alarm' },
     { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
   ],
+  'ice-fishing-with-kids': [
+    { slot: 'SAFETY', productId: 'frabill-retractable-ice-picks' },
+    { slot: 'SAFETY', productId: 'stearns-kids-life-vest-30-50' },
+    { slot: 'KID_GEAR', productId: 'wildbreakers-kids-mittens' },
+    { slot: 'KID_GEAR', productId: 'vicherub-kids-thermal-set' },
+    { slot: 'WINTER_GEAR', productId: 'hothands-hand-warmers-bulk' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+  ],
   'yurt-camping-with-kids': [
     { slot: 'SAFETY', productId: 'kidde-portable-co-alarm' },
     { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },

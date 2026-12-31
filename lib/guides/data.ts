@@ -917,7 +917,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Winter Camping Activities for Kids',
     metaDescription:
       'Winter camping activities for kids: snow walks, safe sledding, tracking games, and evening ideas for long dark nights, plus how to keep little hands warm.',
-    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids', 'snowshoeing-with-kids'],
+    relatedGuides: ['winter-break-camping-with-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'stargazing-camping-with-kids', 'snowshoeing-with-kids', 'ice-fishing-with-kids'],
   },
   {
     slug: 'warm-winter-camping-destinations',
@@ -1146,7 +1146,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Fishing With Kids at Camp',
     metaDescription:
       'Fishing with kids at camp: a simple first rig, the one knot to know, what to bait when nothing bites, and safe catch-and-release steps for a first trip.',
-    relatedGuides: ['how-to-choose-a-family-campsite', 'teaching-kids-to-whittle', 'camping-first-aid-kit-for-families'],
+    relatedGuides: ['ice-fishing-with-kids', 'how-to-choose-a-family-campsite', 'teaching-kids-to-whittle', 'camping-first-aid-kit-for-families'],
   },
   {
     slug: 'first-day-hikes-with-kids',
@@ -1422,6 +1422,18 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Propane fire pit vs wood campfire for family camping: heat, smoke, cost, fire rules, and kid safety, plus when to bring each one or both.',
     relatedGuides: ['camping-during-a-burn-ban', 'how-to-start-a-campfire', 'how-to-put-out-a-campfire'],
+  },
+  {
+    slug: 'ice-fishing-with-kids',
+    category: 'seasonal',
+    title: 'Ice Fishing With Kids',
+    description: 'How thick the ice should be, 2027 free fishing dates, simple gear to borrow, and how to keep a first trip short and warm.',
+    eyebrow: 'Winter fun',
+    shortLabel: 'Ice fishing',
+    metaTitle: 'Ice Fishing With Kids: First Trip Guide',
+    metaDescription:
+      'Ice fishing with kids: how thick the ice should be, 2027 free fishing dates, simple gear to borrow or bring, and how to keep a first trip short and warm.',
+    relatedGuides: ['fishing-with-kids-at-camp', 'winter-camping-activities-for-kids', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids'],
   },
   {
     slug: 'snowshoeing-with-kids',
