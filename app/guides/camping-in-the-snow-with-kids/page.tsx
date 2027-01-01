@@ -283,8 +283,9 @@ export default function Page() {
         </p>
         <p>
           A fire is a morale booster, but a campfire on deep snow will sink and go out. Build it on
-          a packed platform of logs or on the fire ring if the site has one, and
-          follow{' '}
+          a platform of logs over packed snow, or in the fire ring if the site has one. Our guide to{' '}
+          <Link href="/guides/how-to-build-a-campfire-in-the-snow">building a campfire in the snow</Link> has the
+          steps. Follow{' '}
           <Link href="/guides/how-to-put-out-a-campfire">how to put out a campfire</Link> before you
           leave it. Never bring a fuel-burning heater, stove, or lantern into a tent. In a cabin or
           yurt that has a heater, set up a{' '}

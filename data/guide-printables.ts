@@ -58,6 +58,7 @@ export const GUIDE_PRINTABLES: Record<string, string[]> = {
   'camping-meal-plan-family': ['3-day-camp-meal-planner', 'camp-cooking-conversion-card'],
   'campfire-recipes-for-kids': ['fire-starting-checklist', 'camp-cooking-conversion-card'],
   'how-to-start-a-campfire': ['fire-starting-checklist'],
+  'how-to-build-a-campfire-in-the-snow': ['fire-starting-checklist', 'camp-first-aid-quick-reference'],
   'how-to-start-a-fire-with-wet-wood': ['fire-starting-checklist'],
   'best-state-parks-for-families': ['leave-no-trace-quick-reference', 'weather-signs-field-card', 'fishing-quick-reference-card'],
   'dispersed-camping-on-blm-and-national-forest-land': ['bear-bag-food-storage-card', 'leave-no-trace-quick-reference'],

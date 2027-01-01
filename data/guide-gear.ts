@@ -1665,6 +1665,15 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'SAFETY', productId: 'sawyer-permethrin-clothing-spray' },
     { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
   ],
+  'how-to-build-a-campfire-in-the-snow': [
+    { slot: 'SAFETY', productId: 'coghlans-solid-fuel-tablets' },
+    { slot: 'SAFETY', productId: 'uco-stormproof-matches' },
+    { slot: 'SAFETY', productId: 'eurow-collapsible-bucket-10l' },
+    { slot: 'WINTER_GEAR', productId: 'outland-firebowl-893' },
+    { slot: 'KID_GEAR', productId: 'wildbreakers-kids-mittens' },
+    { slot: 'SLEEP_SURFACE', productId: 'redcamp-foam-sleeping-pad' },
+    { slot: 'COOKWARE', productId: 'thermos-stainless-king-40oz' },
+  ],
   'how-to-start-a-fire-with-wet-wood': [
     { slot: 'SAFETY', productId: 'uco-stormproof-matches' },
     { slot: 'KID_GEAR', productId: 'opinel-no7-folding-knife' },
