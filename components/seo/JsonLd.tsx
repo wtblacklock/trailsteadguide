@@ -6,8 +6,9 @@ export default function JsonLd({ data }: { data: object | object[] }) {
   return (
     <script
       type="application/ld+json"
-      // JSON.stringify escapes </ safely for <script> embedding.
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      // JSON.stringify leaves "<" alone, so a "</script>" inside copy would
+      // end the block early. The escaped form parses to the same string.
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
     />
   )
 }

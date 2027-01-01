@@ -1,6 +1,6 @@
 # SEO / AEO / GEO Roadmap
 
-_Last audited: 2026-04-27 against the `feature/mvp-build` branch._
+_Section 1 is a snapshot from 2026-04-27. Statuses in section 2 were last checked 2027-01-01._
 
 A snapshot of what's already shipped on Trailstead Guide, plus a prioritized
 backlog of what to do next. Each backlog item is sized so it can be dropped
@@ -85,8 +85,8 @@ partial).
   section 4 below.
 - **Effort:** S (mostly waiting on verification)
 - **Expected lift:** high (prerequisite for measuring anything)
-- **Status:** queued
-
+- **Status:** partial. Google is done: other tasks already work from Search Console data. Bing Webmaster
+  Tools is unconfirmed and needs William's sign-in, so a scheduled task can't ship it.
 #### A4. Image alt audit across guide hero images
 - **Why:** Every guide page has a hero image with manually-written alt text,
   but the pattern isn't enforced. Two `alt=""` exist in components today;
@@ -128,8 +128,8 @@ constants
   the sitemap too.
 - **Effort:** S (after A5 ships)
 - **Expected lift:** medium
-- **Status:** blocked (do A5 first)
-
+- **Status:** shipped (2027-01-01) - found already implemented: `app/sitemap.ts` takes `lastmod` from the
+  git-derived guide and route date maps.
 #### A7. Title-tag length audit
 - **Why:** A few guide titles plus the `| Trailstead Guide` template suffix
   (~17 chars + space + pipe) push past Google's ~60-char display window.
@@ -177,8 +177,8 @@ constants
 - **Effort:** M (Person node + global byline component + bio block on
   about page)
 - **Expected lift:** high
-- **Status:** queued (depends on F1 about-page expansion)
-
+- **Status:** shipped (2027-01-01) - found already implemented: `personNode` in `lib/seo.ts` is the author on every
+  Article, and `GuidePage` shows the byline.
 #### B3. Validate every emitted schema against Google's Rich Results test
 - **Why:** Schema is emitted but never validated end-to-end. Spend a
   morning running each page-type through
@@ -187,8 +187,10 @@ constants
   HowTo.totalTime, BreadcrumbList items missing `item` URLs.
 - **Effort:** S
 - **Expected lift:** medium (catches silent failures that block rich results)
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01). Google's tool can't be reached unattended, so
+  `node scripts/validate-jsonld.mjs` checks every built page against Google's documented required
+  fields (add `--base http://localhost:3000` with `next start` running to include plans and trip
+  packs). First run: 13 of 362 pages had problems, all fixed. See `docs/site-audit/geo-2027-01.md`.
 #### B4. Upgrade plan pages from HowTo to HowTo + Product
 - **Why:** Plan pages currently emit HowTo + Article. They're also the
   thing the Trip Pack is *for* — adding a `Product` node with
@@ -197,8 +199,8 @@ constants
   LLMs.
 - **Effort:** S
 - **Expected lift:** medium
-- **Status:** queued (do after B1)
-
+- **Status:** shipped (2027-01-01) - found already implemented (`planProductGraph()`), with an Offer pointing at the
+  trip pack.
 #### B5. Add `ItemList` schema to comparison pages
 - **Why:** `/compare/coleman-sundome-3p-vs-4p-vs-6p` and the other 3
   comparisons are perfect rich-result candidates — Google increasingly
@@ -206,8 +208,10 @@ constants
   being compared in an `ItemList` of `Product` nodes.
 - **Effort:** S
 - **Expected lift:** medium
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01). 18 of 20 comparison pages now emit an `ItemList`. Entries link to the
+  product's row or column on our page, because Google requires list URLs on the page's own domain.
+  Plain list items rather than `Product` nodes, which would need an offer or a review to be valid.
+  Left out: the cabin rental and winging-it pages, which don't compare a set of things.
 #### B6. Add `Review` / `AggregateRating` once testimonials exist
 - **Why:** Blocked on having any testimonials at all. Once the trip packs
   have ≥5 verified buyers willing to give a quote + a star rating, wire
@@ -228,8 +232,8 @@ constants
 - **Effort:** L (need a content-source split: today guide bodies are JSX,
   not data — refactor to MDX or extract to a data file first)
 - **Expected lift:** high
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented for guides, plans, skills, activities and their hubs
+  (`lib/markdown-export.ts`). Comparison and research pages are not covered: see C7.
 #### C2. Expand `llms.txt` to include all 25 guides + 4 plans + 4 trip packs
 - **Why:** The current llms.txt has 29 hand-picked links. AI crawlers use
   it as the table of contents. The full guide catalog (25 articles) and
@@ -238,16 +242,15 @@ constants
   guides are linked.
 - **Effort:** S (mechanical: pull from `GUIDES`, `PLAN_TEMPLATES`, format)
 - **Expected lift:** medium
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: `llms.txt` is built from the same data as the site and
+  covers every sitemap URL except privacy and terms.
 #### C3. Add an `llms-full.txt` route with the full guide bodies
 - **Why:** llms.txt is the index; llms-full.txt is the corpus. Some
   crawlers fetch it. Cheap to ship if C1 lands first (it's the same
   Markdown emitter, concatenated).
 - **Effort:** S (after C1)
 - **Expected lift:** medium
-- **Status:** blocked (do C1 first)
-
+- **Status:** queued (unblocked: C1 has shipped)
 #### C4. Add a "Quick answer" / TL;DR block to every guide
 - **Why:** AI Overviews and Perplexity heavily quote the first 60–120
   words below an H1 when there's a clear, citable summary. Most guides
@@ -256,8 +259,7 @@ constants
   page's primary query — this is the single biggest GEO lever.
 - **Effort:** M (25 guides × ~5 min each)
 - **Expected lift:** high
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: all guide pages carry a `QuickAnswer` block.
 #### C5. Original-research / "we analyzed N posts" content
 - **Why:** AI assistants and traditional SEO both reward primary-source
   content. The affiliate Reddit-research CLI (commit `795853c`) already
@@ -267,8 +269,7 @@ constants
   magnet and a citable AI source.
 - **Effort:** L (one analysis + one published post; second post 1 week later)
 - **Expected lift:** high
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: two studies live under `/research`.
 #### C6. Primary-source linking density
 - **Why:** Guides currently reference ReserveAmerica, Recreation.gov, and
   REI by name without linking to them. Add outbound links on first
@@ -277,6 +278,35 @@ constants
   assistants use to verify claims.
 - **Effort:** S (per-guide pass; can be batched)
 - **Expected lift:** low–medium
+- **Status:** queued
+
+#### C7. Markdown exports for comparison and research pages
+- **Why:** "X vs Y" and sizing questions were where the January 2027 visibility check saw small
+  niche sites surface, so these are our most winnable pages, yet `/compare/*` and `/research/*`
+  are the two content types with no `.md` version. Add both to `lib/markdown-export.ts`,
+  including the comparison table as a Markdown table, and mention them in `llms.txt`.
+- **Effort:** M
+- **Expected lift:** medium
+- **Status:** queued
+
+#### C8. One tent size chart, by family size
+- **Why:** "What size tent do I need for a family of 4" returned size charts and single-question
+  pages (Sportsman's Warehouse, KOA, familycamptents.com). Our answer is spread over a guide FAQ
+  and two comparison pages, and they disagree: `/compare/coleman-sundome-3p-vs-4p-vs-6p` gives a
+  family of four with small kids the 4-person, while the tent guide and the 6P vs 8P page say to
+  buy a 6-person. Settle on one rule, put a table (people, tent rating, floor size, air beds that
+  fit) in `best-family-tent-for-beginners`, and make the other two pages match and link to it.
+- **Effort:** S
+- **Expected lift:** medium
+- **Status:** queued
+
+#### C9. "What it costs to start camping as a family" table
+- **Why:** The results for this query were generic cost articles. The one opened (My Backyard
+  Life) has no table, no FAQ and no short answer. `family-camping-on-a-budget` already has the
+  numbers in prose and lists. Add a first-trip cost table (gear, site, food, borrowed vs bought),
+  a matching FAQ question in the searcher's words, and check every price before publishing.
+- **Effort:** S
+- **Expected lift:** medium
 - **Status:** queued
 
 ### D. Internal linking + content velocity
@@ -320,8 +350,8 @@ constants
   that map the decision and link to both plans.
 - **Effort:** M (per comparison)
 - **Expected lift:** medium
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: Backyard Test vs First Night Camp, and Easy Family
+  Basecamp vs First Weekend Camp.
 #### D5. "What to read next" auto-recommendation on trip-pack purchase success
 - **Why:** `/trip-pack/[planSlug]/success/page.tsx` is the highest-intent
   moment on the site. Add 3 contextual links: a related guide, a related
@@ -329,8 +359,8 @@ constants
   Camp). Pure conversion + retention play.
 - **Effort:** S
 - **Expected lift:** low (small audience, high engagement)
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: the success page links a guide, a skill and the next
+  plan for each pack.
 ### E. Performance + UX
 
 #### E1. Lazy-load below-the-fold guide hero images
@@ -392,8 +422,7 @@ constants
   (LinkedIn or X) that establishes the Person identity.
 - **Effort:** M (writing + photo)
 - **Expected lift:** high (unblocks B2 and improves AI citation odds)
-- **Status:** queued
-
+- **Status:** shipped (2027-01-01) - found already implemented: `/about` has the founder bio, photo and Instagram link.
 #### F2. Author byline on every guide
 - **Why:** Pairs with B2 (Person schema). A 1-line byline + small photo
   at the top of each guide ("By [Name] · Last updated 2026-03-15") is
@@ -401,8 +430,7 @@ constants
   actually see in the article and in SERP.
 - **Effort:** S (after F1 + B2)
 - **Expected lift:** medium
-- **Status:** blocked (do F1 + B2 first)
-
+- **Status:** shipped (2027-01-01) - found already implemented in `components/guide/GuidePage.tsx`.
 #### F3. Trip Pack purchase social proof block
 - **Why:** Trip-pack pages have a paywall (`TripPackPaywall`) but no
   social proof. Once 5+ buyers exist, add a "1,234 families have
@@ -420,7 +448,7 @@ constants
   for the Knowledge Panel.
 - **Effort:** S (once social accounts exist)
 - **Expected lift:** low–medium
-- **Status:** blocked (no social presence yet)
+- **Status:** partial: Pinterest is in `Organization.sameAs`. Add other brand profiles if they ever exist.
 
 ---
 

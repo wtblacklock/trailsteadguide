@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
 import type { AffiliateProduct } from '@/types'
-import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
+import { pageMetadata, articleGraph, faqPageGraph, onPageProductListGraph, SITE_URL } from '@/lib/seo'
 
 const SLUG = '/compare/dome-tent-vs-cabin-tent'
 const TITLE = 'Dome Tent vs. Cabin Tent for Families'
@@ -80,6 +80,7 @@ export default function Page() {
           keywords: ['dome tent vs cabin tent', 'cabin tent family camping', 'best tent style for families'],
         })}
       />
+      <JsonLd data={onPageProductListGraph({ name: TITLE, path: SLUG, products: [DOME, CABIN] })} />
       <JsonLd data={faqPageGraph(FAQS)} />
       <Breadcrumbs items={breadcrumbs} />
 
@@ -117,13 +118,13 @@ export default function Page() {
             <thead>
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-44">&nbsp;</th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={DOME.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     Dome
                   </span>
                   {DOME.name}
                 </th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={CABIN.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     Cabin
                   </span>

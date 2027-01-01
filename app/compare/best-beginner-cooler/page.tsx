@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import QuickAnswer from '@/components/guide/QuickAnswer'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
-import { articleGraph, itemListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
+import { articleGraph, onPageProductListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
 import type { AffiliateProduct } from '@/types'
 
 const SLUG = '/compare/best-beginner-cooler'
@@ -134,6 +134,9 @@ const FAQS = [
   },
 ]
 
+/** Anchor for a pick. The premium tier names no single product we link. */
+const pickId = (p: (typeof PICKS)[number]) => p.product?.id ?? 'premium-cooler'
+
 export const metadata = pageMetadata({
   title: TITLE,
   description: DESCRIPTION,
@@ -161,13 +164,10 @@ export default function Page() {
         })}
       />
       <JsonLd
-        data={itemListGraph({
+        data={onPageProductListGraph({
           name: 'Best beginner coolers',
-          items: PICKS.map((p, i) => ({
-            position: i + 1,
-            name: p.name,
-            url: p.product ? getProductUrl(p.product) : `${SITE_URL}${SLUG}`,
-          })),
+          path: SLUG,
+          products: PICKS.map((p) => ({ id: pickId(p), name: p.name })),
         })}
       />
       <JsonLd data={faqPageGraph(FAQS)} />
@@ -214,7 +214,7 @@ export default function Page() {
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-44">&nbsp;</th>
                 {PICKS.map((p) => (
-                  <th key={p.name} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
+                  <th key={p.name} id={pickId(p)} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
                     <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                       {p.label}
                     </span>

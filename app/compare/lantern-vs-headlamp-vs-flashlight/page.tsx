@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import QuickAnswer from '@/components/guide/QuickAnswer'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
-import { articleGraph, itemListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
+import { articleGraph, onPageProductListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
 import type { AffiliateProduct } from '@/types'
 
 const SLUG = '/compare/lantern-vs-headlamp-vs-flashlight'
@@ -127,13 +127,10 @@ export default function Page() {
         })}
       />
       <JsonLd
-        data={itemListGraph({
+        data={onPageProductListGraph({
           name: 'Camping lighting: lantern, headlamp, and flashlight',
-          items: PICKS.map((p, i) => ({
-            position: i + 1,
-            name: p.product.name,
-            url: getProductUrl(p.product),
-          })),
+          path: SLUG,
+          products: PICKS.map((p) => p.product),
         })}
       />
       <JsonLd data={faqPageGraph(FAQS)} />
@@ -179,7 +176,7 @@ export default function Page() {
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-44">&nbsp;</th>
                 {PICKS.map((p) => (
-                  <th key={p.product.id} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
+                  <th key={p.product.id} id={p.product.id} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
                     <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                       {p.label}
                     </span>

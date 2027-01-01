@@ -203,10 +203,6 @@ export default async function PlanPage({
           description: plan.tagline,
           image: plan.heroImage,
           priceUsd: PRICE_DISPLAY.basic / 100,
-          breadcrumbs: [
-            { name: 'Home', url: `${SITE_URL}/` },
-            { name: meta.title, url: `${SITE_URL}${path}` },
-          ],
         })}
       />
       <Breadcrumbs

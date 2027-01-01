@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
 import type { AffiliateProduct } from '@/types'
-import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
+import { pageMetadata, articleGraph, faqPageGraph, onPageProductListGraph, SITE_URL } from '@/lib/seo'
 
 const SLUG = '/compare/foam-vs-inflatable-sleeping-pad'
 const TITLE = 'Foam vs. Inflatable Sleeping Pad for Families'
@@ -89,6 +89,7 @@ export default function Page() {
           ],
         })}
       />
+      <JsonLd data={onPageProductListGraph({ name: TITLE, path: SLUG, products: [FOAM, SELF, AIR] })} />
       <JsonLd data={faqPageGraph(FAQS)} />
       <Breadcrumbs items={breadcrumbs} />
 
@@ -132,19 +133,19 @@ export default function Page() {
             <thead>
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-40">&nbsp;</th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={FOAM.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     Closed-cell foam
                   </span>
                   {FOAM.name}
                 </th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={SELF.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     Self-inflating
                   </span>
                   {SELF.name}
                 </th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={AIR.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     Insulated air
                   </span>

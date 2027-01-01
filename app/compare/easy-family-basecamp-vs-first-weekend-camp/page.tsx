@@ -3,7 +3,7 @@ import JsonLd from '@/components/seo/JsonLd'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import QuickAnswer from '@/components/guide/QuickAnswer'
 import { getPlanTemplate } from '@/lib/plan-templates'
-import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
+import { pageMetadata, articleGraph, faqPageGraph, itemListGraph, SITE_URL } from '@/lib/seo'
 
 const SLUG = '/compare/easy-family-basecamp-vs-first-weekend-camp'
 const TITLE = 'Family Basecamp vs First Weekend Camp'
@@ -161,6 +161,15 @@ export default function Page() {
             { name: 'Home', url: `${SITE_URL}/` },
             { name: 'Plans', url: `${SITE_URL}/plans` },
             { name: 'Easy Family Basecamp vs First Weekend Camp', url: `${SITE_URL}${SLUG}` },
+          ],
+        })}
+      />
+      <JsonLd
+        data={itemListGraph({
+          name: TITLE,
+          items: [
+            { position: 1, name: planA.title, url: `${SITE_URL}/plans/${A_SLUG}` },
+            { position: 2, name: planB.title, url: `${SITE_URL}/plans/${B_SLUG}` },
           ],
         })}
       />

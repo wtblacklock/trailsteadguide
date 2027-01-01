@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
 import type { AffiliateProduct } from '@/types'
-import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
+import { pageMetadata, articleGraph, faqPageGraph, onPageProductListGraph, SITE_URL } from '@/lib/seo'
 
 const SLUG = '/compare/3-season-vs-4-season-tent'
 const TITLE = '3-Season vs. 4-Season Tent for Families'
@@ -85,6 +85,7 @@ export default function Page() {
           ],
         })}
       />
+      <JsonLd data={onPageProductListGraph({ name: TITLE, path: SLUG, products: [THREE, FOUR] })} />
       <JsonLd data={faqPageGraph(FAQS)} />
       <Breadcrumbs items={breadcrumbs} />
 
@@ -128,13 +129,13 @@ export default function Page() {
             <thead>
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-44">&nbsp;</th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={THREE.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     3-season
                   </span>
                   {THREE.name}
                 </th>
-                <th className="text-left font-medium text-stone-900 px-5 py-4">
+                <th id={FOUR.id} className="text-left font-medium text-stone-900 px-5 py-4">
                   <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                     4-season
                   </span>
