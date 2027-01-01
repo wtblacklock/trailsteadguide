@@ -593,7 +593,7 @@ export const GUIDES: Guide[] = [
     title: 'How to Start a Campfire',
     description: 'Checking before you build, gathering materials, picking a structure, and lighting it - plus wet-weather backups.',
     eyebrow: 'How-to',
-    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle', 'how-to-start-a-fire-with-wet-wood'],
+    relatedGuides: ['how-to-put-out-a-campfire', 'campfire-recipes-for-kids', 'teaching-kids-to-whittle', 'how-to-start-a-fire-with-wet-wood', 'how-to-build-a-campfire-in-the-snow'],
   },
   {
     slug: 'how-to-put-out-a-campfire',
@@ -1387,7 +1387,18 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Camping in the Snow With Kids',
     metaDescription:
       'Camping in the snow with kids: pitching on a packed platform, snow anchors, keeping kids dry while they play, and when to move to a cabin or go home.',
-    relatedGuides: ['winter-camping-for-beginners', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids'],
+    relatedGuides: ['winter-camping-for-beginners', 'how-to-dress-kids-for-cold-weather-camping', 'hypothermia-and-frostbite-in-kids', 'how-to-build-a-campfire-in-the-snow'],
+  },
+  {
+    slug: 'how-to-build-a-campfire-in-the-snow',
+    category: 'basics',
+    title: 'How to Build a Campfire in the Snow',
+    description: 'Clearing the ring or laying a log platform, lighting from the top down, keeping kids dry and safe, and putting it out cold.',
+    eyebrow: 'How-to',
+    metaTitle: 'How to Build a Campfire in the Snow',
+    metaDescription:
+      'How to build a campfire in the snow: clear the ring or lay a log platform, light it from the top down, keep kids dry and safe, and put it out cold.',
+    relatedGuides: ['camping-in-the-snow-with-kids', 'how-to-start-a-fire-with-wet-wood', 'how-to-put-out-a-campfire', 'propane-fire-pit-vs-wood-campfire-camping'],
   },
   {
     slug: 'how-to-start-a-fire-with-wet-wood',
@@ -1398,7 +1409,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'How to Start a Fire With Wet Wood',
     metaDescription:
       'How to start a campfire with wet wood: find the dry fuel, split to the dry core, build a big kindling base off the wet ground, and dry the next load.',
-    relatedGuides: ['how-to-start-a-campfire', 'rainy-camping-trips', 'campfire-recipes-for-kids'],
+    relatedGuides: ['how-to-start-a-campfire', 'how-to-build-a-campfire-in-the-snow', 'rainy-camping-trips', 'campfire-recipes-for-kids'],
   },
   {
     slug: 'national-forest-christmas-tree-permit',

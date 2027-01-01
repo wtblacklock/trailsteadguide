@@ -183,7 +183,8 @@ export default function Page() {
         <ul>
           <li>
             <strong>Lay a platform first.</strong> Put down a layer of split wood or thick sticks
-            side by side to make a dry floor, and build the fire on top of it.
+            side by side to make a dry floor, and build the fire on top of it. In winter, see{' '}
+            <Link href="/guides/how-to-build-a-campfire-in-the-snow">how to build a campfire in the snow</Link>.
           </li>
           <li>
             <strong>Use a small, airy structure.</strong> A teepee or a small log cabin of kindling

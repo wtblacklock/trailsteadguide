@@ -134,7 +134,12 @@ export default function Page() {
           than you would in dry conditions, since damp fuel needs more sustained heat to catch. A
           stormproof match or fire starter cube buys real time here - both burn hot enough to dry
           out slightly damp kindling as they go. Full technique in{' '}
-          <Link href="/skills/fire/fire-in-wet-conditions">fire in wet conditions</Link>.
+          <Link href="/skills/fire/fire-in-wet-conditions">fire in wet conditions</Link>, and for
+          winter trips see{' '}
+          <Link href="/guides/how-to-build-a-campfire-in-the-snow">
+            how to build a campfire in the snow
+          </Link>
+          .
         </p>
 
         <h2>Getting to cookable coals</h2>
