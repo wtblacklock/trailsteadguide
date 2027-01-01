@@ -250,7 +250,7 @@ export default function Page() {
           <strong>Sleeping bag.</strong>{' '}
           <AmazonLink productId="coleman-brazos-bag" pageSlug="camping-in-north-carolina-for-beginners" />{' '}
           (~$54), with a{' '}
-          <AmazonLink productId="sea-to-summit-reactor-extreme-liner" pageSlug="camping-in-north-carolina-for-beginners" />{' '}
+          <AmazonLink productId="litume-thermolite-liner" pageSlug="camping-in-north-carolina-for-beginners" />{' '}
           for the colder mountain nights.
         </li>
         <li>

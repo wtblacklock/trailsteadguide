@@ -162,7 +162,7 @@ export default function Page() {
           <AmazonLink productId="teton-celsius-xxl-0" pageSlug="camping-in-40-degree-weather" />{' '}
           gives you margin to spare. Already own a 40 degree bag? An insulated liner such as the{' '}
           <AmazonLink
-            productId="sea-to-summit-reactor-extreme-liner"
+            productId="litume-thermolite-liner"
             pageSlug="camping-in-40-degree-weather"
           />{' '}
           is a cheaper upgrade than a new bag. Kids need the same margin; see{' '}

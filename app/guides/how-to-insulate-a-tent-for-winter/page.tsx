@@ -146,10 +146,10 @@ export default function Page() {
             productId="therm-a-rest-z-lite-sol"
             pageSlug="how-to-insulate-a-tent-for-winter"
           />{' '}
-          under an insulated air pad like the{' '}
-          <AmazonLink productId="rab-ionosphere-5-5" pageSlug="how-to-insulate-a-tent-for-winter" />{' '}
-          is a strong combination. The foam goes on the bottom, where it protects the air pad from
-          punctures and keeps working if the air pad fails.
+          under a warm inflatable pad like the{' '}
+          <AmazonLink productId="therm-a-rest-basecamp" pageSlug="how-to-insulate-a-tent-for-winter" />{' '}
+          is a strong combination. The foam goes on the bottom, where it protects the inflatable
+          pad from punctures and keeps working if that pad goes flat.
         </p>
         <p>
           Avoid a plain air mattress on a cold night. The large volume of uninsulated air inside it

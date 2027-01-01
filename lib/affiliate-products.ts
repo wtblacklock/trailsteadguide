@@ -466,6 +466,20 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     slot: 'SLEEP_BAG',
   },
   {
+    id: 'therm-a-rest-basecamp',
+    name: 'Therm-a-Rest BaseCamp Sleeping Pad',
+    description:
+      'Self-inflating foam pad rated R 6.0, so it holds up on shoulder-season and winter ground. Two inches thick and simple to set up. At 2.5 pounds and 20 by 72 inches rolled out, it is a car camping pad for one.',
+    amazonAsin: 'B0CQRV1LZC',
+    affiliateUrl: 'https://www.amazon.com/dp/B0CQRV1LZC?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/61329lfv90L._AC_SL1500_.jpg',
+    category: 'comfort',
+    templateSlugs: [],
+    priceRange: '~$110',
+    tags: ['sleeping-pad', 'mid-range', 'cold-ready'],
+    slot: 'SLEEP_SURFACE',
+  },
+  {
     id: 'rab-ionosphere-5-5',
     name: 'Rab Ionosphere 5.5',
     description:
@@ -721,13 +735,13 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     name: 'IRIS USA 44 Qt Gasket-Lid Storage Bins, 2-Pack',
     description:
       'Latching bins with a gasketed lid that blocks the dust and damp air a garage or basement throws at gear all winter. Two of them hold a full family car-camping kit minus the tent and bags.',
-    amazonAsin: 'B092LVGNZ7',
-    affiliateUrl: 'https://www.amazon.com/dp/B092LVGNZ7?tag=trailsteadgui-20',
+    amazonAsin: 'B0F3SFRL14',
+    affiliateUrl: 'https://www.amazon.com/dp/B0F3SFRL14?tag=trailsteadgui-20',
     imageUrl:
-      'https://m.media-amazon.com/images/I/71fCiZzjiES._AC_SX679_PIbundle-2,TopRight,0,0_SH20_.jpg',
+      'https://m.media-amazon.com/images/I/61yufPM5pQL._AC_SL1500_.jpg',
     category: 'convenience',
     templateSlugs: [],
-    priceRange: '~$50',
+    priceRange: '~$60',
     tags: ['storage', 'family', 'mid-range'],
     slot: 'STORAGE',
   },
@@ -1090,12 +1104,12 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     id: 'lodge-camp-dutch-oven-12',
     name: 'Lodge 12-inch Camp Dutch Oven, 6 Quart',
     description:
-      'The family-size camp oven: 12 inches across and 4 inches deep, pre-seasoned cast iron, with legs to sit over coals and a flanged lid that holds them on top. Heavy at about 18 pounds.',
-    amazonAsin: 'B00006JSUH',
-    imageUrl: 'https://m.media-amazon.com/images/I/61MQA-tjSJL._AC_SL1500_.jpg',
+      'The family-size camp oven: 12 inches across and 4 inches deep, pre-seasoned cast iron, with legs to sit over coals and a flanged lid that holds them on top. Heavy at about 18 pounds. This is the Scouting America edition, with the emblem cast into the lid.',
+    amazonAsin: 'B0009JKG92',
+    imageUrl: 'https://m.media-amazon.com/images/I/71sa3Pch46L._AC_SL1500_.jpg',
     category: 'comfort',
     templateSlugs: [],
-    priceRange: '~$80',
+    priceRange: '~$90',
   },
   {
     id: 'lodge-dutch-oven-lid-lifter',
@@ -1136,9 +1150,9 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     name: 'REDCAMP Closed-Cell Foam Sleeping Pad, 72 x 22 in',
     description:
       'The budget-tier sleep surface: closed-cell foam, R-2.1, nothing to inflate and nothing to puncture. Not as plush as an air pad, but it is the cheapest honest insulation between a kid and cold ground.',
-    amazonAsin: 'B07MNR63QC',
-    affiliateUrl: 'https://www.amazon.com/dp/B07MNR63QC?tag=trailsteadgui-20',
-    imageUrl: 'https://m.media-amazon.com/images/I/71GxADTtjeL._AC_SY879_.jpg',
+    amazonAsin: 'B08JGBL9K9',
+    affiliateUrl: 'https://www.amazon.com/dp/B08JGBL9K9?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/81wYFABLfTL._AC_SL1500_.jpg',
     category: 'essential',
     templateSlugs: [],
     priceRange: '~$36',
@@ -1664,16 +1678,16 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
   },
 
   {
-    id: 'sea-to-summit-reactor-extreme-liner',
-    name: 'Sea to Summit Reactor Extreme Sleeping Bag Liner',
+    id: 'litume-thermolite-liner',
+    name: 'Litume Thermolite Sleeping Bag Liner',
     description:
-      'Insulated Thermolite liner that Sea to Summit rates to add up to 25°F to a sleeping bag. This is the Compact size, 78 by 31.5 inches. Stretchy mummy cut with an opening footbox, and it keeps the bag itself clean.',
-    amazonAsin: 'B0CT67MSSN',
-    affiliateUrl: 'https://www.amazon.com/dp/B0CT67MSSN?tag=trailsteadgui-20',
-    imageUrl: 'https://m.media-amazon.com/images/I/51qJoRiUJpL._AC_SL1500_.jpg',
+      'Insulated Thermolite mummy liner that Litume rates to add up to 22°F to a sleeping bag. Plan on about half that. Stretchy knit, 85 by 32 inches, drawstring hood, 1.1 pounds, and it keeps the bag itself clean.',
+    amazonAsin: 'B07VK7Y8DP',
+    affiliateUrl: 'https://www.amazon.com/dp/B07VK7Y8DP?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/61oHW0Ec7oL._AC_SL1500_.jpg',
     category: 'comfort',
     templateSlugs: ['backyard-test', 'easy-family-basecamp', 'first-night-camp', 'first-weekend-camp'],
-    priceRange: '~$56',
+    priceRange: '~$54',
     tags: ['sleeping-bag', 'mid-range', 'cold-ready', 'comfort'],
     slot: 'SLEEP_BAG',
   },
@@ -1752,6 +1766,22 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
   // pages and historical references keep rendering. Excluded from
   // recommendation surfaces (guide gear shelf, quiz results, Trip Pack).
   // ------------------------------------------------------------------
+  {
+    id: 'sea-to-summit-reactor-extreme-liner',
+    name: 'Sea to Summit Reactor Extreme Sleeping Bag Liner',
+    description:
+      'Insulated Thermolite liner that Sea to Summit rates to add up to 25°F to a sleeping bag. This is the Compact size, 78 by 31.5 inches. Stretchy mummy cut with an opening footbox, and it keeps the bag itself clean.',
+    amazonAsin: 'B0CT67MSSN',
+    affiliateUrl: 'https://www.amazon.com/dp/B0CT67MSSN?tag=trailsteadgui-20',
+    imageUrl: 'https://m.media-amazon.com/images/I/51qJoRiUJpL._AC_SL1500_.jpg',
+    category: 'comfort',
+    templateSlugs: [],
+    priceRange: '~$56',
+    tags: ['sleeping-bag', 'mid-range', 'cold-ready', 'comfort'],
+    slot: 'SLEEP_BAG',
+    // Currently unavailable 2027-01-01 (first seen 2026-12-26). Replaced by litume-thermolite-liner.
+    deprecated: true,
+  },
   {
     id: 'coleman-xtreme-50-cooler',
     name: 'Coleman 50-Quart Xtreme Wheeled Cooler',

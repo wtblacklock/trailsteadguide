@@ -227,7 +227,7 @@ export default function Page() {
           </li>
           <li>
             <strong>
-              <AmazonLink productId="sea-to-summit-reactor-extreme-liner" pageSlug={PAGE} />
+              <AmazonLink productId="litume-thermolite-liner" pageSlug={PAGE} />
             </strong>
             . An insulated liner that makes an existing sleeping bag warmer and keeps it cleaner. A
             smart gift for someone whose summer bag struggles in October.
