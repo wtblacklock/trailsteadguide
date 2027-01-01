@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
 import type { AffiliateProduct } from '@/types'
-import { pageMetadata, articleGraph, faqPageGraph, SITE_URL } from '@/lib/seo'
+import { pageMetadata, articleGraph, faqPageGraph, onPageProductListGraph, SITE_URL } from '@/lib/seo'
 
 const SLUG = '/compare/6-person-vs-8-person-family-tent'
 const TITLE = '6-Person vs 8-Person Family Tent'
@@ -96,6 +96,7 @@ export default function Page() {
           keywords: ['6 person vs 8 person tent', 'family tent size', 'how big a tent do I need'],
         })}
       />
+      <JsonLd data={onPageProductListGraph({ name: TITLE, path: SLUG, products: ROWS.map((r) => r.product) })} />
       <JsonLd data={faqPageGraph(FAQS)} />
       <Breadcrumbs items={breadcrumbs} />
 
@@ -143,7 +144,7 @@ export default function Page() {
             </thead>
             <tbody className="divide-y divide-stone-100">
               {ROWS.map((r) => (
-                <tr key={r.product.id}>
+                <tr key={r.product.id} id={r.product.id}>
                   <td className="px-5 py-4 font-medium text-stone-900">{r.label}</td>
                   <td className="px-5 py-4 text-stone-600">{r.floor}</td>
                   <td className="px-5 py-4 text-stone-600">{r.height}</td>

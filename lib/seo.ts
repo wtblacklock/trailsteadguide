@@ -439,6 +439,7 @@ function inferBrand(name: string): string {
  * SERP without competing against the AggregateOffer on the trip-pack page.
  *
  * No aggregateRating - fabricating ratings risks a Google manual penalty.
+ * No breadcrumbs either: the plan page's articleGraph already emits them.
  */
 export function planProductGraph(p: {
   planSlug: string
@@ -446,7 +447,6 @@ export function planProductGraph(p: {
   description: string
   image: string
   priceUsd: number
-  breadcrumbs: BreadcrumbItem[]
 }) {
   const planUrl = `${SITE_URL}/plans/${p.planSlug}`
   const offerUrl = `${SITE_URL}/trip-pack/${p.planSlug}`
@@ -476,7 +476,6 @@ export function planProductGraph(p: {
           hasMerchantReturnPolicy: digitalReturnPolicy(),
         },
       },
-      breadcrumbList(p.breadcrumbs),
     ],
   }
 }
@@ -554,6 +553,27 @@ export function itemListGraph(input: {
       url: it.url,
     })),
   }
+}
+
+/**
+ * ItemList of the products a page compares or bundles. Each entry points at
+ * the product's own spot on our page (`#<product id>`), not at Amazon:
+ * Google requires every ItemList URL to stay on the page's own domain. The
+ * page must render an element with that id.
+ */
+export function onPageProductListGraph(input: {
+  name: string
+  path: string // e.g. "/compare/best-beginner-tent"
+  products: { id: string; name: string }[]
+}) {
+  return itemListGraph({
+    name: input.name,
+    items: input.products.map((p, i) => ({
+      position: i + 1,
+      name: p.name,
+      url: `${SITE_URL}${input.path}#${p.id}`,
+    })),
+  })
 }
 
 export function howToGraph(input: {

@@ -4,7 +4,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs'
 import QuickAnswer from '@/components/guide/QuickAnswer'
 import { AFFILIATE_PRODUCTS } from '@/lib/affiliate-products'
 import { getProductUrl } from '@/lib/amazon'
-import { articleGraph, itemListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
+import { articleGraph, onPageProductListGraph, faqPageGraph, pageMetadata, SITE_URL } from '@/lib/seo'
 import type { AffiliateProduct } from '@/types'
 
 const SLUG = '/compare/best-beginner-sleeping-system'
@@ -146,6 +146,9 @@ const FAQS = [
   },
 ]
 
+/** Each pick is a bag plus pad, so the anchor names the tier, not a product. */
+const systemId = (p: Pick) => p.label.toLowerCase().replace(/\s+/g, '-')
+
 export const metadata = pageMetadata({
   title: TITLE,
   description: DESCRIPTION,
@@ -160,12 +163,7 @@ export default function Page() {
     { name: 'Best beginner sleeping system', url: `${SITE_URL}${SLUG}` },
   ]
 
-  const itemListItems = PICKS.flatMap((p, i) => {
-    const items: { position: number; name: string; url: string }[] = []
-    if (p.bag) items.push({ position: i * 2 + 1, name: p.bag.name, url: getProductUrl(p.bag) })
-    if (p.pad) items.push({ position: i * 2 + 2, name: p.pad.name, url: getProductUrl(p.pad) })
-    return items
-  })
+  const systems = PICKS.map((p) => ({ id: systemId(p), name: p.combo }))
 
   return (
     <main>
@@ -180,9 +178,10 @@ export default function Page() {
         })}
       />
       <JsonLd
-        data={itemListGraph({
+        data={onPageProductListGraph({
           name: 'Best beginner sleeping systems',
-          items: itemListItems,
+          path: SLUG,
+          products: systems,
         })}
       />
       <JsonLd data={faqPageGraph(FAQS)} />
@@ -229,7 +228,7 @@ export default function Page() {
               <tr className="border-b border-stone-200 bg-stone-50">
                 <th className="text-left font-medium text-stone-500 px-5 py-4 w-44">&nbsp;</th>
                 {PICKS.map((p) => (
-                  <th key={p.label} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
+                  <th key={p.label} id={systemId(p)} className="text-left font-medium text-stone-900 px-5 py-4 align-bottom">
                     <span className="block text-xs font-semibold tracking-[0.18em] uppercase text-brand-green mb-1">
                       {p.label}
                     </span>

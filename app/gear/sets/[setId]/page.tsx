@@ -4,8 +4,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/seo/JsonLd'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
-import GearSetDetailClient, { type DetailItem } from '@/components/gear/GearSetDetailClient'
-import { pageMetadata, productGraph, itemListGraph, SITE_URL } from '@/lib/seo'
+import GearSetDetailClient, { GearSetDetailFallback, type DetailItem } from '@/components/gear/GearSetDetailClient'
+import { pageMetadata, productGraph, onPageProductListGraph, SITE_URL } from '@/lib/seo'
 import { GEAR_SETS, GEAR_TIERS, resolveGearSet, type GearTier } from '@/lib/gear-sets'
 import { getProductUrl } from '@/lib/amazon'
 import { PLAN_TEMPLATES } from '@/lib/plan-templates'
@@ -89,13 +89,10 @@ export default async function GearSetPage({
     }),
   )
 
-  const list = itemListGraph({
+  const list = onPageProductListGraph({
     name: set.title,
-    items: standardItems.map((i, idx) => ({
-      position: idx + 1,
-      name: i.product.name,
-      url: getProductUrl(i.product),
-    })),
+    path,
+    products: standardItems.map((i) => i.product),
   })
 
   const graph = {
@@ -139,7 +136,7 @@ export default async function GearSetPage({
         </p>
       </header>
 
-      <Suspense fallback={null}>
+      <Suspense fallback={<GearSetDetailFallback itemsByTier={itemsByTier} />}>
         <GearSetDetailClient itemsByTier={itemsByTier} />
       </Suspense>
 

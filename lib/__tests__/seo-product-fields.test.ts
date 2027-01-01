@@ -53,7 +53,6 @@ describe('planProductGraph', () => {
     description: 'A plan.',
     image: 'https://example.test/a.jpg',
     priceUsd: 14,
-    breadcrumbs: [{ name: 'Home', url: 'https://example.test/' }],
   })
   const product = graph['@graph'].find(
     (n) => (n as { '@type'?: string })['@type'] === 'Product',

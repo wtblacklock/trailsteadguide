@@ -30,18 +30,36 @@ export default function GearSetDetailClient({ itemsByTier }: Props) {
   const searchParams = useSearchParams()
   const requestedTier = searchParams.get('tier')
   const [tier, setTier] = useState<GearTier>(isGearTier(requestedTier) ? requestedTier : 'standard')
+
+  return <GearSetDetailView itemsByTier={itemsByTier} tier={tier} onTierChange={setTier} />
+}
+
+/**
+ * Standard tier, no search params. Reading `?tier=` opts the live version out
+ * of prerendering, so this is what lands in the static HTML: without it,
+ * crawlers that don't run JavaScript see a gear set with no gear in it.
+ */
+export function GearSetDetailFallback({ itemsByTier }: Props) {
+  return <GearSetDetailView itemsByTier={itemsByTier} tier="standard" onTierChange={() => {}} />
+}
+
+function GearSetDetailView({
+  itemsByTier,
+  tier,
+  onTierChange,
+}: Props & { tier: GearTier; onTierChange: (tier: GearTier) => void }) {
   const items = itemsByTier[tier]
 
   return (
     <>
       <div className="max-w-page mx-auto px-8 mt-8">
-        <GearTierToggle tier={tier} onTierChange={setTier} />
+        <GearTierToggle tier={tier} onTierChange={onTierChange} />
       </div>
 
       <section className="max-w-page mx-auto px-8 pb-20 pt-12">
         <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {items.map(({ product, category }) => (
-            <li key={product.id}>
+            <li key={product.id} id={product.id}>
               <a
                 href={getProductUrl(product)}
                 target="_blank"
