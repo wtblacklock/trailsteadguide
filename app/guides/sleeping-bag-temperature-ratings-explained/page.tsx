@@ -181,7 +181,7 @@ export default function Page() {
           </li>
           <li>
             <strong>Add a liner.</strong> A thermal liner such as the{' '}
-            <AmazonLink productId="sea-to-summit-reactor-extreme-liner" pageSlug="sleeping-bag-temperature-ratings-explained" />{' '}
+            <AmazonLink productId="litume-thermolite-liner" pageSlug="sleeping-bag-temperature-ratings-explained" />{' '}
             adds meaningful warmth. See{' '}
             <Link href="/guides/are-sleeping-bag-liners-worth-it">
               are sleeping bag liners worth it

@@ -201,8 +201,8 @@ export default function Page() {
         </p>
         <p>
           A few reference points from the pads we recommend: the{' '}
-          <AmazonLink productId="rab-ionosphere-5-5" pageSlug="sleeping-pad-r-value-explained" />{' '}
-          is rated R 5.5 and packs small enough to go anywhere, and the{' '}
+          <AmazonLink productId="therm-a-rest-basecamp" pageSlug="sleeping-pad-r-value-explained" />{' '}
+          is rated R 6.0 and mostly inflates itself, and the{' '}
           <AmazonLink productId="mondoking-3d-pad" pageSlug="sleeping-pad-r-value-explained" /> is
           rated R 7.0 and is about as close to a real mattress as a camping pad gets.
         </p>
@@ -228,7 +228,7 @@ export default function Page() {
           </li>
           <li>
             <strong>Then look at the bags.</strong> A liner like the{' '}
-            <AmazonLink productId="sea-to-summit-reactor-extreme-liner" pageSlug="sleeping-pad-r-value-explained" />{' '}
+            <AmazonLink productId="litume-thermolite-liner" pageSlug="sleeping-pad-r-value-explained" />{' '}
             adds warmth on top once the bottom is sorted out. See{' '}
             <Link href="/guides/are-sleeping-bag-liners-worth-it">are sleeping bag liners worth it</Link>{' '}
             for how much warmth to expect.

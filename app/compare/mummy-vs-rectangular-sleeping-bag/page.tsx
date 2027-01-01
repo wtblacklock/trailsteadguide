@@ -27,7 +27,7 @@ function P(id: string): AffiliateProduct {
 
 const RECT = P('coleman-brazos-bag')
 const MUMMY = P('teton-trailhead-20')
-const LINER = P('sea-to-summit-reactor-extreme-liner')
+const LINER = P('litume-thermolite-liner')
 
 const FAQS = [
   {

@@ -186,7 +186,7 @@ export default function Page() {
           <li>
             A bag liner for anyone in an unheated cabin or yurt. The{' '}
             <AmazonLink
-              productId="sea-to-summit-reactor-extreme-liner"
+              productId="litume-thermolite-liner"
               pageSlug="state-park-cabin-camping-with-kids"
             />{' '}
             adds real warmth to a bag you already own and keeps the vinyl from feeling cold and

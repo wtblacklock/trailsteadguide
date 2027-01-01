@@ -46,7 +46,7 @@ export default function Page() {
         data={faqPageGraph([
           {
             q: 'How much warmer does a sleeping bag liner make you?',
-            a: 'Less than the package usually says. Makers rate silk and cotton liners at roughly 2 to 9 degrees of added warmth, fleece liners around 8 to 15 degrees, and insulated synthetic liners like the Sea to Summit Reactor Extreme up to 25 degrees. Independent reviewers and most campers report closer to 5 to 15 degrees for the warmest liners in real use. Plan on the low end of the claim, and treat a liner as a way to stretch a bag by one season, not to turn a summer bag into a winter one.',
+            a: 'Less than the package usually says. Makers rate silk and cotton liners at roughly 2 to 9 degrees of added warmth, fleece liners around 8 to 15 degrees, and insulated synthetic liners into the 20s, like the Litume Thermolite at up to 22 degrees. Independent reviewers and most campers report closer to 5 to 15 degrees for the warmest liners in real use. Plan on the low end of the claim, and treat a liner as a way to stretch a bag by one season, not to turn a summer bag into a winter one.',
           },
           {
             q: 'Is a liner cheaper than buying a warmer sleeping bag?',
@@ -81,7 +81,7 @@ export default function Page() {
       >
         <QuickAnswer
           tldr="Yes, for most families heading into fall and early winter with bags rated in the 30s or 40s. An insulated liner adds real warmth and keeps bags clean, but expect less warmth than the box claims."
-          summary="A sleeping bag liner is worth it when your bags are close to warm enough but not quite. Insulated liners like the Sea to Summit Reactor Extreme are rated to add up to 25 degrees, but reviewers and campers usually report something closer to 5 to 15 degrees, which is still enough to take a 40 degree bag into a night in the low 30s. Silk and cotton liners add only a few degrees and are mostly about comfort and keeping the bag clean. A liner is not a substitute for a winter bag or an insulated sleeping pad. If you are cold from below, fix the pad first. For families, the biggest win is often hygiene: a liner goes in the washing machine after every trip, so the expensive bag rarely needs washing. Skip the liner if your bag is already rated well below the forecast low."
+          summary="A sleeping bag liner is worth it when your bags are close to warm enough but not quite. Insulated liners like the Litume Thermolite are rated to add up to 22 degrees, but reviewers and campers usually report something closer to 5 to 15 degrees, which is still enough to take a 40 degree bag into a night in the low 30s. Silk and cotton liners add only a few degrees and are mostly about comfort and keeping the bag clean. A liner is not a substitute for a winter bag or an insulated sleeping pad. If you are cold from below, fix the pad first. For families, the biggest win is often hygiene: a liner goes in the washing machine after every trip, so the expensive bag rarely needs washing. Skip the liner if your bag is already rated well below the forecast low."
         />
 
         <h2>What a sleeping bag liner actually does</h2>
@@ -128,11 +128,11 @@ export default function Page() {
           <li>
             <strong>Insulated synthetic.</strong> The warmest kind. The{' '}
             <AmazonLink
-              productId="sea-to-summit-reactor-extreme-liner"
+              productId="litume-thermolite-liner"
               pageSlug="are-sleeping-bag-liners-worth-it"
             />{' '}
-            is rated to add up to 25 degrees, and independent reviews tend to land closer to 10 to
-            15. That is still the biggest boost you can buy for about $60.
+            is rated to add up to 22 degrees, and real-world results for liners like it tend to land
+            closer to 10 to 15. That is still a big boost for about $55.
           </li>
         </ul>
         <p>
@@ -241,7 +241,7 @@ export default function Page() {
         <h3>How much warmer does a sleeping bag liner make you?</h3>
         <p>
           Less than the package says. Silk and cotton add a few degrees, fleece around 8 to 15 by
-          the makers&apos; numbers, and insulated liners up to 25 by the label but closer to 5 to
+          the makers&apos; numbers, and insulated liners into the 20s by the label but closer to 5 to
           15 in real use. Plan on the low end.
         </p>
         <h3>Is a liner cheaper than buying a warmer sleeping bag?</h3>

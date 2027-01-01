@@ -239,7 +239,7 @@ export default function Page() {
           to 15 degrees. A thin silk or cotton liner mostly keeps the bag clean, while a thermal
           liner such as the{' '}
           <AmazonLink
-            productId="sea-to-summit-reactor-extreme-liner"
+            productId="litume-thermolite-liner"
             pageSlug="how-to-warm-up-a-sleeping-bag"
           />{' '}
           adds real warmth for a few cold nights a year. We compare the types in{' '}
