@@ -1817,4 +1817,12 @@ export const GUIDE_GEAR: Record<string, GuideGearEntry[]> = {
     { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
     { slot: 'SAFETY', productId: 'tickcheck-tick-remover-kit' },
   ],
+  'camping-in-oregon-for-beginners': [
+    { slot: 'TENT', productId: 'coleman-sundome-4p' },
+    { slot: 'SLEEP_BAG', productId: 'teton-trailhead-20' },
+    { slot: 'SLEEP_SURFACE', productId: 'mondoking-3d-pad' },
+    { slot: 'STOVE', productId: 'stove-2-burner' },
+    { slot: 'RAIN_GEAR', productId: 'geertop-17x10-tarp' },
+    { slot: 'HEADLAMP', productId: 'black-diamond-spot-400' },
+  ],
 }

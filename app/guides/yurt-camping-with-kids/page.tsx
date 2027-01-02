@@ -359,7 +359,8 @@ export default function Page() {
           Yurts cost more than a tent site and often less than a full cabin. Minnesota charges $80 a night
           plus tax. Oregon&apos;s{' '}
           <Source href="https://stateparks.oregon.gov/index.cfm?do=reserve.rates">2026 rates</Source> for a
-          standard yurt run $73 to $82 for residents and $91 to $103 for visitors from out of state. Utah&apos;s{' '}
+          standard yurt run $73 to $82 for residents and $91 to $103 for visitors from out of state, and go up
+          about 5% on May 1, 2027 (more in our <Link href="/guides/camping-in-oregon-for-beginners">Oregon guide</Link>). Utah&apos;s{' '}
           <Source href="https://stateparks.utah.gov/?p=23856">Dead Horse Point yurts</Source> are $150, with a
           $100 rate for part of the winter.
         </p>

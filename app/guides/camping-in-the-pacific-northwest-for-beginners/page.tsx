@@ -181,7 +181,7 @@ export default function Page() {
 
       <h3>Oregon state parks</h3>
       <p>
-        Oregon State Parks runs over 250 parks and recreation areas. Reserve at <a href="https://stateparks.oregon.gov/" rel="noopener" target="_blank">stateparks.oregon.gov</a> 6 months out. Beverly Beach, South Beach, Silver Falls, Cape Lookout, Champoeg, Tumalo - coastal and inland options for any climate preference.
+        Oregon State Parks runs over 250 parks and recreation areas. Reserve at <a href="https://stateparks.oregon.gov/" rel="noopener" target="_blank">stateparks.oregon.gov</a> 6 months out. Beverly Beach, South Beach, Silver Falls, Champoeg, Tumalo - coastal and inland options for any climate preference. Cape Lookout&apos;s campground is closed for construction, with work expected through spring 2027. For booking dates, costs, and park picks, see <Link href="/guides/camping-in-oregon-for-beginners">camping in Oregon for beginners</Link>.
       </p>
 
       <h3>National parks and federal lands</h3>
