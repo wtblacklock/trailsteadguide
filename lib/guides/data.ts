@@ -181,7 +181,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'California',
     description: 'Coast, Sierra, desert, and redwoods - four climates, four packing lists.',
     eyebrow: 'California',
-    relatedGuides: ['camping-in-the-pacific-northwest-for-beginners', 'camping-in-the-desert-southwest-for-beginners', 'summer-camping-for-beginners'],
+    relatedGuides: ['camping-in-the-pacific-northwest-for-beginners', 'camping-in-the-desert-southwest-for-beginners', 'summer-camping-for-beginners', 'camping-in-oregon-for-beginners'],
   },
   {
     slug: 'camping-in-colorado-for-beginners',
@@ -208,7 +208,7 @@ export const GUIDES: Guide[] = [
     shortLabel: 'Pacific Northwest',
     description: 'The dry summer window, dense forest, cool nights, and how to actually stay dry.',
     eyebrow: 'Pacific Northwest',
-    relatedGuides: ['camping-in-california-for-beginners', 'rainy-camping-trips', 'camping-in-colorado-for-beginners'],
+    relatedGuides: ['camping-in-california-for-beginners', 'rainy-camping-trips', 'camping-in-colorado-for-beginners', 'camping-in-oregon-for-beginners'],
   },
   {
     slug: 'camping-in-the-desert-southwest-for-beginners',
@@ -1191,7 +1191,7 @@ export const GUIDES: Guide[] = [
     metaTitle: 'Yurt Camping With Kids: What to Know',
     metaDescription:
       'Yurt camping with kids: which state park yurts have heat and power, wood stove safety, what to pack, and how far ahead to book a winter or spring stay.',
-    relatedGuides: ['state-park-cabin-camping-with-kids', 'winter-camping-for-beginners', 'tent-heater-safety'],
+    relatedGuides: ['state-park-cabin-camping-with-kids', 'winter-camping-for-beginners', 'tent-heater-safety', 'camping-in-oregon-for-beginners'],
   },
   {
     slug: 'winter-camping-with-dogs',
@@ -1610,5 +1610,17 @@ export const GUIDES: Guide[] = [
     metaDescription:
       'Camping in Tennessee for beginners: free-entry state parks, Smokies campgrounds, when to book for 2027, spring storms, and what cold nights call for.',
     relatedGuides: ['camping-in-the-appalachians-for-beginners', 'camping-in-north-carolina-for-beginners', 'best-state-parks-for-families'],
+  },
+  {
+    slug: 'camping-in-oregon-for-beginners',
+    category: 'location',
+    title: 'Camping in Oregon for Beginners',
+    description: 'When summer 2027 state park sites open, what they cost, which parks suit a first family trip, and what is closed right now.',
+    eyebrow: 'Oregon',
+    shortLabel: 'Oregon',
+    metaTitle: 'Oregon Camping for Beginners',
+    metaDescription:
+      'Camping in Oregon for beginners: when summer 2027 sites open, what they cost, which parks suit families, what is closed, and how cold the nights get.',
+    relatedGuides: ['camping-in-the-pacific-northwest-for-beginners', 'yurt-camping-with-kids', 'camping-in-california-for-beginners'],
   },
 ]

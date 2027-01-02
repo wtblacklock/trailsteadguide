@@ -203,13 +203,16 @@ export default function Page() {
 
         <h3>Cape Lookout State Park (OR)</h3>
         <p>
+          <strong>Closed for now:</strong> the campground and day-use area closed in August 2026 for construction, with work expected through spring 2027 and no firm reopening date. Check <a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=134" rel="nofollow noopener" target="_blank">the park page</a> first. Beverly Beach and South Beach are good substitutes.
+        </p>
+        <p>
           Old-growth forest, Pacific Ocean beach, and a campground with full amenities (electric, hot showers, flush toilets) at a stunning location. The short Cape Lookout Trail to the headland overlook is manageable for families and has one of the best views on the Oregon coast. Year-round camping - Oregon coast summer is reliably cool compared to inland.
         </p>
         <p>
           <strong>Best for:</strong> Pacific Northwest families who want ocean access and forest camping in the same trip.<br />
           <strong>Book:</strong> Oregon State Parks system. 6 months out for summer.
         </p>
-        <p>See <Link href="/guides/camping-in-the-pacific-northwest-for-beginners">camping in the Pacific Northwest for beginners</Link>.</p>
+        <p>See <Link href="/guides/camping-in-the-pacific-northwest-for-beginners">camping in the Pacific Northwest for beginners</Link> and <Link href="/guides/camping-in-oregon-for-beginners">camping in Oregon for beginners</Link>.</p>
 
         <h3>Samuel P. Taylor State Park (CA)</h3>
         <p>
